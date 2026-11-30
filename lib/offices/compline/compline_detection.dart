@@ -116,7 +116,11 @@ Future<Map<String, ComplineDefinition>> complineDetection(
   }) =>
       ComplineDefinition(
         context: c.copyWith(
-          date: date,
+          // An eve Compline's [c] already is tomorrow's own celebration
+          // (breviaryWeek/liturgicalYear included) — its date should say so
+          // too, the same way vespers1 does, so anything keyed off "is this
+          // Sunday/tomorrow" (e.g. the drawer header) agrees across offices.
+          date: isEveCompline ? tomorrow : date,
           liturgicalTime: liturgicalTime,
           precedence: precedence,
           liturgicalColor: isAdventEve && ferialDayCheck(c.celebrationCode)

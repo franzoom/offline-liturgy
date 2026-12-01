@@ -193,7 +193,11 @@ Future<Map<String, ComplineDefinition>> complineDetection(
 
   // 4. Process tomorrow's celebrations for eve Complines
   // No eve compline when tomorrow is a Holy Week Triduum day
-  // No eve compline for ferial days (even high-precedence ones like Ash Wednesday)
+  // No eve compline for ferial days (even high-precedence ones like Ash
+  // Wednesday) — except tomorrow's Sunday itself, which (like First Vespers,
+  // see vespers_detection.dart's "All Sundays also have First Vespers") always
+  // gets the evening before regardless of its own precedence: a Sunday's own
+  // celebration is always ferial-coded (e.g. advent_1_0, ot_3_0).
   final bool tomorrowIsHolyWeek =
       triduumCelebration(tomorrowCelebrations) != null;
   final bool isTomorrowSunday = tomorrow.weekday == DateTime.sunday;
@@ -201,13 +205,16 @@ Future<Map<String, ComplineDefinition>> complineDetection(
 
   if (!tomorrowIsHolyWeek) {
     for (final c in tomorrowCelebrations) {
-      if (ferialDayCheck(c.celebrationCode) ||
-          _complineOfTheDayCodes.contains(c.celebrationCode)) {
+      final bool isTomorrowsSundayItself =
+          isTomorrowSunday && ferialDayCheck(c.celebrationCode);
+      if (!isTomorrowsSundayItself &&
+          (ferialDayCheck(c.celebrationCode) ||
+              _complineOfTheDayCodes.contains(c.celebrationCode))) {
         continue;
       }
       final int precedence = c.precedence ?? 13;
-      // Only a solemnity has the Compline of its eve
-      if (precedence > 4) continue;
+      // Only a solemnity has the Compline of its eve — a Sunday always does.
+      if (!isTomorrowsSundayItself && precedence > 4) continue;
       tomorrowHasSolemnity = true;
 
       final String eveDescription = _frenchifyComplineTitle(

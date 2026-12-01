@@ -139,6 +139,10 @@ final Map<String, String> _knownAelfErrors = {
   // bréviaire ; AELF met le cantique d'Ap 19 avec une antienne.
   '2025-08-06|Vêpres|psaume_3': 'NT_7 (1tm 3)',
   '2025-08-06|Vêpres|antienne_3': '',
+  // Christ Roi, IIe Vêpres : le bréviaire scinde le psaume 144 en deux
+  // parties (144-I, voir christ_king.yaml) ; AELF garde la référence "144".
+  for (final date in ['2024-11-24', '2025-11-23', '2026-11-22'])
+    '$date|Vêpres|psaume_2': 'PSALM_144_1a (144-1)',
   // Veille de l'Épiphanie (solennité) : AELF prend en 2026 l'antienne du
   // samedi du temps de Noël ("Sur le pays de l'ombre").
   '2026-01-03|Complies|antienne_2': 'Au long des nuits, bénissez le Seigneur !',

@@ -4,7 +4,15 @@
 // true solemnity (precedence <= 4) landing tomorrow, because a Sunday's own
 // celebration is always ferial-coded (e.g. ot_3_0) and so was filtered out
 // before the precedence check ever ran. Fixed to match Vespers: tomorrow's
-// Sunday itself now always gets an eve Compline too.
+// Sunday itself now always gets an eve Compline too, and — like a true
+// solemnity's eve already did — it always supersedes Saturday's own ferial
+// Compline rather than merely coexisting alongside it.
+//
+// A plain Sunday's eve keeps celebrationType 'normal', not 'solemnityeve':
+// unlike a true solemnity, it does not take the dedicated "solemnity" text
+// override in _complineText — confirmed against aelf_antiphons_reference_test,
+// which otherwise regresses on every non-solemnity Sunday (AELF keeps the
+// regular, seasonally-varying ferial Saturday antiphon for those).
 
 import 'package:test/test.dart';
 import 'package:offline_liturgy/offline_liturgy.dart';
@@ -18,37 +26,40 @@ void main() {
   Calendar calendarFor(DateTime date) =>
       getCalendar(Calendar(), date, 'lyon', data);
 
-  test('a plain Ordinary Time Sunday still gets an eve Compline', () async {
+  test(
+      'a plain Ordinary Time Sunday gets an eve Compline that replaces '
+      "Saturday's own, with the regular (not solemnity) text", () async {
     final saturday = DateTime(2026, 1, 24); // eve of the 3rd Sunday OT 2026
     final sunday = DateTime(2026, 1, 25);
     final calendar = calendarFor(saturday);
 
     final complines = await complineDetection(calendar, saturday, dataLoader);
-    final eve = complines.values.where((c) => c.isEveCompline).toList();
 
-    expect(eve, hasLength(1));
-    expect(eve.single.context.date, sunday);
-    expect(eve.single.context.celebrationType, 'solemnityeve');
-    expect(eve.single.context.celebrationTitle,
-        contains('Dimanche du Temps Ordinaire'));
-    // Today's own Saturday Compline stays available too, like Vespers2
-    // alongside tomorrow's First Vespers.
-    expect(complines.values.any((c) => !c.isEveCompline), isTrue);
+    expect(complines, hasLength(1));
+    final eve = complines.values.single;
+    expect(eve.isEveCompline, isTrue);
+    expect(eve.context.date, sunday);
+    expect(eve.context.celebrationType, 'normal');
+    expect(
+        eve.context.celebrationTitle, contains('Dimanche du Temps Ordinaire'));
   });
 
-  test('the 1st Sunday of Advent gets an eve Compline from Saturday on',
-      () async {
+  test(
+      'the 1st Sunday of Advent gets an eve Compline that replaces '
+      "Saturday's own", () async {
     final saturday = DateTime(2026, 11, 28);
     final sunday = DateTime(2026, 11, 29);
     final calendar = calendarFor(saturday);
 
     final complines = await complineDetection(calendar, saturday, dataLoader);
-    final eve = complines.values.where((c) => c.isEveCompline).toList();
 
-    expect(eve, hasLength(1));
-    expect(eve.single.context.date, sunday);
-    expect(eve.single.context.liturgicalTime, 'advent');
-    expect(eve.single.context.liturgicalColor, 'violet');
+    expect(complines, hasLength(1));
+    final eve = complines.values.single;
+    expect(eve.isEveCompline, isTrue);
+    expect(eve.context.date, sunday);
+    expect(eve.context.celebrationType, 'normal');
+    expect(eve.context.liturgicalTime, 'advent');
+    expect(eve.context.liturgicalColor, 'violet');
   });
 
   test('a plain weekday (not the eve of a Sunday) is unaffected', () async {
@@ -61,8 +72,8 @@ void main() {
   });
 
   test(
-      'a solemnity still wins outright over a non-privileged Sunday (eve of '
-      'Christ the King)', () async {
+      'a true solemnity still takes the special solemnity text, unlike a '
+      'plain Sunday (eve of Christ the King)', () async {
     final saturday = DateTime(2026, 11, 21);
     final calendar = calendarFor(saturday);
 
@@ -71,7 +82,8 @@ void main() {
     // Christ the King outranks the ordinary Sunday it falls on, which isn't
     // separately celebrable — only its own eve Compline remains.
     expect(complines, hasLength(1));
-    expect(complines.values.single.context.celebrationCode,
-        'roman/christ_king');
+    final eve = complines.values.single;
+    expect(eve.context.celebrationCode, 'roman/christ_king');
+    expect(eve.context.celebrationType, 'solemnityeve');
   });
 }

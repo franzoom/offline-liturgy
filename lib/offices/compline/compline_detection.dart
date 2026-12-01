@@ -221,20 +221,23 @@ Future<Map<String, ComplineDefinition>> complineDetection(
           'Complies de la veille de ${c.celebrationGlobalName}');
       possibleComplines[eveDescription] = complineOf(c,
           precedence: precedence,
-          celebrationType: 'solemnityeve',
+          // A true solemnity's eve takes the dedicated "solemnity" text
+          // override (_complineText) — confirmed against AELF. A plain
+          // Sunday's own eve does not: AELF keeps the regular, seasonally-
+          // varying ferial Saturday antiphon ("normal") even though the eve
+          // compline rules (date, title, replacing Saturday's) now apply.
+          celebrationType: isTomorrowsSundayItself ? 'normal' : 'solemnityeve',
           description: eveDescription,
           dayOfCompline: 'saturday',
           isEveCompline: true);
     }
   }
 
-  // 5. Final cleaning: If tomorrow is a solemnity and today is not (and not a sunday),
-  // the eve supersedes today's ferial Compline — unless tomorrow's Sunday stays
-  // celebrable beside the solemnity: today's Saturday Compline is then its eve's.
-  final bool tomorrowSundayCelebrable = isTomorrowSunday &&
-      tomorrowCelebrations
-          .any((c) => c.isCelebrable && ferialDayCheck(c.celebrationCode));
-  if (tomorrowHasSolemnity && !todayHasSolemnity && !tomorrowSundayCelebrable) {
+  // 5. Final cleaning: whenever tomorrow has an eve Compline (a solemnity, or
+  // now any Sunday — see step 4) and today has no solemnity of its own, the
+  // eve always supersedes today's ferial Compline: Saturday's own Compline is
+  // never offered once tomorrow is a Sunday, exactly like First Vespers.
+  if (tomorrowHasSolemnity && !todayHasSolemnity) {
     possibleComplines.removeWhere((key, value) => !value.isEveCompline);
   }
 

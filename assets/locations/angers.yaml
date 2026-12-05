@@ -53,10 +53,6 @@ feasts:
     month: 9
     day: 2
     precedence: 12
-  john_chrysostom_bishop_and_doctor_of_the_church:
-    month: 9
-    day: 12
-    precedence: 10
   maurilius_of_angers_bishop:
     month: 9
     day: 13
@@ -83,6 +79,11 @@ feasts:
     precedence: 12
 
 move:
+  # Moved from September 13 to September 12
+  john_chrysostom_bishop:
+    month: 9
+    day: 12
+    precedence: 10
   # Moved from Oct 22 to Oct 21 to avoid conflict with the Dedication of the Cathedral
   john_paul_ii_pope:
     month: 10

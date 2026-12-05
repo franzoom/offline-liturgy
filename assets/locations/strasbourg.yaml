@@ -29,10 +29,6 @@ feasts:
     month: 4
     day: 19
     precedence: 8
-  peter_canisius_priest_and_doctor_of_the_church:
-    month: 4
-    day: 27
-    precedence: 12
   urban_i_pope_and_martyr:
     month: 5
     day: 25
@@ -134,6 +130,11 @@ feasts:
     day: 16
     precedence: 12
 move:
+  # Moved from December 21 to April 27
+  peter_canisius_priest:
+    month: 4
+    day: 27
+    precedence: 12
   # Moved from 12/09 to 11/09 to avoid conflict with a proper feast
   most_holy_name_of_mary:
     month: 9

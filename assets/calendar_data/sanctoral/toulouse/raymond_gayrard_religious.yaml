@@ -1,0 +1,49 @@
+celebration:
+  title: Saint Raymond Gayrard
+  subtitle: religieux
+  description: |-
+    Né à Toulouse et devenu veuf, il s’adonne à des œuvres de charité, en particulier à l’égard des Juifs. Admis par les chanoines de Saint-Sernin, sans qu’on sache s’il a été prêtre, il se fait architecte de la basilique en construction et meurt le 3 juillet 1118.
+  commons:
+    - saints-male_caritative
+  color: white
+
+oration:
+  - |-
+    Seigneur notre Dieu, tu as rempli de ton amour le cœur de saint Raymond ; puisque ta bonté a fait de lui le père des pauvres, permets que nous trouvions toujours un appui, dans sa bienveillante intercession.
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Venez, les bénis de mon Père, dit le Seigneur. Car j’étais malade, et vous m’avez visité. Amen, je vous le dis : chaque fois que vous l’avez fait à l’un de ces plus petits de mes frères, c’est à moi que vous l’avez fait.
+    collect:
+      - |-
+        Seigneur notre Dieu,
+        >tu as rempli de ton amour le cœur de saint Raymond ;
+        puisque ta bonté a fait de lui le père des pauvres,
+        >permets que nous trouvions toujours un appui,
+        >dans sa bienveillante intercession.
+        Par Jésus Christ, ton Fils, notre Seigneur, +
+        >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+        >Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Voici, Seigneur, l’offrande que nous te consacrons,
+        >le sacrifice que nous célébrons
+        >en l’honneur de saint Raymond,
+        lui qui travailla à la construction d’une basilique
+        >élevée à la louange de ton nom
+        >et qui s’immola lui-même
+        >en offrande vivante et sainte.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - content: |-
+          Vous êtes le temple de Dieu, et l’Esprit de Dieu habite en vous, il est sacré, le temple que vous êtes.
+    prayerAfterCommunion:
+      - |-
+        Tu nous donnes en exemple, Seigneur,
+        >la charité de saint Raymond ;
+        par notre participation à cette communion,
+        >rends-nous capables d’apporter à tous ceux qui souffrent
+        >le soutien de ta miséricorde.
+        Par le Christ, notre Seigneur.

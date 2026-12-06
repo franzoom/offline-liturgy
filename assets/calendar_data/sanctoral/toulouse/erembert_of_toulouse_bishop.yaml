@@ -1,0 +1,49 @@
+celebration:
+  title: Saint Érembert
+  subtitle: évêque
+  description: |-
+    Moine de l’abbaye de Fontenelle, fondée par saint Wandrille, Érembert est évêque de Toulouse au VII^e siècle.
+  commons:
+    - pastors_bishop
+  color: white
+
+oration:
+  - |-
+    Seigneur notre Dieu, toi qui as comblé saint Érembert de nombreuses grâces en l’appelant d’abord à la charge de pasteur et en lui inspirant ensuite de renoncer à l’épiscopat ; accorde-nous, par son intercession, de toujours écouter ta voix, au milieu des changements du monde, sans jamais nous détourner de ta volonté.
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Le Seigneur s’est choisi saint Érembert comme prêtre,
+          et, lui ouvrant ses trésors, il lui a donné de faire beaucoup de bien.
+    collect:
+      - |-
+        Seigneur notre Dieu,
+        >toi qui as comblé saint Érembert de nombreuses grâces
+        >en l’appelant d’abord à la charge de pasteur
+        >et en lui inspirant ensuite de renoncer à l’épiscopat ;
+        accorde-nous, par son intercession,
+        >de toujours écouter ta voix,
+        >au milieu des changements du monde,
+        >sans jamais nous détourner de ta volonté.
+        Par Jésus Christ, ton Fils, notre Seigneur, +
+        >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+        >Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        En célébrant, Seigneur, la mémoire des saints,
+        >nous offrons ce sacrifice à ta louange ;
+        c’est en lui que nous mettons notre espoir :
+        >qu’il nous délivre du mal aujourd’hui et demain.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - content: |-
+          Le bon pasteur, le vrai berger, donne sa vie pour ses brebis.
+    prayerAfterCommunion:
+      - |-
+        Que cette communion, Seigneur notre Dieu,
+        >ravive en nous l’ardeur de charité
+        et nous brûle de ce feu qui dévorait saint Érembert,
+        >alors qu’il se dépensait pour ton Église.
+        Par le Christ, notre Seigneur.

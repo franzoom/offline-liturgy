@@ -1,0 +1,51 @@
+celebration:
+  title: Bienheureux Raymond et ses compagnons
+  subtitle: martyrs
+  description: |-
+    Raymond Costeran, ancien troubadour que l’évêque de Toulouse a fait chanoine et archidiacre de Lezat, devient dominicain. Parcourant le pays avec l’inquisiteur Guillaume Arnaud, pour combattre l’hérésie cathare, il tombe dans un guet-apens avec ses compagnons et est assassiné à Avignonet, dans la nuit du 28 au 29 mai 1242.
+  commons:
+    - martyrs
+  color: red
+
+oration:
+  - |-
+    Seigneur notre Dieu, c’est pour ton amour et pour la défense de la foi, que le bienheureux Raymond et ses compagnons sont tombés sous les coups qui les ont frappés ; obtiens-nous par leur intercession, de rester fermes dans la foi et de t’aimer sans cesse de tout cœur.
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Ils se réjouissent dans les cieux, les saints qui ont suivi les traces du Christ ;
+          et parce qu’ils ont répandu leur sang pour son amour,
+          ils sont dans l’allégresse avec lui pour l’éternité. (T.P. alléluia)
+    collect:
+      - |-
+        Seigneur notre Dieu,
+        >c’est pour ton amour et pour la défense de la foi,
+        >que le bienheureux Raymond et ses compagnons
+        >sont tombés sous les coups qui les ont frappés ;
+        obtiens-nous par leur intercession,
+        >de rester fermes dans la foi
+        >et de t’aimer sans cesse de tout cœur.
+        Par Jésus Christ, ton Fils, notre Seigneur, +
+        >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+        >Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Accepte, Seigneur,
+        >l’offrande que nous te présentons
+        >en faisant mémoire de tes saints martyrs ;
+        et nous qui sommes tes serviteurs,
+        >rends-nous inébranlables dans la confession de ton nom.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - content: |-
+          À ceux qui ont tenu bon avec lui dans les épreuves, le Seigneur déclare : « Je dispose pour vous du Royaume : vous mangerez et boirez à ma table dans mon Royaume. »
+    prayerAfterCommunion:
+      - |-
+        Tu as fait briller en tes martyrs, Seigneur,
+        >la splendeur du mystère de la Croix ;
+        maintenant que nous sommes fortifiés par ce sacrifice,
+        >accorde-nous, de rester toujours unis au Christ,
+        >et de travailler dans l’Église au salut de tous les hommes.
+        Par le Christ, notre Seigneur.

@@ -1,0 +1,53 @@
+celebration:
+  title: Saint Paul de Narbonne
+  subtitle: évêque
+  description: |-
+    Premier évêque de Narbonne, vraisemblablement dans la première moitié du III^e siècle. Une vieille tradition le fait venir en même temps que Saturnin à Toulouse.
+  commons:
+    - pastors_bishop
+  color: white
+
+oration:
+  - |-
+    C’est par ta grâce, Seigneur, que l’évêque saint Paul nous a fait naître à la vie du Christ, par l’annonce de l’Évangile. Puisque son ministère a fait de nous des serviteurs de la vraie foi, que ses prières et ses mérites nous obtiennent d’avoir part à la vie du ciel.
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Le Seigneur a conclu avec saint Paul une alliance de paix. Il en a fait un chef qui possède à jamais la dignité du sacerdoce.
+    collect:
+      - |-
+        C’est par ta grâce, Seigneur, que l’évêque saint Paul,
+        >nous a fait naître à la vie du Christ,
+        >par l’annonce de l’Évangile.
+        Puisque son ministère a fait de nous,
+        >des serviteurs de la vraie foi,
+        >que ses prières et ses mérites,
+        >nous obtiennent d’avoir part à la vie du ciel.
+        Par Jésus Christ, ton Fils, notre Seigneur, +
+        >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+        >Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Tu nous as nourris, Seigneur, de ta parole,
+        >pour l’allégresse et la joie de nos cœurs.
+        Avec bienveillance, reçois maintenant notre offrande
+        >afin qu’en célébrant la mémoire de saint Paul,
+        >nous approchions, dans notre indignité,
+        >de l’autel de ce sacrifice,
+        >où nous serons nourris de tes sacrements,
+        >source de bonheur éternel.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - content: |-
+          Je suis avec vous tous les jours, dit le Seigneur, jusqu’à la fin des temps.
+    prayerAfterCommunion:
+      - |-
+        Toi qui donnes, Seigneur, aux pasteurs et aux fidèles
+        >le même aliment spirituel,
+        fais-nous puiser la sainteté et la bonté
+        >des brebis de ton bercail
+        >à la source où saint Paul a trouvé
+        >l’amour et le dévouement d’un berger.
+        Par le Christ, notre Seigneur.

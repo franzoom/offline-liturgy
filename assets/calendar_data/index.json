@@ -1120,7 +1120,7 @@
   "grenoble/francois_regis_clet_priest": {
     "color": "red",
     "commons": [
-      "martyr"
+      "martyrs"
     ],
     "dir": "sanctoral",
     "title": "Saint François-Régis clet"
@@ -1168,7 +1168,7 @@
   "grenoble/martin_bishop_and_all_saints_bishops_of_vienne": {
     "color": "white",
     "commons": [
-      "saints-male_multiple"
+      "pastors_multiple"
     ],
     "dir": "sanctoral",
     "title": "Saint Martin et tous les saints évêques de Vienne"
@@ -1192,7 +1192,7 @@
   "grenoble/philippine_duchesne_virgin": {
     "color": "white",
     "commons": [
-      "saints-female"
+      "virgins"
     ],
     "dir": "sanctoral",
     "title": "Sainte Philippine Duchesne"
@@ -4740,6 +4740,160 @@
     ],
     "dir": "sanctoral",
     "title": "Saint Nicolas de Flüe"
+  },
+  "toulouse/anniversary_of_the_dedication_of_the_cathedral": {
+    "color": "white",
+    "commons": [
+      "dedicace_outside",
+      "dedicace_inside"
+    ],
+    "dir": "sanctoral",
+    "title": "Dédicace de la cathédrale Saint-Étienne de Toulouse"
+  },
+  "toulouse/aventin_of_larboust_martyr": {
+    "color": "red",
+    "commons": [
+      "martyr"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Aventin"
+  },
+  "toulouse/bertrand_of_comminges_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Bertrand de Comminges"
+  },
+  "toulouse/erembert_of_toulouse_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Érembert"
+  },
+  "toulouse/exuperius_of_toulouse_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Exupère"
+  },
+  "toulouse/germaine_cousin_virgin": {
+    "color": "white",
+    "commons": [
+      "virgins"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Germaine Cousin"
+  },
+  "toulouse/germerius_of_toulouse_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Germier"
+  },
+  "toulouse/hilary_and_silvius_of_toulouse_bishops": {
+    "color": "white",
+    "commons": [
+      "pastors_multiple"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Hilaire et saint Silve"
+  },
+  "toulouse/john_francis_regis_priest": {
+    "color": "white",
+    "commons": [
+      "pastors"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Jean-François Régis"
+  },
+  "toulouse/joseph_marie_cassant_priest": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious_monk"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Joseph-Marie Cassant"
+  },
+  "toulouse/louis_of_toulouse_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Louis d’Anjou"
+  },
+  "toulouse/paul_of_narbonne_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Paul de Narbonne"
+  },
+  "toulouse/peter_nolasco_religious": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Pierre Nolasque"
+  },
+  "toulouse/raymond_costeran_and_companions_martyrs": {
+    "color": "red",
+    "commons": [
+      "martyrs"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Raymond et ses compagnons"
+  },
+  "toulouse/raymond_gayrard_religious": {
+    "color": "white",
+    "commons": [
+      "saints-male_caritative"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Raymond Gayrard"
+  },
+  "toulouse/raymond_of_barbastro_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Raymond de Barbastro"
+  },
+  "toulouse/saturnin_of_toulouse_bishop_and_martyr": {
+    "color": "red",
+    "commons": [
+      "martyr",
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Saturnin"
+  },
+  "toulouse/urban_ii_pope": {
+    "color": "white",
+    "commons": [
+      "pastors_pope"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Urbain II"
+  },
+  "toulouse/urban_v_pope": {
+    "color": "white",
+    "commons": [
+      "pastors_pope"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Urbain V"
   },
   "troyes/aderald_priest": {
     "color": "white",

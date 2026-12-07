@@ -1,0 +1,48 @@
+celebration:
+  title: Saint Germier
+  subtitle: évêque
+  description: |-
+    Né à Angoulême, saint Germier fut évêque de Toulouse vers l’an 561. Il choisit saint Saturnin comme défenseur et appui pour remplir son ministère. Il évangélisa la vallée de la Gimone et bâtit un monastère à Ox, près de Muret. Il opéra plusieurs miracles et fit jaillir une source d’eau vive, lieu de pèlerinage toujours fréquenté de nos jours à quelques kilomètres de Boulaur sur la route de Simorre.
+  commons:
+    - pastors_bishop
+  color: white
+
+oration:
+  - |-
+    Lumière des fidèles et pasteur des âmes, Dieu qui as mis saint Germier à la tête de ton peuple, pour le nourrir de sa parole et le guider par son exemple, accorde-nous, par son intercession, de garder la foi qu’il sut transmettre, et de suivre le chemin qu’il a tracé.
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          « L’Esprit du Seigneur est sur moi, dit Jésus, parce que le Seigneur m’a consacré par l’onction. Il m’a envoyé porter la Bonne Nouvelle aux pauvres, apporter aux opprimés la libération. »
+    collect:
+      - |-
+        Lumière des fidèles et pasteur des âmes,
+        Dieu qui as mis saint Germier à la tête de ton peuple,
+        >pour le nourrir de sa parole
+        >et le guider par son exemple,
+        accorde-nous, par son intercession,
+        >de garder la foi qu’il sut transmettre,
+        >et de suivre le chemin qu’il a tracé.
+        Par Jésus Christ, ton Fils, notre Seigneur, +
+        >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+        >Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Seigneur souverain,
+        >nous te supplions humblement :
+        puisque ces dons offerts en l’honneur des saints
+        >attestent ta puissance de gloire,
+        >qu’ils nous fassent bénéficier de ton salut.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - content: |-
+          « Je suis avec vous tous les jours, dit le Seigneur Jésus, jusqu’à la fin des temps. »
+    prayerAfterCommunion:
+      - |-
+        Que cette communion à tes mystères, Seigneur,
+        >nous achemine vers les joies éternelles
+        >que saint Germier put obtenir
+        >en te servant fidèlement.
+        Par le Christ, notre Seigneur.

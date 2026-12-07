@@ -1,0 +1,146 @@
+celebration:
+  title: Saint Bertrand de Comminges
+  subtitle: évêque
+  description: |-
+    Né au milieu du XI^e siècle, à L’Isle-Jourdain, alors du diocèse de Toulouse, il est, par sa mère, de la famille des comtes de Toulouse. Après avoir pratiqué le métier des armes, il devient chanoine et archidiacre de la cathédrale. Vers 1075, il est choisi comme évêque du Comminges. Il bâtit sa cathédrale et impose à ses chanoines une vie régulière. On le trouve à tous les conciles réformateurs de la région, notamment à celui de Poitiers de 1103. Il meurt dans sa cathédrale le 16 octobre d’une année proche de 1125.
+  commons:
+    - pastors_bishop
+  color: white
+
+oration:
+  - |-
+    Lumière des fidèles et pasteur des âmes, Dieu qui as mis saint Bertrand à la tête de ton peuple, pour le nourrir de sa parole et le guider par son exemple, accorde-nous, par son intercession, de garder la foi qu’il sut nous transmettre et de suivre le chemin qu’il a tracé.
+
+mass:
+  - massType: DAY_MASS
+    note: Hors des églises ou lieux dont le saint est titulaire ou patron, on choisit entre les deux premières lectures.
+    entranceAntiphon:
+      - content: |-
+          Le Seigneur a choisi son serviteur, pour en faire le berger de son peuple, son héritage ;
+          berger au cœur irréprochable, sa main prudente les conduit.
+    collect:
+      - |-
+        Lumière des fidèles et pasteur des âmes,
+        >Dieu qui as mis saint Bertrand à la tête de ton peuple,
+        >pour le nourrir de sa parole
+        >et le guider par son exemple,
+        accorde-nous, par son intercession,
+        >de garder la foi qu’il sut nous transmettre
+        >et de suivre le chemin qu’il a tracé.
+        Par Jésus Christ, ton Fils, notre Seigneur, +
+        >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+        >Dieu, pour les siècles des siècles.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Ez 34, 11-16
+            content: |-
+              Ainsi parle le Seigneur Dieu :
+              Voici que moi-même, je m’occuperai de mes brebis,
+              >et je veillerai sur elles.
+              Comme un berger veille sur les brebis de son troupeau
+              >quand elles sont dispersées,
+              ainsi je veillerai sur mes brebis,
+              >et j’irai les délivrer
+              dans tous les endroits où elles ont été dispersées
+              >un jour de nuages et de sombres nuées.
+              Je les ferai sortir d’entre les peuples,
+              >je les rassemblerai des différents pays
+              >et je les ramènerai sur leur terre ;
+              je les ferai paître sur les montagnes d’Israël,
+              >dans les vallées, dans les endroits les meilleurs.
+              Je les ferai paître dans un bon pâturage,
+              >et leurs prairies seront sur les hauteurs d’Israël.
+              Là, mes brebis se reposeront dans de belles prairies,
+              >elles brouteront dans de gras pâturages, sur les monts d’Israël.
+              C’est moi qui ferai paître mon troupeau,
+              >et c’est moi qui le ferai reposer,
+              >– oracle du Seigneur Dieu.
+              La brebis perdue, je la chercherai ;
+              >l’égarée, je la ramènerai.
+              Celle qui est blessée, je la panserai.
+              Celle qui est malade, je lui rendrai des forces.
+              Celle qui est grasse et vigoureuse,
+              >je la garderai, je la ferai paître selon le droit.
+          - biblicalRef: 1Co 3, 9b-11.16-17
+            content: |-
+              Frères, vous êtes un champ que Dieu cultive,
+              >une maison que Dieu construit.
+              Selon la grâce que Dieu m’a donnée,
+              >moi, comme un bon architecte,
+              >j’ai posé la pierre de fondation.
+              Un autre construit dessus.
+              Mais que chacun prenne garde
+              >à la façon dont il contribue à la construction.
+              La pierre de fondation, personne ne peut en poser d’autre
+              >que celle qui s’y trouve : Jésus Christ.
+              Ne savez-vous pas que vous êtes un sanctuaire de Dieu,
+              >et que l’Esprit de Dieu habite en vous ?
+              Si quelqu’un détruit le sanctuaire de Dieu,
+              >cet homme, Dieu le détruira,
+              car le sanctuaire de Dieu est saint,
+              >et ce sanctuaire, c’est vous.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 77 (78), 69-70, 71-72
+            chorus:
+              - content: |-
+                  Avec sagesse, il a guidé son peuple.
+            content: |-
+              Le Seigneur a bâti comme le ciel son temple ;
+              comme la terre, il l’a fondé pour toujours.
+              Il choisit David son serviteur ;
+              il le prend dans les parcs à moutons.
+
+              Il l’appelle à quitter ses brebis
+              pour en faire le berger
+              de Jacob, son peuple, d’Israël, son héritage.
+              Berger au cœur intègre,
+              sa main prudente les conduit.
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Jn 10, 11-16
+            acclamationAntiphon: |-
+              Je vous appelle mes amis,
+              car tout ce que j’ai entendu de mon Père,
+              je vous l’ai fait connaître.
+            content: |-
+              Jésus disait aux Juifs :
+              Moi, je suis le bon pasteur, le vrai berger,
+              >qui donne sa vie pour ses brebis.
+              Le berger mercenaire n’est pas le pasteur,
+              >les brebis ne sont pas à lui :
+              s’il voit venir le loup, il abandonne les brebis et s’enfuit ;
+              >le loup s’en empare et les disperse.
+              Ce berger n’est qu’un mercenaire,
+              >et les brebis ne comptent pas vraiment pour lui.
+              Moi, je suis le bon pasteur ;
+              >je connais mes brebis,
+              >et mes brebis me connaissent,
+              comme le Père me connaît,
+              >et que je connais le Père ;
+              et je donne ma vie pour mes brebis.
+              J’ai encore d’autres brebis,
+              >qui ne sont pas de cet enclos :
+              celles-là aussi, il faut que je les conduise.
+              Elles écouteront ma voix :
+              >il y aura un seul troupeau
+              >et un seul pasteur.
+    offeringPrayer:
+      - |-
+        En nous approchant de ton autel, Seigneur,
+        >puissions-nous recevoir cet esprit d’amour
+        >qui enflammait l’évêque saint Bertrand,
+        afin que d’un cœur sincère et brûlant de charité
+        >nous te présentions un sacrifice qui te plaise.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - content: |-
+          Je suis venu pour qu’ils aient la vie et qu’ils l’aient en abondance, dit le Seigneur.
+    prayerAfterCommunion:
+      - |-
+        Que cette Eucharistie, Seigneur,
+        >nous prépare aux joies éternelles,
+        que saint Bertrand nous a méritées
+        >par son fidèle ministère.
+        Par le Christ, notre Seigneur.

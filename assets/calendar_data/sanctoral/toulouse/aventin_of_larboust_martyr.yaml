@@ -1,0 +1,47 @@
+celebration:
+  title: Saint Aventin
+  subtitle: martyr
+  description: |-
+    Aventin est un ermite de la vallée de Larboust, au VIII^e siècle, considéré comme victime des Arabes.
+  commons:
+    - martyr
+  color: red
+
+oration:
+  - |-
+    Sois attentif, Seigneur, à nos supplications : alors que nous célébrons l’entrée au ciel du bienheureux martyr Aventin, délivre-nous de la crainte des injustes persécuteurs et de tout assaut du mal.
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Saint Aventin est vraiment un martyr, car il a versé son sang pour le nom du Christ ;
+          il n’a pas craint les menaces, et il est parvenu au Royaume du ciel.
+    collect:
+      - |-
+        Sois attentif, Seigneur, à nos supplications :
+        alors que nous célébrons l’entrée au ciel,
+        >du bienheureux martyr Aventin,
+        >délivre-nous de la crainte des injustes persécuteurs
+        >et de tout assaut du mal.
+        Par Jésus Christ, ton Fils, notre Seigneur, +
+        >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+        >Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Accepte, Seigneur, les offrandes que nous apportons
+        >en la fête de saint Aventin :
+        qu’elles soient précieuses à tes yeux,
+        >comme le fut le sang de ton martyr.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - content: |-
+          Je suis la vigne et vous êtes les sarments, dit le Seigneur. Celui qui demeure en moi et en qui je demeure, celui-là donne beaucoup de fruit.
+    prayerAfterCommunion:
+      - |-
+        Déjà renouvelés par tes mystères très saints,
+        >nous te supplions, Seigneur :
+        puissions-nous imiter le courage de saint Aventin,
+        >afin de connaître un jour le bonheur du ciel
+        >que tu réserves à ceux qui souffrent pour toi.
+        Par le Christ, notre Seigneur.

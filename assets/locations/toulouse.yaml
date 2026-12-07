@@ -1,0 +1,90 @@
+language: french
+geography: diocese
+parent: france
+frenchName: diocèse de Toulouse
+frenchLocative: dans le diocèse de Toulouse
+
+feasts:
+  # texte au Missel romain
+  thomas_aquinas_priest:
+    month: 1
+    day: 28
+    precedence: 8
+  peter_nolasco_religious:
+    month: 1
+    day: 30
+    precedence: 11
+  erembert_of_toulouse_bishop:
+    month: 5
+    day: 15
+    precedence: 12
+  germerius_of_toulouse_bishop:
+    month: 5
+    day: 16
+    precedence: 12
+  hilary_and_silvius_of_toulouse_bishops:
+    month: 5
+    day: 20
+    precedence: 11
+  raymond_costeran_and_companions_martyrs:
+    month: 5
+    day: 29
+    precedence: 12
+  aventin_of_larboust_martyr:
+    month: 6
+    day: 13
+    precedence: 11
+  germaine_cousin_virgin:
+    month: 6
+    day: 15
+    precedence: 8
+  john_francis_regis_priest:
+    month: 6
+    day: 16
+    precedence: 11
+  joseph_marie_cassant_priest:
+    month: 6
+    day: 17
+    precedence: 11
+  raymond_of_barbastro_bishop:
+    month: 6
+    day: 20
+    precedence: 12
+  raymond_gayrard_religious:
+    month: 7
+    day: 4
+    precedence: 11
+  urban_ii_pope:
+    month: 7
+    day: 28
+    precedence: 11
+  louis_of_toulouse_bishop:
+    month: 8
+    day: 19
+    precedence: 12
+  # dédicace de la cathédrale Saint-Étienne : texte au Missel romain
+  anniversary_of_the_dedication_of_the_cathedral:
+    month: 8
+    day: 30
+    precedence: 8
+  exuperius_of_toulouse_bishop:
+    month: 9
+    day: 28
+    precedence: 11
+  bertrand_of_comminges_bishop:
+    month: 10
+    day: 16
+    precedence: 8
+  urban_v_pope:
+    month: 11
+    day: 7
+    precedence: 12
+  # solennité à Toulouse (Gloria, Credo), fête dans le reste du diocèse
+  saturnin_of_toulouse_bishop_and_martyr:
+    month: 11
+    day: 29
+    precedence: 8
+  paul_of_narbonne_bishop:
+    month: 12
+    day: 11
+    precedence: 12

@@ -1,0 +1,165 @@
+celebration:
+  title: Saint Saturnin
+  subtitle: évêque et martyr, patron de Toulouse
+  description: |-
+    Saturnin, premier évêque de Toulouse, évangélise la cité dans la première moitié du III^e siècle. Durant la persécution de Dèce, attaché à un taureau, il confesse par le sang sa foi au Christ. Depuis lors, son tombeau est honoré sans interruption par ses successeurs et le peuple de Toulouse. L’église du Taur marque le lieu de son martyre et l’admirable basilique Saint-Sernin protège sa sépulture.
+  commons:
+    - martyr
+    - pastors_bishop
+  locative: à Toulouse
+  color: red
+
+oration:
+  - |-
+    Seigneur notre Dieu, tu nous as appelés des ténèbres du paganisme à l’admirable lumière de l’Évangile, par la prédication de saint Saturnin ; accorde-nous, par son intercession, de grandir dans la grâce et la connaissance de ton Fils, Jésus Christ, notre Seigneur.
+
+mass:
+  - massType: DAY_MASS
+    note: |-
+      Solennité à Toulouse : Gloria et Credo. En dehors de Toulouse et des églises ou lieux dont le saint est titulaire ou patron, on choisit entre les deux premières lectures (Gloria, sans Credo).
+    entranceAntiphon:
+      - content: |-
+          Annoncez parmi les nations : tous les dieux des nations ne sont que néant. Mais lui, le Seigneur, il a fait les cieux.
+    collect:
+      - |-
+        Seigneur notre Dieu,
+        >tu nous as appelés des ténèbres du paganisme
+        >à l’admirable lumière de l’Évangile,
+        >par la prédication de saint Saturnin ;
+        accorde-nous, par son intercession,
+        >de grandir dans la grâce et la connaissance de ton Fils,
+        >Jésus Christ, notre Seigneur.
+        Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+        >Dieu, pour les siècles des siècles.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Is 52, 7-10
+            content: |-
+              Comme ils sont beaux sur les montagnes,
+              les pas du messager, celui qui annonce la paix,
+              >qui porte la bonne nouvelle,
+              >qui annonce le salut,
+              et vient dire à Sion :
+              >« Il règne, ton Dieu ! »
+              Écoutez la voix des guetteurs :
+              >ils élèvent la voix,
+              >tous ensemble ils crient de joie
+              car, de leurs propres yeux,
+              >ils voient le Seigneur qui revient à Sion.
+              Éclatez en cris de joie,
+              >vous, ruines de Jérusalem,
+              car le Seigneur console son peuple,
+              >il rachète Jérusalem !
+              Le Seigneur a montré la sainteté de son bras
+              >aux yeux de toutes les nations.
+              Tous les lointains de la terre
+              >ont vu le salut de notre Dieu.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 125 (126), 1-2a, 2cd-3, 4-5, 6
+            chorus:
+              - content: |-
+                  Ceux qui sèment dans les larmes moissonnent en chantant.
+            content: |-
+              Quand le Seigneur ramena les captifs à Sion,
+              nous étions comme en rêve !
+              Alors notre bouche était pleine de rires,
+              nous poussions des cris de joie.
+
+              Alors on disait parmi les nations :
+              « Quelles merveilles fait pour eux le Seigneur ! »
+              Quelles merveilles le Seigneur fit pour nous :
+              nous étions en grande fête !
+
+              Ramène, Seigneur, nos captifs,
+              comme les torrents au désert.
+              Qui sème dans les larmes
+              moissonne dans la joie.
+
+              Il s’en va, il s’en va en pleurant,
+              il jette la semence ;
+              il s’en vient, il s’en vient dans la joie,
+              il rapporte les gerbes.
+      - partType: READING_2
+        partContents:
+          - biblicalRef: 1Th 2, 8-14
+            content: |-
+              Ayant pour vous une telle affection,
+              nous aurions voulu vous donner non seulement l’Évangile de Dieu,
+              >mais jusqu’à nos propres vies,
+              >car vous nous étiez devenus très chers.
+              Vous vous rappelez, frères, nos peines et nos fatigues :
+              >c’est en travaillant nuit et jour,
+              >pour n’être à la charge d’aucun d’entre vous,
+              >que nous vous avons annoncé l’Évangile de Dieu.
+              Vous êtes témoins, et Dieu aussi,
+              >de notre attitude si sainte, si juste et irréprochable
+              >envers vous, les croyants.
+              Et vous savez bien que nous avons été pour chacun de vous
+              >comme un père avec ses enfants :
+              nous vous avons exhortés et encouragés,
+              nous vous avons suppliés d’avoir une conduite digne de Dieu,
+              >lui qui vous appelle à son Royaume et à sa gloire.
+              Et voici pourquoi nous ne cessons de rendre grâce à Dieu :
+              quand vous avez reçu la parole de Dieu
+              >que nous vous faisions entendre,
+              vous l’avez accueillie pour ce qu’elle est réellement,
+              >non pas une parole d’hommes,
+              >mais la parole de Dieu qui est à l’œuvre en vous, les croyants.
+              En effet, frères, vous avez imité les Églises de Dieu
+              >qui vivent en Judée dans le Christ Jésus,
+              parce que vous avez souffert de la part de vos compatriotes
+              >de la même manière qu’elles ont souffert de la part des Juifs.
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Mc 16, 15-20
+            acclamationAntiphon: |-
+              Allez, enseignez toutes les nations !
+              Et moi, je suis avec vous tous les jours,
+              jusqu’à la fin du monde.
+            content: |-
+              « Allez dans le monde entier. Proclamez l’Évangile à toute la création.
+              Celui qui croira et sera baptisé
+              >sera sauvé ;
+              celui qui refusera de croire
+              >sera condamné.
+              Voici les signes qui accompagneront ceux qui deviendront croyants :
+              en mon nom, ils expulseront les démons ;
+              ils parleront en langues nouvelles ;
+              ils prendront des serpents dans leurs mains
+              >et, s’ils boivent un poison mortel,
+              >il ne leur fera pas de mal ;
+              ils imposeront les mains aux malades,
+              >et les malades s’en trouveront bien. »
+              Le Seigneur Jésus,
+              >après leur avoir parlé,
+              fut enlevé au ciel
+              >et s’assit à la droite de Dieu.
+              Quant à eux,
+              >ils s’en allèrent proclamer partout l’Évangile.
+              Le Seigneur travaillait avec eux
+              >et confirmait la Parole par les signes qui l’accompagnaient.
+    offeringPrayer:
+      - |-
+        C’est toi qui as créé, Seigneur, et nous as donné
+        >les présents qui te sont offerts.
+        Répands en nous la grâce de ce sacrifice :
+        >elle a élevé saint Saturnin à la gloire du martyre ;
+        >qu’elle nous fasse parvenir
+        >à la plénitude de la sainteté.
+        Par le Christ, notre Seigneur.
+    prefaceList:
+      - saturnin_of_toulouse
+    communionAntiphon:
+      - content: |-
+          Nous ne cessons de prier pour vous, de demander que vous ayez en plénitude la connaissance de la volonté de Dieu.
+    prayerAfterCommunion:
+      - |-
+        Regarde ta famille, Seigneur :
+        >saint Saturnin l’a fait naître par la parole de vérité
+        >et l’a nourrie du Corps du Christ.
+        Puisque tu nous as donné la foi, par son ministère,
+        >donne-nous, par cette eucharistie,
+        >d’être généreux dans la charité.
+        Par le Christ, notre Seigneur.

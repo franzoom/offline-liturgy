@@ -136,6 +136,8 @@
                                        # no chords); built from psaume_neutre by build.py in the Psaumes repo, never
                                        # edited by hand (test/score_midi_test.dart)
 
+  tool/static_site/                    # static HTML site prototype (Lauds/Vespers), see its README;
+                                       # deployed by .github/workflows/static-site.yml
   scripts/                             # Python migration/conversion utilities (maintenance only, not for runtime)
   test/
     calendar_output.dart               # integration test: builds Lyon 2026 calendar → test/calendar_output.txt

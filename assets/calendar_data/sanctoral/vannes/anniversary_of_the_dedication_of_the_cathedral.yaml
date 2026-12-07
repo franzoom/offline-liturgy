@@ -1,0 +1,207 @@
+celebration:
+  title: Dédicace de la cathédrale de Vannes
+  subtitle: fête (à la cathédrale, solennité)
+  description: |-
+    Où était située l’« ecclesia venetica » où siégea vers 467 un concile de la province de Tours et où S. Patern fut ordonné évêque ? Rien ne l’indique, mais la cathédrale a dû garder le même emplacement qu’aujourd’hui depuis le resserrement de la cité à l’intérieur des remparts, dès l’époque gallo-romaine. Il ne reste rien de l’église ruinée par les Normands vers 914, ni de l’édifice reconstruit au 11e siècle par l’évêque Judicaël. Dès le 12e siècle, une nouvelle cathédrale fut édifiée, et profondément modifiée depuis. Sa masse, encastrée dans les rues étroites de la cité médiévale, domine la ville, et son architecture, où se retrouvent tous les styles, récapitule plus de huit siècles d’histoire vannetaise : la tour nord, du 12e siècle, la nef et le transept du 15e, la chapelle qui abrite le tombeau de S. Vincent, du 16e, le chevet, du 17e, le chœur et la voûte de la nef, du 18e, la façade principale et la tour sud, du 19e. Il reste des vestiges du cloître de la Renaissance, mais l’ancien baptistère (la chapelle Saint-Jean) a disparu. La consécration de la nef, le 17 mars 1499, est considérée depuis 1914 comme la date de la dédicace.
+  commons:
+    - dedicace_outside
+    - dedicace_inside
+  color: white
+
+oration:
+  - |-
+    Au jour où notre église cathédrale te fut consacrée sous le vocable de l’Apôtre saint Pierre, écoute, Seigneur, la prière de ton peuple : donne-lui de ne faire qu’un avec son évêque dans la fidélité à l’enseignement reçu des Apôtres.
+
+readings:
+  patristicReading:
+    - title: DE ROMANO GUARDINI, SUR LA MESSE
+      subtitle: Comment entrer en communication avec le Seigneur
+      content: |-
+        L’Église prend le monde très au sérieux. Elle sait que tout est créé par Dieu, porté par sa puissance et rempli de sa signification. Mais elle sait aussi que le monde est plein de puissances ensorcelantes et qu’il cherche à s’annexer l’homme. Elle reconnaît avec une égale évidence que le monde est le domaine de Dieu, qu’il lui faut intégrer ce monde au royaume, et cependant qu’il lui faut aussi prélever sur le monde un espace qui, délié des finalités et des emplois du monde, doit appartenir à Dieu seul. Dans cet espace, l’homme doit pouvoir prendre conscience de quelque chose qui diffère de la nature et des œuvres humaines : le sacré... ~
+        Comment un lieu peut-il donc être sacré ? Pas par lui-même. Aucun être créé ne peut être tel, par la force propre de sa nature, qu’il puisse dignement servir de lieu à la sainteté de Dieu. Un lieu ne devient saint que lorsque Dieu le sanctifie. Il le sanctifie en y accédant, en y devenant présent, en y établissant sa demeure. ~
+        Mais Dieu n’est-il pas omniprésent au ciel, sur la terre et en tous lieux ? Oui certainement, Dieu remplit tout, compénètre tout et soutient tout. Il n’habite pas un lieu déterminé, mais chaque lieu est possible en lui. Cela est vrai... Et cependant, il existe une présence et une demeure véritable et réelle de Dieu... L’établissement ultime et essentiel de Dieu, sa présence immédiate et son habitation parmi nous, c’est le Christ... ~
+        Que Dieu soit omniprésent, qu’il règne à chaque endroit de sa création et qu’il la porte par sa puissance et son amour, voilà une vérité admirable ; mais c’en est une plus noble et plus sainte, lorsqu’il nous est révélé que Dieu est véritablement venu dans le Christ, que là où se trouvait le Christ, Dieu était présent d’une manière nouvelle et spéciale, d’une manière que notre intelligence ne peut saisir, parce qu’elle ne sait comment l’accorder avec l’omniprésence divine, mais qui est ressentie par la profondeur vivante de notre esprit comme un mystère ultime de l’amour divin. ~
+        C’est de ce mystère que viendra la réponse à la question : pourquoi l’église est-elle « la maison de Dieu » ? et pourquoi est-ce un lieu saint ? D’abord parce que l’évêque l’a consacrée, c’est-à-dire qu’il l’a isolée de la trame générale de la nature et du monde des hommes, qu’il l’a soustraite aux usages et aux finalités de l’existence quotidienne, en vertu des pouvoirs de son ministère et qu’il l’a destinée à Dieu. Elle devient alors la propriété de Dieu, l’expression de sa transcendance, le symbole de sa sainteté et le rappel de sa souveraineté. Mais cela n’est encore que le préliminaire. L’église est vraiment rendue sainte par la célébration du mémorial du Seigneur. Dans la consécration de la messe, il vient lui-même et devient présent d’une manière absolument unique. Il vient demeurer au milieu de la communauté réunie, il vient avec son amour rédempteur, avec le signe transcendant de son destin de sauveur. Dans la communion, il se donne à la communauté comme nourriture, puis il s’en va. Ainsi, c’est toujours le « passage du Seigneur », mais l’église est le lieu où se réalise cette venue, cette habitation et ce départ.
+      responsory: |-
+        R/ Voici la demeure de Dieu avec les hommes, il demeurera avec eux et ils seront son peuple.
+        * Dieu lui-même sera avec eux.
+        V/ Sa maison s’appellera « maison de prière pour tous les peuples ».
+        * Dieu lui-même sera avec eux.
+
+mass:
+- massType: DAY_MASS
+  note: |-
+    Messe à la cathédrale (solennité). Hors de la cathédrale (fête) : Commun de la dédicace – B. En dehors de l’église consacrée.
+  entranceAntiphon:
+  - biblicalReference: Ps 67, 36
+    content: |-
+      Dieu est admirable dans son temple saint,
+      >le Dieu d’Israël,
+      c’est lui qui donne à son peuple force et puissance.
+      Béni soit Dieu !
+  collect:
+  - |-
+    Seigneur Dieu, +
+    chaque année, tu fais revivre pour nous
+    >le jour où cette cathédrale a été consacrée
+    >sous le vocable de l’apôtre saint Pierre ; *
+    écoute les prières de ton peuple :
+    >fais que l’on te serve toujours en ce lieu
+    >dans la pureté du cœur /
+    >et que nous obtenions ici la plénitude de la rédemption.
+    Par Jésus Christ, ton Fils, notre Seigneur, +
+    >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+    >Dieu, pour les siècles des siècles.
+  readingParts:
+  - partType: READING_1
+    partContents:
+    - biblicalRef: 1 R 8, 22-23. 27-30
+      headline: |-
+        « Que tes yeux soient ouverts sur cette Maison »
+      content: |-
+        En ces jours-là,
+        lors de la consécration du Temple,
+        Salomon se plaça devant l’autel du Seigneur,
+        en face de toute l’assemblée d’Israël ;
+        il étendit les mains vers le ciel
+        et fit cette prière :
+        « Seigneur, Dieu d’Israël,
+        il n’y a pas de Dieu comme toi,
+        ni là-haut dans les cieux, ni sur la terre ici-bas ;
+        car tu gardes ton Alliance
+        et ta fidélité envers tes serviteurs,
+        quand ils marchent devant toi de tout leur cœur.
+        Est-ce que, vraiment, Dieu habiterait sur la terre ?
+        Les cieux et les hauteurs des cieux ne peuvent te contenir :
+        encore moins cette Maison que j’ai bâtie !
+        Sois attentif à la prière et à la supplication de ton serviteur.
+        Écoute, Seigneur mon Dieu, la prière et le cri
+        qu’il lance aujourd’hui vers toi.
+        Que tes yeux soient ouverts nuit et jour sur cette Maison,
+        sur ce lieu dont tu as dit :
+        “C’est ici que sera mon nom.”
+        Écoute donc la prière que ton serviteur fera en ce lieu.
+        Écoute la supplication de ton serviteur
+        et de ton peuple Israël,
+        lorsqu’ils prieront en ce lieu.
+        Toi, dans les cieux où tu habites,
+        écoute et pardonne. »
+  - partType: PSALM
+    partContents:
+    - biblicalRef: Ps 83 (84), 3, 4, 5.10, 11
+      chorus:
+      - chorusRef: 83, 2
+        content: |-
+          De quel amour sont aimées tes demeures,
+          Seigneur, Dieu de l’univers !
+      content: |-
+        Mon âme s’épuise à désirer
+        les parvis du Seigneur ;
+        mon cœur et ma chair sont un cri
+        vers le Dieu vivant !
+
+        L’oiseau lui-même s’est trouvé une maison,
+        et l’hirondelle, un nid pour abriter sa couvée :
+        tes autels, Seigneur de l’univers,
+        mon Roi et mon Dieu !
+
+        Heureux les habitants de ta maison :
+        ils pourront te chanter encore :
+        Dieu, vois notre bouclier,
+        regarde le visage de ton messie.
+
+        Oui, un jour dans tes parvis
+        en vaut plus que mille.
+        J’ai choisi de me tenir sur le seuil,
+        dans la maison de mon Dieu.
+  - partType: READING_2
+    partContents:
+    - biblicalRef: 1 P 2, 4-9
+      headline: |-
+        « Comme pierres vivantes, entrez dans la construction de la demeure spirituelle »
+      content: |-
+        Frères,
+        approchez-vous du Seigneur Jésus :
+        il est la pierre vivante rejetée par les hommes,
+        mais choisie et précieuse devant Dieu.
+        Vous aussi, comme pierres vivantes,
+        entrez dans la construction de la demeure spirituelle,
+        pour devenir le sacerdoce saint
+        et présenter des sacrifices spirituels,
+        agréables à Dieu, par Jésus Christ.
+        En effet, il y a ceci dans l’Écriture :
+        Je vais poser en Sion une pierre angulaire,
+        une pierre choisie, précieuse ;
+        celui qui met en elle sa foi
+        ne saurait connaître la honte.
+        Ainsi donc, honneur à vous les croyants,
+        mais, pour ceux qui refusent de croire, il est écrit :
+        La pierre qu’ont rejetée les bâtisseurs
+        est devenue la pierre d’angle,
+        une pierre d’achoppement,
+        un rocher sur lequel on trébuche.
+        Ils achoppent, ceux qui refusent d’obéir à la Parole,
+        et c’est bien ce qui devait leur arriver.
+        Mais vous, vous êtes une descendance choisie,
+        un sacerdoce royal,
+        une nation sainte,
+        un peuple destiné au salut,
+        pour que vous annonciez les merveilles
+        de celui qui vous a appelés des ténèbres
+        à son admirable lumière.
+  - partType: GOSPEL
+    partContents:
+    - biblicalRef: Mt 16, 13-19
+      headline: |-
+        « Tu es Pierre, et je te donnerai les clés du royaume des Cieux »
+      acclamationAntiphon: |-
+        Tu es Pierre, et sur cette pierre, je bâtirai mon Église,
+        et la puissance de la Mort ne l’emportera pas sur elle.
+      acclamationAntiphonReference: Mt 16, 18
+      content: |-
+        En ce temps-là,
+        Jésus, arrivé dans la région de Césarée-de-Philippe,
+        demandait à ses disciples :
+        « Au dire des gens, qui est le Fils de l’homme ? »
+        Ils répondirent :
+        « Pour les uns, Jean le Baptiste ;
+        pour d’autres, Élie ;
+        pour d’autres encore, Jérémie ou l’un des prophètes. »
+        Jésus leur demanda :
+        « Et vous, que dites-vous ? Pour vous, qui suis-je ? »
+        Alors Simon-Pierre prit la parole et dit :
+        « Tu es le Christ, le Fils du Dieu vivant ! »
+        Prenant la parole à son tour, Jésus lui dit :
+        « Heureux es-tu, Simon fils de Yonas :
+        ce n’est pas la chair et le sang qui t’ont révélé cela,
+        mais mon Père qui est aux cieux.
+        Et moi, je te le déclare :
+        Tu es Pierre,
+        et sur cette pierre je bâtirai mon Église ;
+        et la puissance de la Mort ne l’emportera pas sur elle.
+        Je te donnerai les clés du royaume des Cieux :
+        tout ce que tu auras lié sur la terre
+        sera lié dans les cieux,
+        et tout ce que tu auras délié sur la terre
+        sera délié dans les cieux. »
+  offeringPrayer:
+  - |-
+    Alors que nous rappelons devant toi, Seigneur,
+    >le jour où tu as rempli ta maison de gloire et de sainteté, +
+    nous te prions de nous transformer nous-mêmes /
+    >en offrandes qui te soient toujours agréables.
+    Par le Christ, notre Seigneur.
+  prefaceList:
+  - dedicace_1
+  communionAntiphon:
+  - biblicalReference: cf. 1 Co 3, 16-17
+    content: |-
+      Vous êtes un sanctuaire de Dieu, et l’Esprit de Dieu habite en vous.
+      Le sanctuaire de Dieu est saint et ce sanctuaire, c’est vous.
+  prayerAfterCommunion:
+  - |-
+    Accorde au peuple qui t’est consacré, Seigneur,
+    >de recueillir les fruits et la joie de ta bénédiction, *
+    afin qu’ayant pris part à la liturgie de cette fête, /
+    >il sache en vivre spirituellement.
+    Par le Christ, notre Seigneur.

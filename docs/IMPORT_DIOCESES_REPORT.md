@@ -34,7 +34,7 @@ Rapport de l'import décrit dans [PROMPT_import_dioceses.md](PROMPT_import_dioce
    et on y superpose le propre diocésain. Un champ diocésain quasi identique au texte de base
    (similarité ≥ 0,9) est ignoré, pour garder la version déjà relue. Si rien ne diffère, aucun fichier local
    n'est créé : la préséance seule est surchargée.
-5. La typographie (espaces insécables, apostrophes) est normalisée avec `scripts/fix_nbsp.py`.
+5. La typographie (espaces insécables, apostrophes) est normalisée avec `scripts/text_normalization.py`.
 
 ## Détail par diocèse
 

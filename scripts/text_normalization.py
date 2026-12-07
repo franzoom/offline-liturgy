@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Normalize French insecable-space typography in the liturgical YAML assets.
+"""Normalize text typography in the liturgical YAML assets.
 
 Scans every *.yaml file under a root directory (default: assets/), skipping
 the non-French psalms/{latin,greek,hebrew,hebrew-greek} subtrees, and fixes
@@ -11,6 +11,9 @@ line's role (key, list item, or raw block-scalar content) before touching
 anything.
 
 Rules:
+  0. A Latin letter followed by combining accents (NFD) -> the precomposed
+     character (NFC). Applied to the whole file; other scripts (Hebrew,
+     Greek) are never touched.
   1. Before ? ; ! -> narrow no-break space (U+202F).
   2. Before :     -> no-break space (U+00A0).
   3. Before »     -> no-break space (U+00A0).
@@ -40,15 +43,16 @@ positions is collapsed into the single correct character; if none is
 present, one is inserted.
 
 Usage:
-  python3 scripts/fix_nbsp.py                 # dry-run, prints a diff
-  python3 scripts/fix_nbsp.py --write         # apply changes in place
-  python3 scripts/fix_nbsp.py --root assets/calendar_data/commons --write
+  python3 scripts/text_normalization.py                 # dry-run, prints a diff
+  python3 scripts/text_normalization.py --write         # apply changes in place
+  python3 scripts/text_normalization.py --root assets/calendar_data/commons --write
 """
 
 from __future__ import annotations
 
 import argparse
 import re
+import unicodedata
 from pathlib import Path
 
 import yaml
@@ -82,6 +86,8 @@ RE_LEADING_MARKER = re.compile(r"^(\s*)(\*|R/|V/)" + SPACE_RUN)
 RE_TRAILING_MARK = re.compile(r"^(.*?)" + SPACE_RUN + r"([*+/])[ \t]*$")
 RE_DOUBLE_SPACE = re.compile(r"(?<=\S) {2,}(?=\S)")
 RE_BEFORE_TILDE = re.compile(r"(?<=\S)" + SPACE_RUN + r"~")
+# A Latin letter (basic or accented) followed by combining diacritical marks
+RE_DECOMPOSED_LATIN = re.compile(r"[A-Za-z\u00C0-\u024F][\u0300-\u036F]+")
 
 KEY_LINE_RE = re.compile(r"^(\s*(?:-\s+)?)([a-zA-Z][a-zA-Z0-9]*):(.*)$")
 LIST_SCALAR_RE = re.compile(r"^(\s*-\s+)(.*)$")
@@ -91,6 +97,10 @@ BLOCK_HEADER_RE = re.compile(r"^\s*[|>][+-]?\s*(?:#.*)?$")
 def is_single_quoted_scalar(value: str) -> bool:
     s = value.strip()
     return len(s) >= 2 and s[0] == "'" and s[-1] == "'"
+
+
+def compose_latin_accents(text: str) -> str:
+    return RE_DECOMPOSED_LATIN.sub(lambda m: unicodedata.normalize("NFC", m.group()), text)
 
 
 def fix_apostrophes(text: str) -> str:
@@ -298,15 +308,22 @@ def compute_fixed_lines(original: str) -> tuple[list[str], list[tuple[int, str, 
     return new_lines, changes
 
 
-def process_file(path: Path, write: bool) -> tuple[list[tuple[int, str, str]], list[tuple[int, str, str]]]:
-    """Return (quoted-value conversions, numbered on the original file;
+def process_file(path: Path, write: bool) -> tuple[list[tuple[int, str, str]], ...]:
+    """Return (accent compositions and quoted-value conversions, numbered on
+    the original file;
     line fixes, numbered on the converted file)."""
     original = path.read_text(encoding="utf-8")
-    converted, conversions = convert_quoted_scalars(original)
+    composed = compose_latin_accents(original)
+    converted, conversions = convert_quoted_scalars(composed)
     new_lines, changes = compute_fixed_lines(converted)
-    if write and (conversions or changes):
+    accents = [
+        (lineno, old, new)
+        for lineno, (old, new) in enumerate(zip(original.split("\n"), composed.split("\n")), start=1)
+        if old != new
+    ]
+    if write and (accents or conversions or changes):
         path.write_text("".join(new_lines), encoding="utf-8")
-    return conversions, changes
+    return accents, conversions, changes
 
 
 SKIPPED_PSALM_DIRS = {"latin", "greek", "hebrew", "hebrew-greek"}
@@ -330,17 +347,23 @@ def main() -> None:
 
     root = Path(args.root)
     total_files = 0
+    total_accents = 0
     total_conversions = 0
     total_changes = 0
 
     for path in iter_yaml_files(root):
-        conversions, changes = process_file(path, args.write)
+        accents, conversions, changes = process_file(path, args.write)
 
-        if conversions or changes:
+        if accents or conversions or changes:
             total_files += 1
+            total_accents += len(accents)
             total_conversions += len(conversions)
             total_changes += len(changes)
             print(f"\n{path}")
+            for lineno, old, new in accents:
+                # ascii() shows the combining marks, invisible otherwise
+                print(f"  {lineno:5d} - {ascii(old)}")
+                print(f"    NFC + {new!r}")
             for lineno, old, new in conversions:
                 print(f"  {lineno:5d} - {old!r}")
                 print(f"     |- + {new!r}")
@@ -354,10 +377,11 @@ def main() -> None:
     print("=" * 70)
     action = "Fixed" if args.write else "Found"
     print(
-        f"{action} {total_conversions} quoted value(s) to convert and "
+        f"{action} {total_accents} line(s) with decomposed accents, "
+        f"{total_conversions} quoted value(s) to convert and "
         f"{total_changes} line change(s) in {total_files} file(s)."
     )
-    if not args.write and (total_conversions or total_changes):
+    if not args.write and (total_accents or total_conversions or total_changes):
         print("Run with --write to apply.")
 
 

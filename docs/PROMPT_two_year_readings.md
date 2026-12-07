@@ -87,7 +87,7 @@ C'est terminé quand :
   correspondance des semaines.
 - Tout fichier source sans cible, ou toute cible absente, va dans le compte-rendu.
 - Insérer `biblicalReadingEven` / `biblicalReadingOdd` juste après `biblicalReading`, sans toucher au reste du
-  fichier. Passer ensuite `scripts/fix_nbsp.py` sur les fichiers modifiés.
+  fichier. Passer ensuite `scripts/text_normalization.py` sur les fichiers modifiés.
 
 ## Étape 3 : mots collés
 

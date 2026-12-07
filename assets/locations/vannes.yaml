@@ -1,0 +1,119 @@
+language: french
+geography: diocese
+parent: france
+frenchName: diocèse de Vannes
+frenchLocative: dans le diocèse de Vannes
+
+# Source: Propre de la Liturgie des Heures de l'Église de Vannes (1984),
+# confirmed by the Congregation for Divine Worship on 2 August 1984 (Prot. CD 1695/83).
+# Only the celebrations of the whole diocese: the feasts "proper to certain places"
+# listed in the same book are not included.
+
+delete:
+  # Saint Anne (26/07) and Saint Joachim (27/07) are celebrated separately in Vannes
+  - joachim_and_anne_parents_of_mary
+
+feasts:
+  convoyon_abbot:
+    month: 1
+    day: 5
+    precedence: 12
+  julian_maunoir_priest:
+    month: 1
+    day: 27
+    precedence: 12
+  gildas_abbot:
+    month: 1
+    day: 29
+    precedence: 11
+  albinus_of_angers_bishop:
+    month: 3
+    day: 1
+    precedence: 12
+  anniversary_of_the_dedication_of_the_cathedral:
+    month: 3
+    day: 17
+    precedence: 8
+  peter_rene_rogue_priest_and_martyr:
+    month: 5
+    day: 10
+    precedence: 11
+  # Secondary patron of Brittany: memorial in Vannes (optional memorial in France)
+  ivo_of_kermartin_priest:
+    month: 5
+    day: 19
+    precedence: 11
+  patern_of_vannes_bishop:
+    month: 5
+    day: 21
+    precedence: 8
+  donatian_and_rogatian_martyrs:
+    month: 5
+    day: 24
+    precedence: 12
+  bili_bishop_and_martyr:
+    month: 6
+    day: 23
+    precedence: 12
+  salomon_martyr:
+    month: 6
+    day: 25
+    precedence: 12
+  # Patroness of Brittany
+  anne_mother_of_mary:
+    month: 7
+    day: 26
+    precedence: 8
+  joachim_father_of_mary:
+    month: 7
+    day: 27
+    precedence: 12
+  seven_holy_bishops_fathers_of_brittany:
+    month: 7
+    day: 28
+    precedence: 11
+  armel_hermit:
+    month: 8
+    day: 16
+    precedence: 12
+  jeanne_jugan_virgin:
+    month: 8
+    day: 30
+    precedence: 12
+  charles_of_blois:
+    month: 9
+    day: 28
+    precedence: 12
+  maurice_of_carnoet_abbot:
+    month: 10
+    day: 5
+    precedence: 12
+  guenhael_abbot:
+    month: 11
+    day: 3
+    precedence: 12
+  frances_of_amboise_religious:
+    month: 11
+    day: 5
+    precedence: 12
+  melaine_of_rennes_bishop:
+    month: 11
+    day: 6
+    precedence: 12
+  # Not in the 1984 book; listed in the calendar of the 2018 diocesan Missal
+  illtud_abbot:
+    month: 11
+    day: 7
+    precedence: 12
+  goustan_monk:
+    month: 11
+    day: 27
+    precedence: 12
+
+move:
+  # Secondary patron of the diocese: moved from April 5 to May 5, memorial
+  # (feast in the city of Vannes, of which he is the principal patron)
+  vincent_ferrer_priest:
+    month: 5
+    day: 5
+    precedence: 11

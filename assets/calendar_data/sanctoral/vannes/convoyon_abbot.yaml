@@ -1,0 +1,207 @@
+celebration:
+  title: Saint Convoïon
+  subtitle: abbé
+  description: |-
+    En 832, cinq prêtres de Vannes, conduits par l’archidiacre Convoïon, quittaient la ville épiscopale et leurs charges pour se retirer sur les bords de la Vilaine. Ce fut l’origine très modeste du monastère de Redon, sans règle précise au début, mais qui fut le premier en Bretagne à adopter la règle de S. Benoît. La « Geste des saints de Redon », écrite par un disciple de S. Convoïon avant la fin du 9e siècle, nous a conservé les origines de l’abbaye Saint-Sauveur et la vie de son fondateur, né à Comblessac en 783. Malgré la protection de Nominoé, il eut à lutter pour faire reconnaître sa fondation aux seigneurs du voisinage comme à l’empereur Louis le Pieux. Il joua aussi un rôle politique et religieux important et se rendit à Rome auprès du pape S. Léon IV, de la part du roi Nominoé, pour plaider la cause des Églises bretonnes (848). Il en revint avec des reliques du pape S. Marcellin qui accrurent le renom du monastère. Il mourut à 85 ans, le 5 janvier 868, à Saint-Maixent de Plélan, une filiale de Redon (862), où il avait trouvé refuge devant les menaces des Normands. L’abbaye Saint-Sauveur l’a fêté fidèlement jusqu’à la Révolution et il est inscrit au calendrier de Vannes depuis 1875.
+  commons:
+    - saints-male_religious_abbot
+  color: white
+
+oration:
+  - |-
+    Dieu très saint, en invitant certains de tes fils à suivre au désert Jésus, notre Sauveur, tu rappelles à ton peuple l’unique nécessaire ; accorde-nous, par l’intercession de saint Convoïon, de nous consacrer à nos tâches temporelles en ayant les yeux toujours fixés sur le terme de notre route.
+
+readings:
+  patristicReading:
+    - title: DE LA GESTE DES SAINTS DE REDON
+      subtitle: Les débuts du monastère
+      content: |-
+        Il y avait un ermite du nom de Gerfred, qui vivait dans une région retirée de Bretagne, dans un lieu appelé la forêt de Wenoc (La Nouée), avec un saint homme, Fidweten : ils s’adonnaient là aux psaumes et aux hymnes, aux jeûnes et aux veilles. Alors qu’ils demeuraient dans cette manière de vivre, une nuit l’ermite Gerfred entendit une voix venant de Dieu lui dire : « Lève-toi vite de cet endroit et va, visite mes serviteurs, des moines débutants, qui vivent dans un endroit désert et qui travaillent à qui mieux mieux de leurs mains, sans demander aucune aide à personne, sinon à Dieu seul. Ne va pas vers les moines qui ont des maisons et tiennent aux plaisirs de ce monde, mais va vers mes serviteurs qui ont méprisé le monde avec leurs désirs, à cause de moi et de mes paroles. Va donc, et je leur montrerai le chemin par lequel ils pourront venir vers moi et vivre selon la Règle. » Lui, sortant du sommeil, rapporta tout cela à son compagnon Fidweten ; il s’en alla donc et se mit en quête du lieu où étaient ces nouveaux moines, et ce qu’était cet endroit tout neuf que Dieu lui avait indiqué. ~
+        Il arriva à la ville de Vannes où il reçut l’hospitalité d’un très digne homme, le prêtre Woretven. Quand le saint ermite lui demanda dans quelle province demeuraient ces frères que le Seigneur avait daigné lui révéler dans une vision, ce prêtre lui dit : « Les frères que tu cherches, je vais te raconter tout à leur sujet. Ils habitent dans un lieu qu’on appelle Roton, sur les bords de la Vilaine. Le premier d’entre eux est Convoïon, un homme admirable de vertu, qui a reçu la même éducation et formation que nous dans cette ville, et qui est très versé dans les Saintes Écritures. Il y a avec lui quelques hommes remarquables qui ont eu dans le monde grande puissance, richesse et honneurs, mais qui ont méprisé tout cela à cause de Dieu. » ~
+        En entendant cela, Gerfred fut rempli de grande joie, et il pria ce prêtre de lui fournir un de ses serviteurs pour le conduire jusqu’à cet endroit. Cet homme vénérable lui accorda cela bien volontiers. Le lendemain, Gerfred arriva enfin à l’endroit que Dieu lui avait révélé. Mais dès que le bienheureux Convoïon et ses frères apprirent son arrivée, ils allèrent à sa rencontre et le conduisirent au monastère en louant Dieu. Il demeura avec eux deux années pleines, menant leur vie et les instruisant de la règle parfaitement. Après quoi il s’en retourna dans son propre monastère de Saint-Maur au bord de la Loire.
+      responsory: |-
+        R/ Exultons de joie en Dieu, notre Sauveur.
+
+        C’est lui notre unique Sauveur :
+        dans son amour et sa pitié,
+        lui-même nous a rachetés.
+
+        Si Dieu nous a tant aimés,
+        nous devons, nous aussi,
+        nous aimer les uns les autres.
+
+morning:
+  evangelicAntiphon:
+    common:
+      - |-
+          Heureux qui perd sa vie pour Dieu : il trouvera sa joie en Jésus, le Sauveur !
+
+vespers:
+  evangelicAntiphon:
+    common:
+      - |-
+          Heureux qui perd sa vie pour Dieu : il trouvera sa joie en Jésus, le Sauveur !
+
+mass:
+- massType: DAY_MASS
+  entranceAntiphon:
+  - biblicalReference: cf. Ps 91, 13-14
+    content: |-
+      Le juste fleurira comme un palmier,
+      >il se multipliera comme un cèdre du Liban ;
+      planté dans les parvis du Seigneur,
+      >il grandira dans la maison de notre Dieu.
+  collect:
+  - |-
+    Seigneur Dieu,
+    >toi qui as promis non seulement le centuple, +
+    >mais la vie éternelle à ceux qui quitteraient tout pour toi ; *
+    donne-nous par l’intercession du saint abbé Convoïon, /
+    de renoncer aux biens de ce monde
+    >pour nous hâter de tout notre cœur vers le ciel, notre patrie.
+    Par Jésus Christ, ton Fils, notre Seigneur, +
+    >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+    >Dieu, pour les siècles des siècles.
+  readingParts:
+  - partType: READING_1
+    partContents:
+    - biblicalRef: Si 3, 17-25
+      headline: |-
+        « Il faut t’abaisser : tu trouveras grâce devant le Seigneur »
+      content: |-
+        Mon fils, accomplis toute chose dans l’humilité,
+        et tu seras aimé plus qu’un bienfaiteur.
+        Plus tu es grand, plus il faut t’abaisser :
+        tu trouveras grâce devant le Seigneur.
+        Beaucoup sont haut placés et glorieux,
+        >mais c’est aux humbles que le Seigneur révèle ses secrets.
+        Grande est la puissance du Seigneur,
+        >et les humbles lui rendent gloire.
+        Ne cherche pas ce qui est trop difficile pour toi,
+        ne scrute pas ce qui est au-dessus de tes forces.
+        Médite ce qu’on t’a prescrit :
+        >tu n’as pas à t’occuper des choses cachées.
+        Ne sois pas curieux de ce qui te dépasse :
+        déjà ce qu’on t’a enseigné est au-delà de l’esprit humain.
+        Leur présomption a égaré bien des gens,
+        leur manque de jugement a fait dévier leurs pensées.
+        Si tes yeux n’avaient pas de prunelles,
+        >tu serais privé de lumière ;
+        alors, si tu es dénué de science,
+        >ne te vante pas !
+  - partType: PSALM
+    partContents:
+    - biblicalRef: Ps 130 (131), 1, 2, 3
+      chorus:
+      - content: |-
+          Garde mon âme dans la paix,
+          près de toi, Seigneur.
+      content: |-
+        Seigneur, je n’ai pas le cœur fier
+        ni le regard ambitieux ;
+        je ne poursuis ni grands desseins,
+        ni merveilles qui me dépassent.
+
+        Non, mais je tiens mon âme
+        égale et silencieuse ;
+        mon âme est en moi comme un enfant,
+        comme un petit enfant contre sa mère.
+
+        Attends le Seigneur, Israël,
+        maintenant et à jamais.
+  - partType: GOSPEL
+    partContents:
+    - biblicalRef: Mc 10, 17-30
+      headline: |-
+        « Vends ce que tu as et donne-le aux pauvres. Puis viens, suis-moi »
+      acclamationAntiphon: |-
+        Demeurez en moi, comme moi en vous, dit le Seigneur ;
+        celui qui demeure en moi porte beaucoup de fruit.
+      acclamationAntiphonReference: Jn 15, 4a. 5b
+      content: |-
+        En ce temps-là,
+        Jésus se mettait en route
+        quand un homme accourut
+        et, tombant à ses genoux, lui demanda :
+        « Bon Maître, que dois-je faire
+        pour avoir la vie éternelle en héritage ? »
+        Jésus lui dit :
+        « Pourquoi dire que je suis bon ?
+        Personne n’est bon, sinon Dieu seul.
+        Tu connais les commandements :
+        Ne commets pas de meurtre,
+        ne commets pas d’adultère,
+        ne commets pas de vol,
+        ne porte pas de faux témoignage,
+        ne fais de tort à personne,
+        honore ton père et ta mère. »
+        L’homme répondit :
+        « Maître, tout cela, je l’ai observé
+        depuis ma jeunesse. »
+        Jésus posa son regard sur lui, et il l’aima.
+        Il lui dit :
+        « Une seule chose te manque :
+        va, vends ce que tu as et donne-le aux pauvres ;
+        alors tu auras un trésor au ciel.
+        Puis viens, suis-moi. »
+        Mais lui, à ces mots, devint sombre
+        et s’en alla tout triste,
+        car il avait de grands biens.
+        Alors Jésus regarda autour de lui et dit à ses disciples :
+        « Comme il sera difficile
+        à ceux qui possèdent des richesses
+        d’entrer dans le royaume de Dieu ! »
+        Les disciples étaient stupéfaits de ces paroles.
+        Jésus reprenant la parole leur dit :
+        « Mes enfants, comme il est difficile
+        d’entrer dans le royaume de Dieu !
+        Il est plus facile à un chameau
+        de passer par le trou d’une aiguille
+        qu’à un riche d’entrer dans le royaume de Dieu. »
+        De plus en plus déconcertés,
+        les disciples se demandaient entre eux :
+        « Mais alors, qui peut être sauvé ? »
+        Jésus les regarde et dit :
+        « Pour les hommes, c’est impossible,
+        mais pas pour Dieu ;
+        car tout est possible à Dieu. »
+        Pierre se mit à dire à Jésus :
+        « Voici que nous avons tout quitté
+        pour te suivre. »
+        Jésus déclara :
+        « Amen, je vous le dis :
+        nul n’aura quitté,
+        à cause de moi et de l’Évangile,
+        une maison, des frères, des sœurs,
+        une mère, un père, des enfants ou une terre
+        sans qu’il reçoive, en ce temps déjà, le centuple :
+        maisons, frères, sœurs, mères, enfants et terres,
+        avec des persécutions,
+        et, dans le monde à venir,
+        la vie éternelle. »
+  offeringPrayer:
+  - |-
+    Tandis que nous approchons de ton autel,
+    >Seigneur, +
+    donne-nous ce sentiment d’amour pour toi *
+    >qui consumait saint Convoïon, abbé, /
+    afin que nous puissions t’offrir ce sacrifice,
+    >d’un cœur pur et brûlant de charité.
+    Par le Christ, notre Seigneur.
+  prefaceList:
+  - holy_virgins_and_religious
+  communionAntiphon:
+  - biblicalReference: cf. Lc 12, 42
+    content: |-
+      Voici le serviteur fidèle et avisé
+      >que le Maître a établi sur sa maison,
+      >pour donner à chacun, en temps voulu, sa part de blé.
+  prayerAfterCommunion:
+  - |-
+    Par la puissance du sacrement que nous avons reçu,
+    >Seigneur, renouvelle nos cœurs, *
+    afin qu’à l’exemple de saint Convoïon, abbé,
+    >nous soyons tournés vers les réalités d’en haut,
+    >non pas vers celles de la terre, /
+    >et méritions de paraître avec le Christ dans la gloire.
+    Lui qui vit et règne pour les siècles des siècles.

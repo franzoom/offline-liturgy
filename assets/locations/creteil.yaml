@@ -9,10 +9,6 @@ feasts:
     month: 1
     day: 3
     precedence: 10
-  the_most_holy_name_of_jesus:
-    month: 1
-    day: 4
-    precedence: 12
   joan_of_france_religious:
     month: 2
     day: 4
@@ -29,7 +25,7 @@ feasts:
     month: 6
     day: 27
     precedence: 12
-  louis:
+  louis_ix_of_france:
     month: 8
     day: 25
     precedence: 8
@@ -51,6 +47,11 @@ feasts:
     precedence: 10
 
 move:
+  # Moved from January 3 to January 4
+  most_holy_name_of_jesus:
+    month: 1
+    day: 4
+    precedence: 12
   # Moved from 25/08 to 26/08 to avoid conflict with a proper feast
   joseph_of_calasanz_priest:
     month: 8

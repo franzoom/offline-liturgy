@@ -24,6 +24,9 @@ class FerialLayers {
   /// on top of [paths], in its own way.
   final int? adventSpecialDay;
 
+  /// Easter Time, between the Ascension and Pentecost.
+  final bool afterAscension;
+
   const FerialLayers({
     required this.season,
     this.week = 0,
@@ -31,6 +34,7 @@ class FerialLayers {
     required this.paths,
     this.hymnSeason,
     this.adventSpecialDay,
+    this.afterAscension = false,
   });
 
   /// Path of the great Advent weekday file for [day] of December.
@@ -128,6 +132,10 @@ FerialLayers ferialLayers(String code, DateTime date) {
           'easter' || 'advent' => season,
           _ => null,
         },
+        // Days before a Sunday Ascension have a suffixed code, which gives
+        // no week
+        afterAscension:
+            season == 'easter' && (week == 7 || week == 6 && day >= 5),
       );
   }
 }

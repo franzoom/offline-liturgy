@@ -105,6 +105,23 @@ hymn_list:
     - des-quatre-coins-du-monde
     - dieu-de-majesté
 
+# Offered in the season's list, but never the one drawn for the day
+no_draw_hymn_list:
+  - conditor-alme-siderum
+  - christe-redemptor-omnium
+  - a-solis-ortus-cardine
+  - audi-benigne-conditor
+  - vexilla-regis
+  - ad-cenam-agni
+  - jesu-nostra-redemptio
+  - veni-creator-spiritus
+
+# Hymns of the easter list drawn after the Ascension only, and the only
+# ones drawn then
+after_ascension_hymn_list:
+  - esprit-de-dieu-tu-es-le-feu
+  - esprit-comme-une-seve
+
 tierce_hymn_list:
   ordinary:
     - voici-le-temps-esprit-tres-saint

@@ -41,12 +41,11 @@ Future<Vespers> ferialVespersResolution(CelebrationContext context) async {
     }
   }
 
-  final hymnSeason = layers.hymnSeason;
-  if (hymnSeason != null) {
-    vespers.hymn = [
-      ...?vespers.hymn,
-      ...await getHymnsForSeason(hymnSeason, dataLoader),
-    ];
+  if (layers.hymnSeason != null) {
+    vespers.hymn = await withSeasonHymns(vespers.hymn, layers,
+        date: context.date,
+        hour: SeasonHymnHour.vespers,
+        dataLoader: dataLoader);
   }
   return vespers;
 }

@@ -28,12 +28,11 @@ Future<Readings> ferialReadingsResolution(CelebrationContext context) async {
   ], (path) => readingsExtractFor(context, path, year: year),
       (base, overlay) => base.overlayWith(overlay));
 
-  final hymnSeason = layers.hymnSeason;
-  if (hymnSeason != null) {
-    readings.hymn = [
-      ...?readings.hymn,
-      ...await getHymnsForSeason(hymnSeason, context.dataLoader),
-    ];
+  if (layers.hymnSeason != null) {
+    readings.hymn = await withSeasonHymns(readings.hymn, layers,
+        date: context.date,
+        hour: SeasonHymnHour.readings,
+        dataLoader: context.dataLoader);
   }
   return readings;
 }

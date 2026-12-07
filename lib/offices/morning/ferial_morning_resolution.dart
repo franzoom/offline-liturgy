@@ -28,12 +28,9 @@ Future<Morning> ferialMorningResolution(CelebrationContext context) async {
     }
   }
 
-  final hymnSeason = layers.hymnSeason;
-  if (hymnSeason != null) {
-    morning.hymn = [
-      ...?morning.hymn,
-      ...await getHymnsForSeason(hymnSeason, dataLoader),
-    ];
+  if (layers.hymnSeason != null) {
+    morning.hymn = await withSeasonHymns(morning.hymn, layers,
+        date: context.date, hour: SeasonHymnHour.lauds, dataLoader: dataLoader);
   }
   return morning;
 }

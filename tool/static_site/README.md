@@ -27,5 +27,22 @@ Files:
   `YamlTextParser`/`PsalmParser`;
 - `web/`: `style.css` and the fonts (SIL OFL), copied as is into the output.
 
+## Screenshots
+
+Desktop:
+
+![Laudes](screenshots/desktop-laudes.png)
+![Psalmodie](screenshots/desktop-psalmodie.png)
+![Vêpres, mode sombre](screenshots/desktop-vepres-sombre.png)
+![Index](screenshots/index.png)
+
+Mobile:
+
+| Laudes (mémoire) | Psalmodie | Vêpres, mode sombre |
+|---|---|---|
+| ![](screenshots/laudes-memoire.png) | ![](screenshots/psalmodie.png) | ![](screenshots/vepres-sombre.png) |
+
+Regenerate them with Playwright after building the site (Chromium, 1280×800 and 430×900).
+
 `.github/workflows/static-site.yml` builds a window from one week back to about four
 months ahead every night and deploys it to GitHub Pages.

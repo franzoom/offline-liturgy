@@ -15,7 +15,17 @@ Future<Morning> morningExport(CelebrationContext celebrationContext) async {
     empty: Morning.new,
     ferial: () => ferialMorningResolution(celebrationContext),
     proper: (path) => morningExtract(path, celebrationContext.dataLoader),
-    common: () => loadMorningHierarchicalCommon(celebrationContext),
+    common: () async {
+      final office = await loadMorningHierarchicalCommon(celebrationContext);
+      // A memorial without its own antiphon uses the Advent antiphon of
+      // the day, not the generic Common (e.g. Francis Xavier and Ambrose).
+      // An explicit proper, or a feast taking its Common, still has priority.
+      if (celebrationContext.isMemorial &&
+          (celebrationContext.ferialCode?.startsWith('advent') ?? false)) {
+        office.invitatory = null;
+      }
+      return office;
+    },
   );
 
   // Exclude the psalms of the merged Lauds and the other Hours before

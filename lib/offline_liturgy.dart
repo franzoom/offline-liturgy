@@ -36,3 +36,5 @@ export 'offices/votive_offices.dart';
 export 'classes/mass_class.dart';
 export 'offices/masses/mass_export.dart';
 export 'offices/masses/mass_detection.dart';
+
+export 'tools/hymnaire_catalog.dart';

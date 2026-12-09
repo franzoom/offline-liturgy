@@ -4,7 +4,7 @@ library;
 import '../tools/data_loader.dart';
 import '../tools/bible_text_provider.dart' show BibleTextProvider;
 import '../assets/libraries/french_liturgy_labels.dart';
-import 'calendar_class.dart' show LocationOrigin;
+import 'calendar_class.dart' show Calendar, LocationOrigin;
 import '../calendar_management/common_calendar_definitions.dart'
     show liturgicalYearOf;
 import 'psalms_class.dart';
@@ -407,6 +407,8 @@ class CelebrationContext {
   // Set for an office of the Dedication or of the Dead replacing the day's
   // celebrations: it has no file of its own, only its Common.
   final VotiveOffice? votiveOffice;
+  // Lauds only: lets the invitatory account for psalmody at the other Hours.
+  final Calendar? officeCalendar;
 
   const CelebrationContext({
     this.celebrationType,
@@ -439,6 +441,7 @@ class CelebrationContext {
     this.twoYearReadingCycle = false,
     this.bibleTextProvider,
     this.votiveOffice,
+    this.officeCalendar,
   });
 
   /// Returns the first common from commonList.
@@ -541,6 +544,7 @@ class CelebrationContext {
     bool? twoYearReadingCycle,
     BibleTextProvider? bibleTextProvider,
     VotiveOffice? votiveOffice,
+    Calendar? officeCalendar,
   }) {
     return CelebrationContext(
       celebrationType: celebrationType ?? this.celebrationType,
@@ -579,6 +583,7 @@ class CelebrationContext {
       twoYearReadingCycle: twoYearReadingCycle ?? this.twoYearReadingCycle,
       bibleTextProvider: bibleTextProvider ?? this.bibleTextProvider,
       votiveOffice: votiveOffice ?? this.votiveOffice,
+      officeCalendar: officeCalendar ?? this.officeCalendar,
     );
   }
 }

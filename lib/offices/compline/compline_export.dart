@@ -1,5 +1,4 @@
 import '../../classes/compline_class.dart';
-import '../../tools/data_loader.dart';
 import '../../tools/resolve_office_content.dart';
 import '../../tools/paschal_antiphon.dart';
 import '../../assets/libraries/psalms_library.dart';
@@ -12,7 +11,7 @@ Future<Compline> complineExport(ComplineDefinition choice) async {
   final dataLoader = choice.dataLoader;
 
   // 1. Get the text structure from YAML files
-  final compline = await _complineText(choice, dataLoader);
+  final compline = await composeCompline(choice);
 
   // 2. Hydrate dynamic content (psalms, hymns, Marian hymns)
   await resolveOfficeContent(
@@ -49,8 +48,8 @@ Future<Compline> complineExport(ComplineDefinition choice) async {
 const String _base = 'calendar_data/complines';
 
 /// Loads and merges the correct YAML files for the given ComplineDefinition.
-Future<Compline> _complineText(
-    ComplineDefinition def, DataLoader dataLoader) async {
+Future<Compline> composeCompline(ComplineDefinition def) async {
+  final dataLoader = def.dataLoader;
   final String day = def.dayOfCompline;
   final String time = def.liturgicalTime.toLowerCase();
   final String ct = def.celebrationType.toLowerCase();

@@ -5,20 +5,23 @@ import './vespers_extract.dart';
 import '../../tools/hierarchical_common_loader.dart';
 import '../compose_office.dart';
 
+/// Resolves which psalms belong to Vespers without loading their texts.
+Future<Vespers> composeVespers(CelebrationContext celebrationContext) =>
+    composeHourPrayer<Vespers>(
+      celebrationContext,
+      empty: Vespers.new,
+      ferial: () => ferialVespersResolution(celebrationContext),
+      proper: (path) => vespersExtract(path, celebrationContext.dataLoader,
+          section: celebrationContext.vespersSection),
+      common: () => loadVespersHierarchicalCommon(celebrationContext),
+    );
+
 /// Resolves the Vespers (Evening Prayer) by orchestrating different sources:
 /// 1. Ferial base
 /// 2. Common (if applicable)
 /// 3. Proper (Sanctoral or Special)
 Future<Vespers> vespersExport(CelebrationContext celebrationContext) async {
-  // STEPS 1-4: Ferial base, Common and proper layers
-  final vespersOffice = await composeHourPrayer<Vespers>(
-    celebrationContext,
-    empty: Vespers.new,
-    ferial: () => ferialVespersResolution(celebrationContext),
-    proper: (path) => vespersExtract(path, celebrationContext.dataLoader,
-        section: celebrationContext.vespersSection),
-    common: () => loadVespersHierarchicalCommon(celebrationContext),
-  );
+  final vespersOffice = await composeVespers(celebrationContext);
 
   // Append Lucernaire hymn, except during Lent and Holy Week, unless a layer
   // (e.g. the ferial day) already lists it

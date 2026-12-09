@@ -12,12 +12,8 @@ import '../../tools/paschal_antiphon.dart';
 import '../../tools/date_tools.dart';
 import '../../tools/bible_text_provider.dart';
 
-/// Resolves the Office of Readings by orchestrating different sources.
-Future<Readings> readingsExport(CelebrationContext context) async {
-  final String lt = context.liturgicalTime ?? '';
-  final int prec = context.precedence ?? 13;
-
-  // STEPS 1-4: Ferial base, Common and proper layers
+/// Resolves which psalms belong to Readings without loading their texts.
+Future<Readings> composeReadings(CelebrationContext context) async {
   final (office: readingsOffice, proper: _) = await composeOffice<Readings>(
     context,
     empty: Readings.new,
@@ -28,6 +24,16 @@ Future<Readings> readingsExport(CelebrationContext context) async {
         base.overlayWith(layer, keepBaseHymns: context.keepsSeasonHymns),
     overlayCommon: (base, common) => base.overlayWithCommon(common),
   );
+
+  return readingsOffice;
+}
+
+/// Resolves the Office of Readings by orchestrating different sources.
+Future<Readings> readingsExport(CelebrationContext context) async {
+  final String lt = context.liturgicalTime ?? '';
+  final int prec = context.precedence ?? 13;
+
+  final readingsOffice = await composeReadings(context);
 
   // Readings stored by reference only take their text from the Bible
   readingsOffice.biblicalReading = await hydrateBiblicalReadings(

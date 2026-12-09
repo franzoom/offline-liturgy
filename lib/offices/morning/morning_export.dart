@@ -2,6 +2,7 @@ import '../../classes/morning_class.dart';
 import '../../classes/office_elements_class.dart';
 import './ferial_morning_resolution.dart';
 import './morning_extract.dart';
+import './invitatory_psalmody.dart';
 import '../../tools/hierarchical_common_loader.dart';
 import '../compose_office.dart';
 
@@ -17,28 +18,25 @@ Future<Morning> morningExport(CelebrationContext celebrationContext) async {
     common: () => loadMorningHierarchicalCommon(celebrationContext),
   );
 
-  // 5. Invitatory: exclude psalms already used in the final, merged Lauds
-  // psalmody (must run after merging — a Memorial's invitatory may come from
-  // the Common while the day keeps the ferial psalmody, or vice versa).
-  final invitatoryPsalms = morningOffice.invitatory?.psalms;
-  if (invitatoryPsalms != null) {
-    final usedPsalms = morningOffice.psalmody
-            ?.where((entry) => entry.psalm != null)
-            .map((entry) => entry.psalm!)
-            .toSet() ??
-        {};
+  // Exclude the psalms of the merged Lauds and the other Hours before
+  // hydrating the remaining invitatory choices (text and tone scores).
+  final invitatory = morningOffice.invitatory;
+  if (invitatory?.psalms case final List<String> choices) {
+    final usedPsalms = {
+      ...psalmCodes(morningOffice.psalmody ?? const []),
+      ...await psalmsInOtherHours(celebrationContext),
+    };
     morningOffice.invitatory = Invitatory(
-      antiphon: morningOffice.invitatory!.antiphon,
-      psalms: invitatoryPsalms
-          .where((psalm) => !usedPsalms.contains(psalm))
+      antiphon: invitatory!.antiphon,
+      psalms: choices
+          .where((p) => !usedPsalms.contains(wholePsalmCode(p)))
           .toList(),
     );
   }
 
   // 6. Texts, evangelic antiphons of the year, paschal alléluia, Benedictus
   await completeHourPrayer(morningOffice, celebrationContext,
-      canticleSvgCode: 'NT_2',
-      invitatory: morningOffice.invitatory);
+      canticleSvgCode: 'NT_2', invitatory: morningOffice.invitatory);
 
   return morningOffice;
 }

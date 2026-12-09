@@ -77,7 +77,12 @@ Future<Map<String, CelebrationContext>> votiveOfficeDetection(
 ) async {
   final c = await votiveOfficeContext(calendar, date, dataLoader, office);
   if (c == null) return {};
-  return {c.celebrationTitle!: c.copyWith(celebrationType: celebrationType)};
+  return {
+    c.celebrationTitle!: c.copyWith(
+      celebrationType: celebrationType,
+      officeCalendar: celebrationType == 'morning' ? calendar : null,
+    ),
+  };
 }
 
 /// The votive [office]'s Vespers on [date]: the Dedication's Second Vespers

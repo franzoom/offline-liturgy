@@ -12,9 +12,9 @@ import '../../tools/hymns_management.dart';
 import '../../tools/date_tools.dart';
 import '../../tools/constants.dart';
 
-/// Resolves the Middle of Day Prayer (Tierce, Sexte, None).
+/// Resolves the three psalmodies without loading psalm or hymn texts.
 /// Priority logic: Proper > Common > Ferial base.
-Future<MiddleOfDay> middleOfDayExport(
+Future<MiddleOfDay> composeMiddleOfDay(
     CelebrationContext celebrationContext) async {
   // 1-4. Ferial base, Common and proper layers
   final (office: middleOfDayOffice, proper: properMiddleOfDay) =
@@ -37,18 +37,7 @@ Future<MiddleOfDay> middleOfDayExport(
     overlayCommon: (base, common) => base.overlayWithCommon(common),
   );
 
-  // 4b. Hymns of each hour by liturgical time, unless a layer declares its
-  // own (e.g. Good Friday, Holy Saturday)
   final liturgicalTime = celebrationContext.liturgicalTime ?? '';
-  final dataLoader = celebrationContext.dataLoader;
-  final (tierceHymns, sexteHymns, noneHymns) = await (
-    getTierceHymns(liturgicalTime, dataLoader),
-    getSexteHymns(liturgicalTime, dataLoader),
-    getNoneHymns(liturgicalTime, dataLoader),
-  ).wait;
-  middleOfDayOffice.hymnTierce ??= tierceHymns;
-  middleOfDayOffice.hymnSexte ??= sexteHymns;
-  middleOfDayOffice.hymnNone ??= noneHymns;
 
   // 4b'. Christmas Octave (Dec 26-31): the psalms of the day, from the
   // psalter week (4th before the Holy Family, 1st after), under the hours'
@@ -121,6 +110,27 @@ Future<MiddleOfDay> middleOfDayExport(
     middleOfDayOffice.psalmodyNone =
         _withAntiphon(none!.psalmody!, none.antiphon);
   }
+
+  return middleOfDayOffice;
+}
+
+/// Resolves the Middle of Day Prayer (Tierce, Sexte, None).
+Future<MiddleOfDay> middleOfDayExport(
+    CelebrationContext celebrationContext) async {
+  final middleOfDayOffice = await composeMiddleOfDay(celebrationContext);
+
+  // 4b. Hymns of each hour by liturgical time, unless a layer declares its
+  // own (e.g. Good Friday, Holy Saturday)
+  final liturgicalTime = celebrationContext.liturgicalTime ?? '';
+  final dataLoader = celebrationContext.dataLoader;
+  final (tierceHymns, sexteHymns, noneHymns) = await (
+    getTierceHymns(liturgicalTime, dataLoader),
+    getSexteHymns(liturgicalTime, dataLoader),
+    getNoneHymns(liturgicalTime, dataLoader),
+  ).wait;
+  middleOfDayOffice.hymnTierce ??= tierceHymns;
+  middleOfDayOffice.hymnSexte ??= sexteHymns;
+  middleOfDayOffice.hymnNone ??= noneHymns;
 
   // 5. PROPAGATE ANTIPHON: repeat first antiphon to all psalms if others lack one
   if (middleOfDayOffice.psalmody != null &&

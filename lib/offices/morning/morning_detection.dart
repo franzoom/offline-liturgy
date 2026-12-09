@@ -12,11 +12,14 @@ Future<Map<String, CelebrationContext>> morningDetection(
   Calendar calendar,
   DateTime date,
   DataLoader dataLoader,
-) async =>
-    withCommonDifference(
-      await buildDetectionMap(calendar, date, dataLoader, 'morning'),
-      proper: (c, path) => morningExtract(path, c.dataLoader),
-      common: loadMorningHierarchicalCommon,
-      supplies: (common, proper, {required memorial}) =>
-          common.suppliesTextsMissingFrom(proper, memorial: memorial),
-    );
+) async {
+  final options = await withCommonDifference(
+    await buildDetectionMap(calendar, date, dataLoader, 'morning'),
+    proper: (c, path) => morningExtract(path, c.dataLoader),
+    common: loadMorningHierarchicalCommon,
+    supplies: (common, proper, {required memorial}) =>
+        common.suppliesTextsMissingFrom(proper, memorial: memorial),
+  );
+  return options.map((name, option) =>
+      MapEntry(name, option.copyWith(officeCalendar: calendar)));
+}

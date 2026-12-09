@@ -37,6 +37,10 @@ firstVespers:
     - |-
       Le Seigneur a fait pour toi des merveilles : tous les âges te diront bienheureuse.
 
+invitatory:
+  antiphon: |-
+      Célébrons l’Immaculée Conception de la Vierge Marie : adorons son Fils, le Christ, notre Seigneur.
+
 readings:
   hymn:
   - voici-l-aurore-avant-le-jour
@@ -250,7 +254,7 @@ mass:
     - biblicalRef: Ps 97 (98), 1, 2-3ab, 3cd-4
       refAbbr: Ps 97
       chorus:
-      - chorusRef: Ps 97, 1a)
+      - chorusRef: Ps 97, 1a
         content: |-
           Chantez au Seigneur un chant nouveau,
           car il a fait des merveilles. 

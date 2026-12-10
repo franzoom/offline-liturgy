@@ -51,7 +51,8 @@
   "auch/anniversary_of_the_dedication_of_the_cathedral": {
     "color": "white",
     "commons": [
-      "dedicace_outside"
+      "dedicace_outside",
+      "dedicace_inside"
     ],
     "dir": "sanctoral",
     "title": "Dédicace de la cathédrale Sainte-Marie d’Auch"
@@ -63,6 +64,14 @@
     ],
     "dir": "sanctoral",
     "title": "Bienheureux Antoine-Charles du Bouzet, Bertrand-Antoine de Caupenne et leurs compagnons"
+  },
+  "auch/antoine_of_lialores_martyr": {
+    "color": "red",
+    "commons": [
+      "martyr"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Antoine"
   },
   "auch/austinde_of_auch_bishop": {
     "color": "white",
@@ -191,22 +200,6 @@
     ],
     "dir": "sanctoral",
     "title": "Saint Taurin"
-  },
-  "auch_cathedrale/anniversary_of_the_dedication_of_the_cathedral": {
-    "color": "white",
-    "commons": [
-      "dedicace_inside"
-    ],
-    "dir": "sanctoral",
-    "title": "Dédicace de la cathédrale Sainte-Marie d’Auch"
-  },
-  "auch_lialores/antoine_of_lialores_martyr": {
-    "color": "red",
-    "commons": [
-      "martyr"
-    ],
-    "dir": "sanctoral",
-    "title": "Saint Antoine"
   },
   "belgium/amand_bishop": {
     "color": "white",

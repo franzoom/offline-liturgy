@@ -13,20 +13,11 @@ void main() {
         .feastList;
   }
 
-  test('Auch and its six local calendars are selectable', () {
-    final locals = [
-      'auch_bassoues',
-      'auch_cathedrale',
-      'auch_eauze',
-      'auch_lectoure',
-      'auch_lialores',
-      'auch_lombez',
-    ];
-    expect(data.validatedLocationIds, containsAll(['auch', ...locals]));
-    for (final local in locals) {
-      expect(data.locationData[local]!.parent, 'auch');
-    }
+  test('only the diocese is selectable for Auch', () {
+    expect(data.validatedLocationIds, contains('auch'));
     expect(data.locationData['auch']!.parent, 'france');
+    expect(
+        data.locationData.keys.where((id) => id.startsWith('auch_')), isEmpty);
   });
 
   test('Auch replaces the inherited Bernadette by its own office only',
@@ -42,37 +33,30 @@ void main() {
     expect(office, contains('Du Thabor au Calvaire'));
   });
 
-  test('the cathedral dedication is a diocesan feast and cathedral solemnity',
-      () {
+  test('the cathedral dedication is a diocesan feast with both commons',
+      () async {
     const key = 'anniversary_of_the_dedication_of_the_cathedral';
     expect(day('auch', 2, 12)[8], contains('auch/$key'));
-    expect(day('auch_cathedrale', 2, 12)[4], contains('auch_cathedrale/$key'));
-    expect(
-        day('auch_cathedrale', 2, 12)[8] ?? [], isNot(contains('auch/$key')));
+    final office =
+        await loader.loadYaml('calendar_data/sanctoral/auch/$key.yaml');
+    expect(office, contains('dedicace_outside'));
+    expect(office, contains('dedicace_inside'));
   });
 
-  test(
-      'local memorials are obligatory only in their place and offered elsewhere',
-      () {
+  test('local obligations are recorded without changing the diocesan rank',
+      () async {
     final locals = [
-      ('bassoues', 1, 16, 11, 'fris_of_bassoues_martyr'),
-      ('lectoure', 5, 4, 11, 'geny_of_lectoure_hermit'),
-      ('lectoure', 6, 2, 11, 'clair_of_lectoure_martyr'),
-      ('lombez', 6, 2, 11, 'majan_of_lombez'),
-      ('lialores', 9, 3, 4, 'antoine_of_lialores_martyr'),
-      ('eauze', 9, 5, 11, 'taurin_of_eauze_martyr'),
+      ('Bassoues', 1, 16, 'fris_of_bassoues_martyr'),
+      ('Lectoure', 5, 4, 'geny_of_lectoure_hermit'),
+      ('Lectoure', 6, 2, 'clair_of_lectoure_martyr'),
+      ('Lombez', 6, 2, 'majan_of_lombez'),
+      ('Eauze', 9, 5, 'taurin_of_eauze_martyr'),
     ];
-    for (final (place, month, date, precedence, saint) in locals) {
-      final code = precedence == 11 ? 'auch/$saint' : 'auch_$place/$saint';
-      expect(day('auch_$place', month, date)[precedence], contains(code));
-      final elsewhere = day('auch', month, date);
-      if (precedence == 11) {
-        expect(elsewhere[12], contains(code));
-        expect(
-            day('auch_$place', month, date)[12] ?? [], isNot(contains(code)));
-      } else {
-        expect(elsewhere.values.expand((x) => x), isNot(contains(code)));
-      }
+    for (final (place, month, date, saint) in locals) {
+      expect(day('auch', month, date)[12], contains('auch/$saint'));
+      final office =
+          await loader.loadYaml('calendar_data/sanctoral/auch/$saint.yaml');
+      expect(office, contains('Mémoire facultative. Obligatoire à $place.'));
     }
   });
 
@@ -83,22 +67,39 @@ void main() {
     );
   });
 
-  test('the cathedral has first vespers, the diocesan feast does not',
+  test('the dedication and Saint Antoine have first vespers only when raised',
       () async {
-    final eve = DateTime(2026, 2, 11);
-    for (final (location, expected) in [
-      ('auch_cathedrale', true),
-      ('auch', false)
+    for (final (day, saint, rank) in [
+      (
+        DateTime(2026, 2, 12),
+        'anniversary_of_the_dedication_of_the_cathedral',
+        8
+      ),
+      (DateTime(2026, 9, 3), 'antoine_of_lialores_martyr', 12),
     ]) {
-      final cal = getCalendar(Calendar(), eve, location, data);
-      final vespers = await vespersDetection(cal, eve, loader);
-      expect(
-        vespers.values.any((x) =>
-            x.isFirstVespers &&
-            x.isCelebrable &&
-            x.celebrationCode.startsWith('auch_cathedrale/')),
-        expected,
-      );
+      final code = 'auch/$saint';
+      final eve = day.subtract(const Duration(days: 1));
+      final cal = getCalendar(Calendar(), eve, 'auch', data);
+      expect(cal.getDayContent(day)!.feastList[rank], contains(code));
+      final candidates = await vespersEveCandidates(cal, eve, loader);
+      expect(candidates.values.any((c) => c.celebrationCode == code), isTrue);
+      for (final raised in [false, true]) {
+        final vespers = await vespersDetection(cal, eve, loader,
+            precedenceOverride: (date, candidate) =>
+                raised && date == day && candidate == code ? 4 : null);
+        expect(
+          vespers.values.any((c) =>
+              c.isFirstVespers &&
+              c.isCelebrable &&
+              c.celebrationCode == code &&
+              c.precedence == 4),
+          raised,
+        );
+      }
     }
+    final office = await loader.loadYaml(
+        'calendar_data/sanctoral/auch/antoine_of_lialores_martyr.yaml');
+    expect(office, contains('Solennité à Lialores.'));
+    expect(office, contains('la victoire du martyre'));
   });
 }

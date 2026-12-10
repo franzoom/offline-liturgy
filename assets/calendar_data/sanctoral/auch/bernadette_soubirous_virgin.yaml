@@ -1,0 +1,120 @@
+# Propre d’Auch, Liturgie des heures, p. 4.
+celebration:
+  title: Sainte Bernadette Soubirous
+  subtitle: vierge
+  description: 'Née en 1844 dans une famille de Lourdes marquée par une extrême pauvreté, Bernadette est, en 1858, la confidente de la Vierge Marie. Si l’Église n’a pas canonisé la voyante en tant que telle, on peut dire que c’est la grâce de Massabielle qui a fait sa sainteté. Religieuse à Nevers, la sœur Marie-Bernard, que sa supérieure déclare « bonne à rien », mène une vie cachée, où elle conserve toutes ces choses dans son cœur. Elle meurt le 16 avril 1879. On la célèbre le 18 février, jour où la Vierge lui a dit : « Je vous promets de vous rendre heureuse non pas dans ce monde, mais dans l’autre. »'
+  commons:
+    - virgins
+  color: white
+oration:
+  - Parmi les humbles, Seigneur, que tu aimes et que tu glorifies, tu as choisi sainte Bernadette ; tu lui as donné la joie de voir la Vierge Marie et de converser avec elle. Permets qu’à sa prière et à son exemple, nous marchions, dans la foi, par les humbles sentiers que tu nous traces et qui mènent au bonheur du ciel.
+readings:
+  patristicReading:
+    - title: Des écrits de sainte Bernadette
+      subtitle: Du Thabor au Calvaire
+      content: |-
+        Jésus crucifié disant à mon âme d’avoir confiance et courage pour le copier : « Aujourd’hui, je te conduis au Thabor puiser force et courage ; demain au Calvaire, afin de mettre ton amour à l’épreuve. » Courage, mon âme, à l’exemple de Jésus gravissant le Calvaire, c’est-à-dire n’ayons plus peur des humiliations, froideurs et mépris des créatures. Mon Jésus me conduit aujourd’hui au Thabor puiser, chercher force et courage, afin que je gravisse le Calvaire à son exemple avec générosité et amour. Je ne suis dans ce monde que pour travailler à la gloire de Dieu et à la sanctification des âmes.
+
+        Ô Marie, ma bonne Mère, je vous prie d’imprimer en mon âme les traits de mon divin Époux crucifié ; faites que désormais ses désirs soient mes désirs, son amour soit mon amour. Fiat, fiat. Mère, si le Seigneur veut que je demeure sur la terre, faites que ma vie soit un long acte de reconnaissance et d’amour. Fiat, s’il veut me rappeler à lui, obtenez qu’il purifie mon cœur de toute souillure. Fiat, pour la vie ; Fiat, pour la souffrance ; Fiat pour la mort ; Fiat, toujours, ô Mère, en votre doux cœur. Savoir me livrer, me laisser faire, me laisser tondre, me laisser calomnier, mépriser, rejeter, déchirer. Oh, comme je glorifierais Dieu ! Quel moyen efficace et rapide d’arriver à la perfection !
+
+        Que d’ennemis de Jésus en moi, qui sont aussi les miens ! Guerre à ces ennemis intérieurs de Jésus et de moi-même, guerre jusqu’à la mort : la paix n’est pas possible, pas même la trêve. La paix ne suffit pas, car l’ennemi se relève bientôt et reprend l’avantage, pour peu qu’on s’endorme dans le triomphe. La mort seule peut nous rassurer contre lui.
+      responsory: |-
+        R/ Les souffrances du temps présent ne sont pas à comparer avec la gloire qui doit se révéler en nous. * C’est en espérance que nous sommes sauvés.
+        V/ « Je ne vous promets pas de vous rendre heureuse dans ce monde, mais dans l’autre. » * C’est en espérance.
+morning:
+  evangelicAntiphon:
+    common:
+      - Ô que vous êtes bon, Seigneur, à ceux qui vous cherchent, qui se jettent dans vos bras.
+vespers:
+  evangelicAntiphon:
+    common:
+      - Ô Marie, donnez à celle qui ose se dire votre enfant cette précieuse vertu d’humilité.
+mass:
+  - massType: DAY_MASS
+    collect:
+      - |-
+        Tu prends la défense des humbles, Seigneur, +
+        >tu les aimes et les glorifies,
+        et tu as donné à sainte Bernadette
+        >d’étonnantes grâces de patience et de charité ; *
+        fais qu’à sa prière et à son exemple,
+        >en suivant simplement les chemins de la foi, /
+        >nous puissions te contempler dans le royaume des Cieux.
+        Par Jésus Christ, ton Fils, notre Seigneur, +
+        >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+        >Dieu, pour les siècles des siècles.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: 1Co 1, 26-31
+            headline: « Ce qu’il y a de faible dans le monde, voilà ce que Dieu a choisi »
+            content: |-
+              Frères,
+              vous qui avez été appelés par Dieu, regardez bien :
+              parmi vous, il n’y a pas beaucoup de sages aux yeux des hommes,
+              >ni de gens puissants ou de haute naissance.
+              Au contraire, ce qu’il y a de fou dans le monde,
+              >voilà ce que Dieu a choisi,
+              >pour couvrir de confusion les sages ;
+              ce qu’il y a de faible dans le monde,
+              >voilà ce que Dieu a choisi,
+              >pour couvrir de confusion ce qui est fort ;
+              ce qui est d’origine modeste, méprisé dans le monde,
+              ce qui n’est pas,
+              >voilà ce que Dieu a choisi,
+              >pour réduire à rien ce qui est ;
+              ainsi aucun être de chair ne pourra s’enorgueillir devant Dieu.
+              C’est grâce à Dieu, en effet, que vous êtes dans le Christ Jésus,
+              >lui qui est devenu pour nous sagesse venant de Dieu,
+              >justice, sanctification, rédemption.
+              Ainsi, comme il est écrit :
+              >Celui qui veut être fier,
+              >qu’il mette sa fierté dans le Seigneur.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 130 (131), 1, 2, 3
+            refAbbr: null
+            chorus:
+              - chorusRef: null
+                content: |-
+                  Garde mon âme dans la paix
+                  près de toi, Seigneur.
+            content: |-
+              Seigneur, je n’ai pas le cœur fier
+              ni le regard ambitieux ;
+              je ne poursuis ni grands desseins,
+              ni merveilles qui me dépassent.
+
+              Non, mais je tiens mon âme
+              égale et silencieuse ;
+              mon âme est en moi comme un enfant,
+              comme un petit enfant contre sa mère.
+
+              Attends le Seigneur, Israël,
+              maintenant et à jamais.
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Jn 12, 24-26
+            headline: « Si le grain meurt, il porte beaucoup de fruit »
+            acclamationAntiphon: |-
+              En toi, Seigneur, est la source de vie ;
+              par ta lumière, nous voyons la lumière.
+            acclamationAntiphonReference: Ps 35, 10
+            content: |-
+              En ce temps-là,
+              Jésus disait à ses disciples :
+              >« Amen, amen, je vous le dis :
+              >si le grain de blé tombé en terre ne meurt pas,
+              >il reste seul ;
+              >mais s’il meurt,
+              >il porte beaucoup de fruit.
+              Qui aime sa vie
+              >la perd ;
+              >qui s’en détache en ce monde
+              >la gardera pour la vie éternelle.
+              Si quelqu’un veut me servir,
+              >qu’il me suive ;
+              >et là où moi je suis,
+              >là aussi sera mon serviteur.
+              Si quelqu’un me sert,
+              >mon Père l’honorera. »

@@ -3,6 +3,7 @@ geography: diocese
 parent: france
 frenchName: diocèse aux Armées Françaises
 frenchLocative: dans le diocèse aux Armées Françaises
+incomplete: true # hidden from the location picker until its data is complete
 
 feasts:
   daniel_brottier_priest:

@@ -4,6 +4,7 @@ import '../../classes/morning_class.dart';
 import '../../classes/office_elements_class.dart';
 import './ferial_morning_resolution.dart';
 import './morning_extract.dart';
+import '../../tools/french_aelf_hymns.dart';
 import '../../tools/hierarchical_common_loader.dart';
 import '../compose_office.dart';
 import '../readings/readings_export.dart';
@@ -41,6 +42,9 @@ Future<Morning> morningExport(CelebrationContext celebrationContext) async {
   // 6. Texts, evangelic antiphons of the year, paschal alléluia, Benedictus
   await completeHourPrayer(morningOffice, celebrationContext,
       canticleSvgCode: 'NT_2', invitatory: morningOffice.invitatory);
+
+  morningOffice.hymn = await preferFrenchAelfHymn(
+      morningOffice.hymn, celebrationContext, 'laudes');
 
   return morningOffice;
 }

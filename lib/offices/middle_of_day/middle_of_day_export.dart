@@ -4,6 +4,7 @@ import '../../classes/middle_of_day_class.dart';
 import '../../classes/office_elements_class.dart';
 import './ferial_middle_of_day_resolution.dart';
 import './middle_of_day_extract.dart';
+import '../../tools/french_aelf_hymns.dart';
 import '../../tools/hierarchical_common_loader.dart';
 import '../compose_office.dart';
 import '../../tools/resolve_office_content.dart';
@@ -204,6 +205,18 @@ Future<MiddleOfDay> middleOfDayExport(
       hour!.responsory = paschalAntiphon(hour.responsory!, liturgicalTime);
     }
   }
+
+  final (preferredTierce, preferredSexte, preferredNone) = await (
+    preferFrenchAelfHymn(
+        middleOfDayOffice.hymnTierce, celebrationContext, 'tierce'),
+    preferFrenchAelfHymn(
+        middleOfDayOffice.hymnSexte, celebrationContext, 'sexte'),
+    preferFrenchAelfHymn(
+        middleOfDayOffice.hymnNone, celebrationContext, 'none'),
+  ).wait;
+  middleOfDayOffice.hymnTierce = preferredTierce;
+  middleOfDayOffice.hymnSexte = preferredSexte;
+  middleOfDayOffice.hymnNone = preferredNone;
 
   return middleOfDayOffice;
 }

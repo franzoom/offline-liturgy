@@ -49,16 +49,19 @@ morning:
   psalmody:
     - psalm: PSALM_62
       antiphon:
-        - 'Célébrons la naissance de la Vierge Marie : elle est de la race d’Abraham, de la tribu de Juda, de la maison de David.'
+        - |-
+          Célébrons la naissance de la Vierge Marie : elle est de la race d’Abraham, de la tribu de Juda, de la maison de David.
     - psalm: OT_41
       antiphon:
         - Par ta naissance, Vierge très pure, tu as illuminé le monde.
     - psalm: PSALM_149
       antiphon:
-        - 'Célébrons dans la joie la naissance de Marie : qu’elle intercède pour nous auprès de son fils !'
+        - |-
+          Célébrons dans la joie la naissance de Marie : qu’elle intercède pour nous auprès de son fils !
   reading:
     biblicalReference: Is 11, 1-2
-    content: 'Un rameau sortira de la souche de Jessé, père de David, un rejeton jaillira de ses racines. Sur lui reposera l’esprit du Seigneur : esprit de sagesse et de discernement, esprit de conseil et de force, esprit de connaissance et de crainte du Seigneur, qui lui inspirera la crainte du Seigneur.'
+    content: |-
+      Un rameau sortira de la souche de Jessé, père de David, un rejeton jaillira de ses racines. Sur lui reposera l’esprit du Seigneur : esprit de sagesse et de discernement, esprit de conseil et de force, esprit de connaissance et de crainte du Seigneur, qui lui inspirera la crainte du Seigneur.
   responsory: |-
     R/ Mon âme exalte le Seigneur :
     éternel est son amour !
@@ -79,7 +82,8 @@ middleOfDay:
       V/ Tu es bénie entre toutes les femmes,
       et le fruit de tes entrailles est béni.
   sexte:
-    antiphon: 'Ta naissance, ô Marie, nous est une lumière : que ta prière nous soutienne et nous aide.'
+    antiphon: |-
+      Ta naissance, ô Marie, nous est une lumière : que ta prière nous soutienne et nous aide.
     reading:
       biblicalReference: Jdt 13, 18b.19
       content: Béni soit le Seigneur Dieu, lui qui a créé les cieux et la terre. En effet, ton espérance ne quittera pas le cœur des hommes qui se souviendront de la vigueur de Dieu pour toujours.
@@ -118,7 +122,8 @@ vespers:
     Gloire au Père. R/ Réjouis-toi.
   evangelicAntiphon:
     common:
-      - 'Célébrons la Vierge Marie au jour de sa naissance : en elle nous fêtons la mère du Sauveur.'
+      - |-
+        Célébrons la Vierge Marie au jour de sa naissance : en elle nous fêtons la mère du Sauveur.
 mass:
   - massType: DAY_MASS
     entranceAntiphon:

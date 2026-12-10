@@ -1,0 +1,147 @@
+/* Palette and fonts of aelf-flutter (lib/utils/theme_provider.dart). */
+@font-face { font-family: "Libertinus Serif"; src: url("fonts/LibertinusSerif-Regular.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Libertinus Serif"; src: url("fonts/LibertinusSerif-Italic.woff2") format("woff2"); font-style: italic; font-display: swap; }
+@font-face { font-family: "Libertinus Serif"; src: url("fonts/LibertinusSerif-Bold.woff2") format("woff2"); font-weight: bold; font-display: swap; }
+@font-face { font-family: "Libertinus Serif"; src: url("fonts/LibertinusSerif-BoldItalic.woff2") format("woff2"); font-weight: bold; font-style: italic; font-display: swap; }
+@font-face { font-family: "LiturgicalSymbols"; src: url("fonts/LiturgicalSymbols-Regular.woff2") format("woff2"); font-display: block; }
+
+:root {
+  --bg: #EFE3CE;
+  --bg-darker: #D6CBB8;
+  --text: #5D451A;
+  --red: #BF2329;
+  --bar: #1E2024;
+  --bar-text: #EFE3CE;
+  --lit-white: #FFFFFF;
+  --lit-green: #319464;
+  --lit-red: #BF2529;
+  --lit-purple: #991E66;
+  --lit-pink: #EB3FC5;
+  --lit-black: #050505;
+  --gutter: 2.2em;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1D1E23;
+    --bg-darker: #2A2B31;
+    --text: #F8F7FA;
+    --red: #D7464E;
+    --bar: #111215;
+    --lit-green: #27754F;
+    --lit-red: #D7464E;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Libertinus Serif", Georgia, serif;
+  font-size: 1.2rem;
+  line-height: 1.35;
+}
+a { color: var(--red); }
+
+/* Top bar */
+.bar {
+  position: sticky; top: 0; z-index: 2;
+  display: flex; flex-wrap: wrap; align-items: center; gap: .3em 1em;
+  padding: .5em 1em;
+  background: var(--bar); color: var(--bar-text);
+}
+.bar a { color: var(--bar-text); text-decoration: none; }
+.bar .home { font-weight: bold; margin-right: auto; }
+@media (max-width: 36em) {
+  .bar { padding: .35em .8em; font-size: .95em; }
+  .bar .date { order: 3; width: 100%; justify-content: center; }
+}
+.bar .date { display: flex; align-items: center; gap: .6em; }
+.bar .arrow { font-size: 1.5em; line-height: 1; padding: 0 .3em; }
+.bar .arrow.disabled { opacity: .3; }
+.bar .tabs { display: flex; gap: .3em; }
+.bar .tab { padding: .15em .7em; border-radius: 1em; }
+.bar .tab.current, .bar a.tab:hover { background: var(--red); color: #fff; }
+
+main { max-width: 38em; margin: 0 auto; padding: 1em 1em 3em; }
+footer { text-align: center; font-size: .8em; opacity: .7; padding: 2em 1em; }
+
+/* Celebration header */
+.celebration { display: flex; gap: .7em; align-items: flex-start; margin: .5em 0 1em; }
+.celebration h1 { margin: 0; font-size: 1.6em; line-height: 1.15; color: var(--red); }
+.celebration .meta { margin: .3em 0 0; font-style: italic; }
+.color {
+  flex: none; display: inline-block; width: .9em; height: .9em; margin-top: .45em;
+  border-radius: 2px; border: 1px solid var(--bg-darker);
+}
+.color.white { background: var(--lit-white); }
+.color.green { background: var(--lit-green); }
+.color.red { background: var(--lit-red); }
+.color.purple { background: var(--lit-purple); }
+.color.pink { background: var(--lit-pink); }
+.color.black { background: var(--lit-black); }
+.color.none { visibility: hidden; }
+
+.choices { background: var(--bg-darker); border-radius: .4em; padding: .5em 1em; margin-bottom: 1em; }
+.choices ul { margin: .2em 0 0; padding-left: 1.2em; }
+.choices li.current { font-weight: bold; }
+
+/* Office */
+section { margin: 1.8em 0; }
+h2 {
+  color: var(--red); font-size: 1.15em; font-variant: small-caps; letter-spacing: .04em;
+  border-bottom: 1px solid var(--bg-darker); padding-bottom: .15em; margin: 0 0 .6em;
+}
+h3 { font-size: 1.05em; margin: 1em 0 .1em; color: var(--red); }
+p { margin: 0 0 .8em; }
+.subtitle { font-style: italic; margin: 0; }
+.ref { color: var(--red); font-size: .9em; margin: 0 0 .5em; text-align: right; }
+.commentary { font-size: .9em; font-style: italic; opacity: .85; }
+.author { font-size: .85em; font-style: italic; text-align: right; opacity: .8; }
+.missing, .error { font-style: italic; opacity: .7; }
+
+.rubric { color: var(--red); font-style: italic; font-size: .92em; }
+.sym { font-family: "LiturgicalSymbols"; color: var(--red); font-style: normal; font-size: .85em; }
+.sym sub, .ant sub { font-family: "Libertinus Serif"; font-weight: bold; font-size: .7em; }
+sup { font-size: .65em; line-height: 0; }
+u { text-decoration-thickness: 1px; text-underline-offset: .15em; }
+
+/* One element per text line, with a left gutter for verse numbers and R/ V/ */
+.ln { display: block; position: relative; padding-left: var(--gutter); }
+.ln.i1 { padding-left: calc(var(--gutter) + 1.2em); }
+.ln.i2 { padding-left: calc(var(--gutter) + 2.4em); }
+.vn, .lead { position: absolute; left: 0; width: calc(var(--gutter) - .4em); text-align: right; }
+.vn { color: var(--red); font-size: .65em; top: .45em; }
+.ln:has(.vn) .lead { left: auto; position: static; }
+
+.antiphon { padding-left: var(--gutter); position: relative; }
+.antiphon .ant { position: absolute; left: 0; width: calc(var(--gutter) - .4em); text-align: right; color: var(--red); }
+
+details { margin: .6em 0; }
+details > summary { cursor: pointer; color: var(--red); font-style: italic; }
+details[open] > summary { margin-bottom: .4em; }
+
+/* Index */
+.days { list-style: none; padding: 0; margin: 0; }
+.days li {
+  display: grid; grid-template-columns: 1.3em 10em 1fr auto; gap: .5em; align-items: baseline;
+  padding: .5em 0; border-bottom: 1px solid var(--bg-darker);
+}
+.days li.today { background: var(--bg-darker); }
+.days .color { margin-top: 0; }
+.days .day { font-variant: small-caps; }
+.days small { font-style: italic; opacity: .8; }
+.days .offices { display: flex; gap: .7em; }
+@media (max-width: 36em) {
+  .days li { grid-template-columns: 1.3em 1fr; }
+  .days .feast, .days .offices { grid-column: 2; }
+}
+
+/* Wrapped verse lines hang under their first word, as in a printed breviary */
+.psalm-text .ln, .hymn .ln { padding-left: calc(var(--gutter) + 1em); text-indent: -1em; }
+.psalm-text .ln.i1, .hymn .ln.i1 { padding-left: calc(var(--gutter) + 2.2em); }
+.psalm-text .ln.i2, .hymn .ln.i2 { padding-left: calc(var(--gutter) + 3.4em); }
+.vn, .lead { text-indent: 0; }
+.ln:has(.vn) .lead { margin-right: .25em; }
+section { scroll-margin-top: 5em; }

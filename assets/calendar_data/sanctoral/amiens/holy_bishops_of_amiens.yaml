@@ -1,0 +1,153 @@
+# Propre du diocèse d’Amiens (prot. 1503/72).
+celebration:
+  title: Saints évêques d’Amiens
+  commons:
+    - pastors_multiple
+    - pastors_bishop
+  color: white
+  description: 'Plusieurs des premiers évêques d’Amiens furent honoré du culte des saints : saint Euloge, qui participa à deux conciles en 346
+    et 347, saint-Firmin, appelé le confesseur, qui construisit la première cathédrale sur le tombeau de Saint Firmin, martyr, notre premier évêque,
+    saint honoré, Saint Saulve qui transféra la cathédrale au centre de la ville, et saint Berchond, fondateur de l’abbaye de Saint Valéry. Au
+    début du 12ème siècle, saint Geoffroy se signala par son zèle, son esprit de pauvreté et son ardente défense des libertés communales. Il mourut
+    à Soissons en 1115.'
+oration:
+  - Seigneur notre Dieu, lumière et pasteur de tes fidèles, tu as établi dans notre Église d’Amiens tes saints évêques pour nourrir ton peuple
+    par leur doctrine et le former par leur exemple ; accorde-nous, à leur prière, de garder la foi qu’ils nous ont enseignée et de suivre le
+    chemin qu’ils ont tracé.
+mass:
+  - massType: DAY_MASS
+    collect:
+      - |-
+        Seigneur notre Dieu, lumière et pasteur de tes fidèles,
+        tu as établi dans notre Église d’Amiens tes saints évêques
+        pour nourrir ton peuple par leur doctrine
+        et le former par leur exemple ;
+        accorde-nous, à leur prière,
+        de garder la foi qu’ils nous ont enseignée
+        et de suivre le chemin qu’ils ont tracé.
+        Par Jésus Christ, ton Fils, notre Seigneur,
+        qui vit et règne avec toi dans l’unité du Saint-Esprit,
+        Dieu, pour les siècles des siècles.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Ez 34, 11-16
+            headline: « Comme un berger veille sur son troupeau, ainsi je veillerai sur mes brebis »
+            content: |-
+              Ainsi parle le Seigneur Dieu :
+              Voici que moi-même, je m’occuperai de mes brebis,
+              >et je veillerai sur elles.
+              Comme un berger veille sur les brebis de son troupeau
+              >quand elles sont dispersées,
+              ainsi je veillerai sur mes brebis,
+              et j’irai les délivrer dans tous les endroits où elles ont été dispersées
+              >un jour de nuages et de sombres nuées.
+              Je les ferai sortir d’entre les peuples,
+              >je les rassemblerai des différents pays
+              >et je les ramènerai sur leur terre ;
+              je les ferai paître sur les montagnes d’Israël,
+              >dans les vallées, dans les endroits les meilleurs.
+              Je les ferai paître dans un bon pâturage,
+              >et leurs prairies seront sur les hauteurs d’Israël.
+              Là, mes brebis se reposeront dans de belles prairies,
+              >elles brouteront dans de gras pâturages, sur les monts d’Israël.
+              C’est moi qui ferai paître mon troupeau,
+              >et c’est moi qui le ferai reposer,
+              >- oracle du Seigneur Dieu.
+              La brebis perdue, je la chercherai ;
+              >l’égarée, je la ramènerai.
+              Celle qui est blessée, je la panserai.
+              Celle qui est malade, je lui rendrai des forces.
+              Celle qui est grasse et vigoureuse,
+              >je la garderai, je la ferai paître selon le droit.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 95 (96), 1-2a, 2b-3, 7-8a, 9-10a
+            label: null
+            refAbbr: cf. 95, 3
+            chorus:
+              - chorusRef: cf. 95, 3
+                content: |-
+                  Racontez à tous les peuples
+                  les merveilles du Seigneur !
+            content: |-
+              Chantez au Seigneur un chant nouveau,
+              chantez au Seigneur, terre entière,
+              chantez au Seigneur et bénissez son nom !
+
+              De jour en jour, proclamez son salut,
+              racontez à tous les peuples sa gloire,
+              à toutes les nations ses merveilles !
+
+              Rendez au Seigneur, familles des peuples,
+              rendez au Seigneur la gloire et la puissance,
+              rendez au Seigneur la gloire de son nom.
+
+              Adorez le Seigneur, éblouissant de sainteté :
+              tremblez devant lui, terre entière.
+              Allez dire aux nations : « Le Seigneur est roi ! »
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Lc 22, 24-30
+            headline: « Je dispose pour vous du Royaume, comme mon Père en a disposé pour moi »
+            acclamationAntiphon: |-
+              Je vous appelle mes amis, dit le Seigneur,
+              car tout ce que j’ai entendu de mon Père,
+              je vous l’ai fait connaître.
+            content: |-
+              En ce temps-là,
+              les Apôtres en arrivèrent à se quereller :
+              >lequel d’entre eux, à leur avis, était le plus grand ?
+              Mais Jésus leur dit :
+              >« Les rois des nations
+              >les commandent en maîtres,
+              >et ceux qui exercent le pouvoir sur elles
+              >se font appeler bienfaiteurs.
+              Pour vous, rien de tel !
+              Au contraire, que le plus grand d’entre vous
+              >devienne comme le plus jeune,
+              >et le chef, comme celui qui sert.
+              Quel est en effet le plus grand :
+              >celui qui est à table, ou celui qui sert ?
+              N’est-ce pas celui qui est à table ?
+              Eh bien moi, je suis au milieu de vous
+              >comme celui qui sert.
+              Vous, vous avez tenu bon avec moi dans mes épreuves.
+              Et moi, je dispose pour vous du Royaume,
+              >comme mon Père en a disposé pour moi.
+              Ainsi vous mangerez et boirez à ma table
+              >dans mon Royaume,
+              >et vous siégerez sur des trônes
+              >pour juger les douze tribus d’Israël. »
+readings:
+  patristicReading:
+    - title: Sermon de saint Augustin, évêque, pour l’anniversaire de son ordination épiscopale.
+      subtitle: Grandeur de la vocation épiscopale et chrétienne.
+      content: 'Le souci de ma charge d’évêque me préoccupe sans cesse depuis qu’a été imposé à mes épaules ce fardeau dont est rigoureux le compte
+        qu’il faut rendre... Mais qu’y a-t-il à craindre dans ce don de l’épiscopat ? C’est d’être séduit par l’honneur périlleux qu’il vous apporte.
+        Au secours, donc, par vos prières, afin qu’il daigne porter avec moi mon fardeau celui qui n’a pas dédaigné de me le conférer. Or, lorsque
+        vous faites cette prière, c’est pour vous-mêmes que vous priez. En effet, ce mien fardeau, dont je parle, qu’est-il d’autre, s’il n’est
+        vous ? Priez pour que je sois fort, comme je prie moi-même pour que vous ne soyez pas lourds. Notre Seigneur Jésus Christ, en effet, n’aurait
+        jamais dit léger son fardeau s’il ne le portait avec le porteur. Et vous aussi soutenez-moi, afin que, selon le commandement de l’Apôtre,
+        nous portions les fardeaux les uns des autres, accomplissant ainsi la loi du Christ. Si lui ne porte pas avec nous, nous succombons, s’il
+        ne nous porte pas, nous tombons. Si ce que je suis pour vous m’épouvante, ce que je suis avec vous me rassure. Pour vous, en effet, je
+        suis l’évêque ; avec vous je suis un chrétien. Évêque, c’est le titre d’une charge qu’on assume ; chrétien, c’est le nom de la grâce qu’on
+        reçoit. Titre périlleux, nom salutaire. Aussi bien sommes-nous agités dans le tourbillon de cette activité comme dans une mer immense.
+        Mais, nous souvenant de quel sang nous avons été rachetés, et tranquillisés par cette pensée, nous entrons comme dans un port sûr ; peinant
+        dans une charge qui nous est personnelle, nous nous reposons dans le bienfait commun à tous. S’il me plait davantage d’être racheté avec
+        vous que d’être votre chef, je serai plus pleinement votre serviteur, ce que prescrit le Seigneur. Puissè-je aussi ne pas être redevable
+        du prix grâce auquel j’ai obtenu d’être votre compagnon de service. Je dois en effet aimer mon Rédempteur et je connais sa parole à Pierre
+        : Pierre, m’aimes-tu ? Pais mes brebis. Il dit cela une fois, deux fois, trois fois. Il interroge sur l’amour, il ordonne le labeur, car
+        à plus grand amour moindre peine. Que rendrai-je au Seigneur pour tout ce qu’il m’a donné ? Oserai-je dire que je le rembourse en emmenant
+        paître ses brebis ? Je le fais, bien sûr, mais non pas moi : la grâce de Dieu avec moi. Où donc trouver ce qui me revient si de partout
+        il me prévient ?... On ne pourrait en effet demander aucun salaire à celui qu’on aime gratuitement si le salaire n’était celui-là même
+        qui est aimé.'
+      responsory: |-
+        Très bien, serviteur bon et fidèle,
+        tu as été fidèle en peu de choses,
+        je t’en confierai beaucoup.
+
+        R/ Entre dans la joie de ton maître.
+
+        Maître, tu m’as confié cinq talents,
+        voilà, j’en ai gagné cinq autres.

@@ -1,0 +1,148 @@
+# Propre du diocèse d’Amiens (prot. 1503/72).
+celebration:
+  title: Saints Fuscien, Victoric, Gentien et les autres martyrs du diocèse
+  subtitle: martyrs
+  commons:
+    - martyrs
+  color: red
+  description: Compagnons, dit la tradition, de saint Quentin, Fuscien et Victoric furent arrêtés à Sains chez leur hôte Gentien, peu après le
+    martyr de leur chef. Gentien fut de suite mis à mort. Fuscien et Victoric furent martyrisés sur la route menant à Amiens, au village appelé
+    par la suite Saint Fuscien. Il semble que les saints Ache, Acheul et Gratien, dont on a gardé la souvenir, ont été martyrisés eux aussi vers
+    la fin du 3ème siècle. La bienheureuse Marie du Saint Esprit, née en Picardie à Fresne Mazancourt, entra comme converse au Carmel de Compiègne.
+    Elle fut guillotinée avec ses compagnes le 17 juillet 1794 à cause de sa fidélité à la foi catholique.
+oration:
+  - Permets, Seigneur, que le courageux témoignage des saints Fuscien, Victoric, Gentien et de nos martyrs, nous aide à être fermes dans la foi
+    et toujours prêts à en témoigner.
+mass:
+  - massType: DAY_MASS
+    collect:
+      - |-
+        Permets, Seigneur, que le courageux témoignage
+        des saints Fuscien, Victoric, Gentien
+        et de nos martyrs,
+        nous aide à être fermes dans la foi
+        et toujours prêts à en témoigner.
+        Par Jésus Christ, ton Fils, notre Seigneur,
+        qui vit et règne avec toi dans l’unité du Saint-Esprit,
+        Dieu, pour les siècles des siècles.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Rm 8, 31b-39
+            headline: « Ni la mort ni la vie ne pourra nous séparer de l’amour de Dieu »
+            content: |-
+              Frères,
+              si Dieu est pour nous,
+              >qui sera contre nous ?
+              Il n’a pas épargné son propre Fils,
+              >mais il l’a livré pour nous tous :
+              comment pourrait-il, avec lui,
+              >ne pas nous donner tout ?
+              Qui accusera ceux que Dieu a choisis ?
+              Dieu est celui qui rend juste :
+              >alors, qui pourra condamner ?
+              Le Christ Jésus est mort ;
+              >bien plus, il est ressuscité,
+              >il est à la droite de Dieu,
+              >il intercède pour nous :
+              alors, qui pourra nous séparer de l’amour du Christ ?
+              la détresse ? l’angoisse ? la persécution ?
+              la faim ? le dénuement ? le danger ? le glaive ?
+              En effet, il est écrit :
+              >C’est pour toi qu’on nous massacre sans arrêt,
+              >qu’on nous traite en brebis d’abattoir.
+              Mais, en tout cela nous sommes les grands vainqueurs
+              >grâce à celui qui nous a aimés.
+              J’en ai la certitude :
+              >ni la mort ni la vie,
+              >ni les anges ni les Principautés célestes,
+              >ni le présent ni l’avenir,
+              >ni les Puissances, ni les hauteurs, ni les abîmes,
+              >ni aucune autre créature,
+              rien ne pourra nous séparer de l’amour de Dieu
+              >qui est dans le Christ Jésus notre Seigneur.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 33 (34), 2-3, 4-5, 6-7, 8-9
+            refAbbr: cf. 33, 5b
+            chorus:
+              - chorusRef: cf. 33, 5b
+                content: |-
+                  De toutes mes frayeurs,
+                  le Seigneur me délivre.
+            content: |-
+              Je bénirai le Seigneur en tout temps,
+              sa louange sans cesse à mes lèvres.
+              Je me glorifierai dans le Seigneur :
+              que les pauvres m’entendent et soient en fête !
+
+              Magnifiez avec moi le Seigneur,
+              exaltons tous ensemble son nom.
+              Je cherche le Seigneur, il me répond :
+              de toutes mes frayeurs, il me délivre.
+
+              Qui regarde vers lui resplendira,
+              sans ombre ni trouble au visage.
+              Un pauvre crie ; le Seigneur entend :
+              il le sauve de toutes ses angoisses.
+
+              L’ange du Seigneur campe alentour
+              pour libérer ceux qui le craignent.
+              Goûtez et voyez : le Seigneur est bon !
+              Heureux qui trouve en lui son refuge !
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Lc 21, 12-19
+            headline: « Vous serez détestés de tous, à cause de mon nom. Mais pas un cheveu de votre tête ne sera perdu »
+            acclamationAntiphon: |-
+              Sois fidèle jusqu’à la mort, dit le Seigneur,
+              et je te donnerai la couronne de la vie.
+            content: |-
+              En ce temps-là,
+              Jésus disait à ses disciples :
+               « On portera la main sur vous et l’on vous persécutera ;
+              on vous livrera aux synagogues et aux prisons,
+              on vous fera comparaître devant des rois et des gouverneurs,
+              à cause de mon nom.
+               Cela vous amènera à rendre témoignage.
+               Mettez-vous donc dans l’esprit
+              que vous n’avez pas à vous préoccuper de votre défense.
+               C’est moi qui vous donnerai un langage et une sagesse
+              à laquelle tous vos adversaires
+              ne pourront ni résister ni s’opposer.
+               Vous serez livrés même par vos parents,
+              vos frères, votre famille et vos amis,
+              et ils feront mettre à mort certains d’entre vous.
+               Vous serez détestés de tous, à cause de mon nom.
+               Mais pas un cheveu de votre tête ne sera perdu.
+               C’est par votre persévérance que vous garderez votre vie. »
+readings:
+  patristicReading:
+    - title: Lettre de saint Polycarpe, évêque et martyr, aux Philippiens.
+      subtitle: Demeurons fermes et inébranlables dans la foi.
+      content: Demeurons sans cesse, mes frères, solidement attachés à notre espérance et au gage de notre justice, le Christ Jésus, qui a porté
+        nos fautes en son corps sur le bois, et dans la bouche de qui on n’a pas trouvé de fraude, mais pour nous, pour que nous vivions en lui,
+        il a tout supporté. Soyons donc les imitateurs de sa patience, et si nous souffrons pour son nom, rendons lui grâce. C’est ce modèle qu’il
+        nous a présenté en lui-même et c’est cela que nous avons cru. Je vous exhorte tous à obéir à la parole de justice et à persévérer dans
+        la patience que vous avez vue de vos yeux, non seulement dans les bienheureux Ignace, Zozine et Rufus, mais aussi en d’autres qui étaient
+        de chez nous, et en Paul lui-même et les autres apôtres ; persuadés que tous ceux-là n’ont pas couru en vain, mais bien dans la foi et
+        la justice, et qu’ils sont dans le lieu qui leur était dû près du Seigneur avec qui ils ont souffert. Ils n’ont pas aimé le siècle présent,
+        mais bien le Christ qui est mort pour nous et que Dieu a ressuscité pour nous. Demeurez donc en ces sentiments, et suivez l’exemple du
+        Seigneur, fermes et inébranlables dans la foi, aimant vos frères, vous aimant les uns les autres dans la douceur du Seigneur, ne méprisant
+        personne. Quand vous pouvez faire le bien, ne différez pas, car l’aumône délivre de la mort. Soyez tous soumis les uns aux autres, gardant
+        une conduite irréprochable parmi les païens, pour que vos bonnes œuvres vous attirent la louange et que le Seigneur ne soit pas blasphémé
+        à cause de vous. Mais malheur à celui qui a fait blasphémer le nom du Seigneur. Enseignez à tous la sagesse dans laquelle vous vivez vous-mêmes...
+        Que Dieu, le Père de notre Seigneur Jésus Christ, et lui-même le grand-prêtre éternel, le Fils de Dieu, Jésus Christ, vous fassent grandir
+        dans la foi et la vérité, en toute douceur et sans colère, en patience et longanimité, endurance et chasteté ; qu’il vous donne part à
+        l’héritage de ses saints et à nous-mêmes avec vous, et à tous ceux qui sont sous le ciel, qui croient en notre Seigneur Jésus Christ et
+        en son Père qui l’a ressuscité d’entre les morts. Priez pour tous les saints. Priez aussi pour les rois et les autorités, priez pour ceux
+        qui vous persécutent et vous haïssent, et pour les ennemis de la croix ; ainsi le fruit que vous portez sera visible à tous, et vous serez
+        parfaits en lui.
+      responsory: |-
+        Dieu essuiera toute larme de leurs yeux
+        il n’y aura plus ni pleur, ni cri, ni peine.
+
+        R/ Car l’ancien monde s’en est allé.
+
+        Ils n’auront plus ni faim, ni soif,
+        ni le soleil, ni la lune ne les accableront.

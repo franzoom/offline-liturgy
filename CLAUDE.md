@@ -46,7 +46,8 @@
   one of its `move:`/`feasts:` entries resolves without a file of its own — inherited from an ancestor's
   own folder or from `common_feasts.yaml`'s universal list, mirroring how `Calendar.addItemToDay`/
   `moveItemToDate` actually resolve a bare key at runtime. One unresolved (dead-reference) entry drops
-  the whole location. This is why most French diocese files (mostly dead references, filled in piecemeal
+  the whole location. A location whose YAML declares `incomplete: true` is always dropped,
+  whatever its data, until the marker is removed. This is why most French diocese files (mostly dead references, filled in piecemeal
   — see sanctoral-national-readings branch history) stay hidden from the picker even though their YAML
   exists: `applyToCalendar()` still runs for them if directly selected (e.g. by id), only the picker's
   visibility is gated. **Re-run `scripts/make_index.py`** (regenerates `index.json` *and*

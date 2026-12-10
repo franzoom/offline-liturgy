@@ -157,7 +157,8 @@ def compute_validated_locations(index: dict) -> None:
     runtime: same-day key-preservation, or a prefix-agnostic base-name
     search against whatever an ancestor already placed. One unresolved
     (dead-reference) entry disqualifies the whole location — most French
-    diocese files are mostly dead references and stay excluded. See
+    diocese files are mostly dead references and stay excluded. A location
+    marked `incomplete: true` is always excluded. See
     CLAUDE.md, "Location picker (locationTree) pruning".
     """
     if not LOCATIONS_DIR.exists():
@@ -201,6 +202,12 @@ def compute_validated_locations(index: dict) -> None:
 
     usable: list[str] = []
     for loc_id, doc in locations.items():
+        # `incomplete: true` keeps a location out of the picker whatever its
+        # data, until its files are known to be complete.
+        if doc.get("incomplete") is True:
+            print(f"  NOTE: {loc_id} not shown in the picker — marked incomplete",
+                  file=sys.stderr)
+            continue
         own = own_names.get(loc_id, set())
         parent_id = doc.get("parent")
         inherited = (resolvable_for_children(parent_id)

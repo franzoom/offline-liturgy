@@ -74,6 +74,20 @@ void main() {
         'Ap 7, 13-17');
   });
 
+  test('Saint Aubin has a distinct Gospel acclamation', () async {
+    const code = 'angers/albinus_of_angers_bishop';
+    final date = DateTime(2027, 3, 1);
+    final choices = await massDetection(calendar(date), date, loader);
+    final mass = await massExport(choices.values
+        .firstWhere((e) => e.celebrationCode == code)
+        .copyWith(massReadingSource: MassReadingSource.proper));
+    final psalm = mass.readingParts![1].partContents.first as MassPsalm;
+    final gospel = mass.readingParts![2].partContents.first as MassGospel;
+    expect(psalm.content, isNot(contains('ACCLAMATION')));
+    expect(gospel.acclamationAntiphonReference, 'Jn 10, 14');
+    expect(gospel.acclamationAntiphon, contains('Je suis le bon pasteur'));
+  });
+
   test('the diocese uses its own patristic lesson and keeps responsory verses',
       () async {
     const code = 'angers/maurus_abbot';

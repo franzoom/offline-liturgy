@@ -7,12 +7,12 @@ frenchLocative: dans le diocèse d’Angers
 feasts:
   maurus_abbot:
     month: 1
-    day: 5
+    day: 15
     precedence: 12
   martyrs_of_angers:
     month: 2
     day: 1
-    precedence: 10
+    precedence: 11
   theophane_venard_priest_and_martyr:
     month: 2
     day: 3
@@ -24,7 +24,7 @@ feasts:
   noel_pinot_priest_and_martyr:
     month: 2
     day: 21
-    precedence: 12
+    precedence: 11
   albinus_of_angers_bishop:
     month: 3
     day: 1
@@ -32,7 +32,11 @@ feasts:
   mary_euphrasia_pelletier_religious:
     month: 4
     day: 24
-    precedence: 10
+    precedence: 11
+  louis_grignion_de_montfort_priest:
+    month: 4
+    day: 28
+    precedence: 12
   jean_chevillard_and_companions_religious_and_martyrs:
     month: 5
     day: 8
@@ -43,20 +47,24 @@ feasts:
     precedence: 12
   peter_julian_eymard_priest:
     month: 8
-    day: 3
+    day: 2
     precedence: 12
   jeanne_delanoue_religious:
     month: 8
     day: 17
-    precedence: 10
+    precedence: 11
   jean_robert_queneau_priest_and_companions_martyrs:
     month: 9
     day: 2
     precedence: 12
+  nativity_of_the_blessed_virgin_mary:
+    month: 9
+    day: 8
+    precedence: 7
   maurilius_of_angers_bishop:
     month: 9
     day: 13
-    precedence: 10
+    precedence: 11
   maurice_of_agaune_and_companions_martyrs:
     month: 9
     day: 22
@@ -68,7 +76,7 @@ feasts:
   rene_goupil_religious_and_martyr:
     month: 9
     day: 26
-    precedence: 10
+    precedence: 11
   anniversary_of_the_dedication_of_the_cathedral:
     month: 10
     day: 22

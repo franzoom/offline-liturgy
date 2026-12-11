@@ -79,11 +79,8 @@ readings:
         V/ Désormais tous les âges me diront bienheureuse. 
         Car il est grand l’amour du Seigneur pour moi, alléluia.
 middleOfDay:
-  psalmody:
-    - antiphon: Alléluia, alléluia, alléluia !
-    - antiphon: Alléluia, alléluia, alléluia !
-    - antiphon: Alléluia, alléluia, alléluia !
   tierce:
+    antiphon: Alléluia, alléluia, alléluia !
     reading:
       biblicalReference: Ep 1,4.11-12a
       content: |-
@@ -93,6 +90,7 @@ middleOfDay:
       Il m’a revêtue de sainteté, alléluia.
 
   sexte:
+    antiphon: Alléluia, alléluia, alléluia !
     reading:
       biblicalReference: Ep 1,4.11-12a
       content: |-
@@ -101,6 +99,7 @@ middleOfDay:
       V/ Le Seigneur m’a comblée de joie, alléluia.
       Il m’a revêtue de sainteté, alléluia.
   none:
+    antiphon: Alléluia, alléluia, alléluia !
     reading:
       biblicalReference: Ep 1,4.11-12a
       content: |-

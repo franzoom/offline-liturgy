@@ -1,0 +1,93 @@
+celebration:
+  title: Saint Maur
+  subtitle: abbé
+  commons:
+    - saints-male_religious_abbot
+  color: white
+  description: Saint Maur fut le premier abbé de Glanfeuil, sur les bords de la Loire. Au temps des invasions normandes (9e siècle), on transporta son corps non loin de Paris, là où devait se développer la ville de Saint-Maur-des-Fossés. Dès lors, pour rendre son culte plus populaire, on n’hésita pas à l’identifier avec le disciple homonyme de saint Benoît, dont on fit l’introducteur de La Règle bénédictine en France.
+oration:
+  - Accorde-nous Seigneur, au milieu des changements de ce monde, de nous attacher de tout cœur aux réalités du ciel, toi qui nous as donné dans le saint Abbé Maur un modèle de perfection évangélique.
+readings:
+  patristicReading:
+    - title: DU TRAITÉ DE GUIGUES II LE CHARTREUX SUR L’ÉCHELLE DES MOINES
+      subtitle: De scala claustralium, 2–7
+      content: |-
+        Tout à coup s’offrirent à la réflexion de mon esprit quatre degrés spirituels : lecture, méditation, prière, contemplation. La lecture est l’étude attentive des Écritures, faite par un esprit appliqué. La méditation est une opération de l’intelligence, procédant à l’investigation studieuse d’une vérité cachée, à l’aide de la propre raison. La prière est une religieuse application du cœur à Dieu pour éloigner des maux ou obtenir des biens. La contemplation est une certaine élévation en Dieu de l’âme attirée au-dessus d’elle-même et savourant les joies de la douceur éternelle. La lecture recherche la douceur de la vie bienheureuse, la méditation la trouve, la prière la demande, la contemplation la goûte. Pour voir cela de manière plus expressive, proposons un exemple, parmi bien d’autres. A la lecture, j’entends ces paroles : Bienheureux les cœurs purs, car ils verront Dieu. Voilà une brève sentence, mais toute remplie de multiples sens, pleins de douceur pour la nourriture de l’âme. Elle est offerte comme une grappe de raisin. L’âme, après l’avoir considérée avec soin, dit en elle-même : « Il peut y avoir ici pour moi quelque bien, je rentrerai dans mon cœur et je tâcherai de comprendre et de trouver si possible cette pureté. Elle est, en effet, un bien précieux et désirable, la pureté dont les possesseurs sont appelés bienheureux, à laquelle est promise la vision de Dieu, c’est-à-dire la vie éternelle et qui a été louée par tant de témoignages de la sainte Écriture. Une méditation attentive commence donc. Elle remarque avec soin que le Seigneur n’a pas dit : Bienheureux les corps purs, mais les cœurs purs; car il ne suffit pas d’avoir nos mains innocentes d’œuvres mauvaises, si notre esprit n’est pas purifié des pensées dépravées. Le prophète avait déjà confirmé cela de son autorité, quand il avait dit : Qui gravira la montagne du Seigneur ? Qui se tiendra dans son sanctuaire ? Celui qui aura les mains innocentes et le cœur pur. Après avoir scruté ces réflexions et d’autres idées analogues au sujet de la pureté du cœur, la méditation se poursuit en pensant à la récompense promise. Combien glorieux et délectable ce serait de voir la face si désirée du Seigneur, plus belle que le visage de tous les enfants des hommes ! Tandis que l’âme s’applique à la méditation, sa souffrance augmente de ne pas sentir la douceur que cette méditation lui montre dans la pureté du cœur sans la lui donner. A cette vue, l’âme s’humilie et se réfugie dans la prière : « Seigneur, que seuls les cœurs purs peuvent voir, je recherche, par la lecture et la méditation, ce qu’est la vraie pureté du cœur et comment on peut l’obtenir, pour devenir capable par elle de te connaître au moins un peu. J’ai cherché ton visage, Seigneur ; j’ai longtemps médité dans mon cœur, et dans ma méditation s’est développé un feu, le désir de te connaître davantage. Donne-moi donc, Seigneur, les arrhes de l’héritage futur, une goutte au moins de la pluie céleste pour me rafraîchir dans ma soif, car je brûle d’amour. » Or, le Seigneur, dont le regard se pose sur les justes, interrompt la prière au milieu de son cours, se présente à l’improviste, recrée l’âme fatiguée, et dans cette contemplation infusée d’en haut l’homme devient quasi tout spirituel.
+      responsory: |-
+        R/ Vivante est la Parole de Dieu,
+        plus pénétrante qu’un glaive.
+        Fils d’homme, je t’ai fait sentinelle :
+        de ma part, tu avertiras mon peuple.
+
+        Fils d’homme, porte-leur la parole,
+        qu’elle habite en eux avec toute sa richesse.
+mass:
+  - massType: DAY_MASS
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Si 3, 17-24
+            headline: '« Il faut t’abaisser : tu trouveras grâce devant le Seigneur »'
+            content: |-
+              Mon fils, accomplis toute chose dans l’humilité,
+              >et tu seras aimé plus qu’un bienfaiteur.
+              Plus tu es grand, plus il faut t’abaisser :
+              >tu trouveras grâce devant le Seigneur.
+              Beaucoup sont haut placés et glorieux,
+              >mais c’est aux humbles que le Seigneur révèle ses secrets.
+              Grande est la puissance du Seigneur,
+              >et les humbles lui rendent gloire.
+              Ne cherche pas ce qui est trop difficile pour toi,
+              >ne scrute pas ce qui est au-dessus de tes forces.
+              Médite ce qu’on t’a prescrit :
+              >tu n’as pas à t’occuper des choses cachées.
+              Ne sois pas curieux de ce qui te dépasse :
+              >déjà ce qu’on t’a enseigné est au-delà de l’esprit humain.
+              Leur présomption a égaré bien des gens,
+              >leur manque de jugement a fait dévier leurs pensées.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 130 (131), 1, 2, 3
+            chorus:
+              - content: |-
+                  Garde mon âme dans la paix :
+                  Près de toi, Seigneur.
+            content: |-
+              Seigneur, je n’ai pas le cœur fier
+              ni le regard ambitieux ;
+              je ne poursuis ni grands desseins,
+              ni merveilles qui me dépassent.
+
+              Non, mais je tiens mon âme
+              égale et silencieuse ;
+              mon âme est en moi comme un enfant,
+              comme un petit enfant contre sa mère.
+
+              Attends le Seigneur, Israël,
+              maintenant et à jamais.
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Mt 19, 27-29
+            headline: « Vous qui m’avez suivi, vous recevrez le centuple »
+            acclamationAntiphonReference: Mt 5, 3
+            acclamationAntiphon: |-
+              Heureux les pauvres de cœur,
+              le royaume des Cieux est à eux !
+            content: |-
+              En ce temps-là
+              Pierre prit la parole et dit à Jésus :
+              >« Voici que nous avons tout quitté pour te suivre :
+              >quelle sera donc notre part ? »
+              Jésus leur déclara :
+              >« Amen, je vous le dis :
+              >lors du renouvellement du monde,
+              >lorsque le Fils de l’homme siégera sur son trône de gloire,
+              >vous qui m’avez suivi,
+              >vous siégerez vous aussi sur douze trônes
+              >pour juger les douze tribus d’Israël.
+              >Et celui qui aura quitté, à cause de mon nom,
+              >des maisons, des frères, des sœurs,
+              >un père, une mère, des enfants,
+              >ou une terre,
+              >recevra le centuple,
+              >et il aura en héritage la vie éternelle. »

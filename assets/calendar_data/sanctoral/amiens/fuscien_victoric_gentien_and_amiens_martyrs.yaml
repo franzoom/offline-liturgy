@@ -5,26 +5,21 @@ celebration:
   commons:
     - martyrs
   color: red
-  description: Compagnons, dit la tradition, de saint Quentin, Fuscien et Victoric furent arrêtés à Sains chez leur hôte Gentien, peu après le
-    martyr de leur chef. Gentien fut de suite mis à mort. Fuscien et Victoric furent martyrisés sur la route menant à Amiens, au village appelé
-    par la suite Saint Fuscien. Il semble que les saints Ache, Acheul et Gratien, dont on a gardé la souvenir, ont été martyrisés eux aussi vers
-    la fin du 3ème siècle. La bienheureuse Marie du Saint Esprit, née en Picardie à Fresne Mazancourt, entra comme converse au Carmel de Compiègne.
-    Elle fut guillotinée avec ses compagnes le 17 juillet 1794 à cause de sa fidélité à la foi catholique.
+  description: Compagnons, dit la tradition, de saint Quentin, Fuscien et Victoric furent arrêtés à Sains chez leur hôte Gentien, peu après le martyr de leur chef. Gentien fut de suite mis à mort. Fuscien et Victoric furent martyrisés sur la route menant à Amiens, au village appelé par la suite Saint Fuscien. Il semble que les saints Ache, Acheul et Gratien, dont on a gardé la souvenir, ont été martyrisés eux aussi vers la fin du 3^e siècle. La bienheureuse Marie du Saint Esprit, née en Picardie à Fresne Mazancourt, entra comme converse au Carmel de Compiègne. Elle fut guillotinée avec ses compagnes le 17 juillet 1794 à cause de sa fidélité à la foi catholique.
 oration:
-  - Permets, Seigneur, que le courageux témoignage des saints Fuscien, Victoric, Gentien et de nos martyrs, nous aide à être fermes dans la foi
-    et toujours prêts à en témoigner.
+  - Permets, Seigneur, que le courageux témoignage des saints Fuscien, Victoric, Gentien et de nos martyrs, nous aide à être fermes dans la foi et toujours prêts à en témoigner.
 mass:
   - massType: DAY_MASS
     collect:
       - |-
         Permets, Seigneur, que le courageux témoignage
         des saints Fuscien, Victoric, Gentien
-        et de nos martyrs,
+        >et de nos martyrs,
         nous aide à être fermes dans la foi
-        et toujours prêts à en témoigner.
+        >et toujours prêts à en témoigner.
         Par Jésus Christ, ton Fils, notre Seigneur,
-        qui vit et règne avec toi dans l’unité du Saint-Esprit,
-        Dieu, pour les siècles des siècles.
+        >qui vit et règne avec toi dans l’unité du Saint-Esprit,
+        >Dieu, pour les siècles des siècles.
     readingParts:
       - partType: READING_1
         partContents:
@@ -120,29 +115,15 @@ readings:
   patristicReading:
     - title: Lettre de saint Polycarpe, évêque et martyr, aux Philippiens.
       subtitle: Demeurons fermes et inébranlables dans la foi.
-      content: Demeurons sans cesse, mes frères, solidement attachés à notre espérance et au gage de notre justice, le Christ Jésus, qui a porté
-        nos fautes en son corps sur le bois, et dans la bouche de qui on n’a pas trouvé de fraude, mais pour nous, pour que nous vivions en lui,
-        il a tout supporté. Soyons donc les imitateurs de sa patience, et si nous souffrons pour son nom, rendons lui grâce. C’est ce modèle qu’il
-        nous a présenté en lui-même et c’est cela que nous avons cru. Je vous exhorte tous à obéir à la parole de justice et à persévérer dans
-        la patience que vous avez vue de vos yeux, non seulement dans les bienheureux Ignace, Zozine et Rufus, mais aussi en d’autres qui étaient
-        de chez nous, et en Paul lui-même et les autres apôtres ; persuadés que tous ceux-là n’ont pas couru en vain, mais bien dans la foi et
-        la justice, et qu’ils sont dans le lieu qui leur était dû près du Seigneur avec qui ils ont souffert. Ils n’ont pas aimé le siècle présent,
-        mais bien le Christ qui est mort pour nous et que Dieu a ressuscité pour nous. Demeurez donc en ces sentiments, et suivez l’exemple du
-        Seigneur, fermes et inébranlables dans la foi, aimant vos frères, vous aimant les uns les autres dans la douceur du Seigneur, ne méprisant
-        personne. Quand vous pouvez faire le bien, ne différez pas, car l’aumône délivre de la mort. Soyez tous soumis les uns aux autres, gardant
-        une conduite irréprochable parmi les païens, pour que vos bonnes œuvres vous attirent la louange et que le Seigneur ne soit pas blasphémé
-        à cause de vous. Mais malheur à celui qui a fait blasphémer le nom du Seigneur. Enseignez à tous la sagesse dans laquelle vous vivez vous-mêmes...
-        Que Dieu, le Père de notre Seigneur Jésus Christ, et lui-même le grand-prêtre éternel, le Fils de Dieu, Jésus Christ, vous fassent grandir
-        dans la foi et la vérité, en toute douceur et sans colère, en patience et longanimité, endurance et chasteté ; qu’il vous donne part à
-        l’héritage de ses saints et à nous-mêmes avec vous, et à tous ceux qui sont sous le ciel, qui croient en notre Seigneur Jésus Christ et
-        en son Père qui l’a ressuscité d’entre les morts. Priez pour tous les saints. Priez aussi pour les rois et les autorités, priez pour ceux
-        qui vous persécutent et vous haïssent, et pour les ennemis de la croix ; ainsi le fruit que vous portez sera visible à tous, et vous serez
-        parfaits en lui.
+      content: |-
+        Demeurons sans cesse, mes frères, solidement attachés à notre espérance et au gage de notre justice, le Christ Jésus, qui a porté nos fautes en son corps sur le bois, et dans la bouche de qui on n’a pas trouvé de fraude, mais pour nous, pour que nous vivions en lui, il a tout supporté. Soyons donc les imitateurs de sa patience, et si nous souffrons pour son nom, rendons lui grâce. C’est ce modèle qu’il nous a présenté en lui-même et c’est cela que nous avons cru. Je vous exhorte tous à obéir à la parole de justice et à persévérer dans la patience que vous avez vue de vos yeux, non seulement dans les bienheureux Ignace, Zozine et Rufus, mais aussi en d’autres qui étaient de chez nous, et en Paul lui-même et les autres apôtres ; persuadés que tous ceux-là n’ont pas couru en vain, mais bien dans la foi et la justice, et qu’ils sont dans le lieu qui leur était dû près du Seigneur avec qui ils ont souffert. Ils n’ont pas aimé le siècle présent, mais bien le Christ qui est mort pour nous et que Dieu a ressuscité pour nous. Demeurez donc en ces sentiments, et suivez l’exemple du Seigneur, fermes et inébranlables dans la foi, aimant vos frères, vous aimant les uns les autres dans la douceur du Seigneur, ne méprisant personne.
+        Quand vous pouvez faire le bien, ne différez pas, car l’aumône délivre de la mort. Soyez tous soumis les uns aux autres, gardant une conduite irréprochable parmi les païens, pour que vos bonnes œuvres vous attirent la louange et que le Seigneur ne soit pas blasphémé à cause de vous. Mais malheur à celui qui a fait blasphémer le nom du Seigneur. Enseignez à tous la sagesse dans laquelle vous vivez vous-mêmes...
+        Que Dieu, le Père de notre Seigneur Jésus Christ, et lui-même le grand-prêtre éternel, le Fils de Dieu, Jésus Christ, vous fassent grandir dans la foi et la vérité, en toute douceur et sans colère, en patience et longanimité, endurance et chasteté ; qu’il vous donne part à l’héritage de ses saints et à nous-mêmes avec vous, et à tous ceux qui sont sous le ciel, qui croient en notre Seigneur Jésus Christ et en son Père qui l’a ressuscité d’entre les morts. Priez pour tous les saints. Priez aussi pour les rois et les autorités, priez pour ceux qui vous persécutent et vous haïssent, et pour les ennemis de la croix ; ainsi le fruit que vous portez sera visible à tous, et vous serez parfaits en lui.
       responsory: |-
         Dieu essuiera toute larme de leurs yeux
         il n’y aura plus ni pleur, ni cri, ni peine.
 
-        R/ Car l’ancien monde s’en est allé.
+        R/ Car l’ancien monde s’en est allé.
 
         Ils n’auront plus ni faim, ni soif,
         ni le soleil, ni la lune ne les accableront.

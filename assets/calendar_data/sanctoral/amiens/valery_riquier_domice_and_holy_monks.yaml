@@ -5,24 +5,43 @@ celebration:
   commons:
     - saints-male_religious
   color: white
-  description: St Valery et St Riquier fondèrent, dans la première moitié du 7ème siècle, les monastères qui portent leurs noms, St Domice vécut
-    en ermite aux environs d’Amiens. Dans le monastère de Corbie, on a toujours honoré du culte des saints les abbés Adalhard, fondateur de la
-    nouvelle Corbie en Westphalie, décédé en 826, et Paschase Radbert, mort en 865. St Gautier, né à Andainville dans le diocèse, mourut le 8
-    août 1099, abbé du monastère bénédictin de Saint Germain, près de Pontoise.
+  description: |-
+    St Valery et St Riquier fondèrent, dans la première moitié du 7ème siècle, les monastères qui portent leurs noms, St Domice vécut en ermite aux environs d’Amiens.
+    Dans le monastère de Corbie, on a toujours honoré du culte des saints les abbés Adalhard, fondateur de la nouvelle Corbie en Westphalie, décédé en 826, et Paschase Radbert, mort en 865. St Gautier, né à Andainville dans le diocèse, mourut le 8 août 1099, abbé du monastère bénédictin de Saint Germain, près de Pontoise.
 oration:
-  - 'Seigneur Jésus Christ, nous t’en prions : que les exemples des saints abbés et moines qui ont renoncé à tout pour te suivre, nous incitent
-    à dominer les biens terrestres et à rechercher les joies éternelles,'
+  - |-
+    Seigneur Jésus Christ, nous t’en prions : que les exemples des saints abbés et moines qui ont renoncé à tout pour te suivre, nous incitent à dominer les biens terrestres et à rechercher les joies éternelles.
+
+readings:
+  patristicReading:
+    - title: Sermon de saint Pierre Chrysologue, évêque.
+      subtitle: Offrir nos corps en hostie vivante
+      content: |-
+        Je vous exhorte, nous dit saint Paul, par la miséricorde de Dieu. Paul nous exhorte, bien plus Dieu lui-même nous prie par lui. Et Dieu nous prie, car il veut davantage être Père que Seigneur… Je vous exhorte à offrir vos corps. Mission inouïe du sacerdoce que possède tout chrétien, quand l’homme est pour lui-même à la fois l’hostie et le prêtre. Il ne cherche plus à l’extérieur ce qu’il doit immoler à Dieu ; il apporte avec lui et en lui ce que, pour lui-même, il va sacrifier à Dieu ; l’hostie demeure ce qu’elle est et le prêtre reste inchangé ; l’hostie sacrifiée demeure vivante et le prêtre qui l’offre ne saurait la tuer. Sacrifice étonnant où le corps est offert sans être immolé et le sang sans être répandu. Je vous exhorte, dit l’Apôtre, par la miséricorde de Dieu, à offrir vos corps en hostie vivante. Frères, ce sacrifice est à l’image de celui du Christ qui a immolé son corps vivant pour la vie du monde : il a vraiment fait de son corps une hostie vivante, car bien que tué, il vit. En cette admirable victime, la mort a sa rançon, mais l’hostie demeure, l’hostie vit, tandis que la mort a son châtiment. C’est pourquoi, chez les martyrs, la mort est une naissance, la fin un commencement. En les tuant on les fait vivre, et ils brillent dans le ciel alors qu’on pensait les avoir éteints sur la terre. Je vous exhorte, mes frères, par la miséricorde de Dieu, à offrir vos corps en hostie vivante et sainte. C’est bien ce qu’avait chanté le prophète : Tu ne voulais ni sacrifice, ni oblation, mais tu m’as fait un corps. Sois donc, homme, le sacrifice de Dieu et son prêtre ; ne gaspille pas ce que la puissance de Dieu t’a donné et accordé. Revêts la robe de la sainteté ; ceins-toi de la ceinture de la chasteté ; que le Christ te couvre la tête ; que la croix demeure comme une protection sur ton front ; pose sur ta poitrine le mystère de la connaissance de Dieu ; fais brûler sans cesse comme un parfum l’encens de ta prière ; saisis le glaive de l’esprit ; fais de ton Cœur un autel ; et ainsi, sûr de Dieu, mène ton corps au sacrifice. Dieu requiert la foi et non la mort ; c’est de l’intention qu’il a soif et non du sang ; il est apaisé par la bonne volonté et non par le meurtre. Cela, Dieu l’a montré lorsqu’il a demandé en sacrifice le fils de saint Abraham. Car Abraham pouvait-il immoler en son fils autre chose que son propre corps ? Et Dieu cherchait-il autre chose que la foi en ce père dont il ordonnait que le fils soit offert sans toutefois permettre qu’il fût tué ?... Il ne peut en effet mourir, celui qui est tué par le glaive de la Vie. Que notre Dieu qui est la voie, la vérité et la vie nous délivre de la mort et nous conduise à la vie éternelle.
+      responsory: |-
+        Le temps est limité ;
+        Dès lors que ceux qui sont heureux
+        Soient comme s’ils n’étaient pas heureux ;
+        Ceux qui tirent profit de ce monde
+        Comme s’ils n’en profitaient pas.
+
+        R/ Car ce monde, tel que nous le voyons,
+        Est en train de disparaitre, alléluia.
+
+        Et nous, l’esprit que nous avons reçu,
+        ce n’est pas celui du monde.
+
 mass:
   - massType: DAY_MASS
     collect:
       - |-
-        Seigneur Jésus Christ, nous t’en prions :
+        Seigneur Jésus Christ, nous t’en prions :
         que les exemples des saints abbés et moines
         qui ont renoncé à tout pour te suivre,
-        nous incitent à dominer les biens terrestres
-        et à rechercher les joies éternelles,
+        >nous incitent à dominer les biens terrestres
+        >et à rechercher les joies éternelles,
         Toi qui règnes avec le Père et le Saint-Esprit,
-        Dieu, pour les siècles des siècles.
+        >Dieu, pour les siècles des siècles.
     readingParts:
       - partType: READING_1
         partContents:
@@ -99,23 +118,3 @@ mass:
               Car le Fils de l’homme va venir avec ses anges
               >dans la gloire de son Père ;
               >alors il rendra à chacun selon sa conduite. »
-readings:
-  patristicReading:
-    - title: Sermon de saint Pierre Chrysologue, évêque.
-      subtitle: Offrir nos corps en hostie vivante
-      content: |-
-        Je vous exhorte, nous dit saint Paul, par la miséricorde de Dieu. Paul nous exhorte, bien plus Dieu lui-même nous prie par lui. Et Dieu nous prie, car il veut davantage être Père que Seigneur… Je vous exhorte à offrir vos corps. Mission inouïe du sacerdoce que possède tout chrétien, quand l’homme est pour lui-même à la fois l’hostie et le prêtre. Il ne cherche plus à l’extérieur ce qu’il doit immoler à Dieu ; il apporte avec lui et en lui ce que, pour lui-même, il va sacrifier à Dieu ; l’hostie demeure ce qu’elle est et le prêtre reste inchangé ; l’hostie sacrifiée demeure vivante et le prêtre qui l’offre ne saurait la tuer. Sacrifice étonnant où le corps est offert sans être immolé et le sang sans être répandu. Je vous exhorte, dit l’Apôtre, par la miséricorde de Dieu, à offrir vos corps en hostie vivante. Frères, ce sacrifice est à l’image de celui du Christ qui a immolé son corps vivant pour la vie du monde : il a vraiment fait de son corps une hostie vivante, car bien que tué, il vit. En cette admirable victime, la mort a sa rançon, mais l’hostie demeure, l’hostie vit, tandis que la mort a son châtiment. C’est pourquoi, chez les martyrs, la mort est une naissance, la fin un commencement. En les tuant on les fait vivre, et ils brillent dans le ciel alors qu’on pensait les avoir éteints sur la terre. Je vous exhorte, mes frères, par la miséricorde de Dieu, à offrir vos corps en hostie vivante et sainte. C’est bien ce qu’avait chanté le prophète : Tu ne voulais ni sacrifice, ni oblation, mais tu m’as fait un corps. Sois donc, homme, le sacrifice de Dieu et son prêtre ; ne gaspille pas ce que la puissance de Dieu t’a donné et accordé. Revêts la robe de la sainteté ; ceins-toi de la ceinture de la chasteté ; que le Christ te couvre la tête ; que la croix demeure comme une protection sur ton front ; pose sur ta poitrine le mystère de la connaissance de Dieu ; fais brûler sans cesse comme un parfum l’encens de ta prière ; saisis le glaive de l’esprit ; fais de ton Cœur un autel ; et ainsi, sûr de Dieu, mène ton corps au sacrifice. Dieu requiert la foi et non la mort ; c’est de l’intention qu’il a soif et non du sang ; il est apaisé par la bonne volonté et non par le meurtre. Cela, Dieu l’a montré lorsqu’il a demandé en sacrifice le fils de
-
-        saint Abraham. Car Abraham pouvait-il immoler en son fils autre chose que son propre corps ? Et Dieu cherchait-il autre chose que la foi en ce père dont il ordonnait que le fils soit offert sans toutefois permettre qu’il fût tué ?... Il ne peut en effet mourir, celui qui est tué par le glaive de la Vie. Que notre Dieu qui est la voie, la vérité et la vie nous délivre de la mort et nous conduise à la vie éternelle.
-      responsory: |-
-        Le temps est limité ;
-        Dès lors que ceux qui sont heureux
-        Soient comme s’ils n’étaient pas heureux ;
-        Ceux qui tirent profit de ce monde
-        Comme s’ils n’en profitaient pas.
-
-        R/ Car ce monde, tel que nous le voyons,
-        Est en train de disparaitre, alléluia.
-
-        Et nous, l’esprit que nous avons reçu,
-        ce n’est pas celui du monde.

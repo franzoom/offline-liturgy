@@ -6,27 +6,27 @@ celebration:
     - martyrs
   color: red
   description: |-
-    Solennité à Montdidier, dont ils sont les patrons principaux.
+    %Solennité à Montdidier, dont ils sont les patrons principaux%.
 
     Originaire d’Irlande, ils prêchèrent la foi en Angleterre, puis en Gaule, où ils furent martyrisés au 7ème siècle. Des reliques importantes ayant été apportées à Montdidier, ils devinrent les patrons de cette ville.
 oration:
-  - 'Accorde-nous, Seigneur, de récolter dans la joie le fruit de nos prières : permets qu’en célébrant le martyre des saints Lugle et Luglien
-    nous imitions leur fermeté dans la foi.'
+  - |-
+    Accorde-nous, Seigneur, de récolter dans la joie le fruit de nos prières : permets qu’en célébrant le martyre des saints Lugle et Luglien nous imitions leur fermeté dans la foi.
 mass:
   - massType: DAY_MASS
     collect:
       - |-
         Accorde-nous, Seigneur,
-        de récolter dans la joie le fruit de nos prières :
+        de récolter dans la joie le fruit de nos prières :
         permets qu’en célébrant le martyre
-        des saints Lugle et Luglien
+        >des saints Lugle et Luglien
         nous imitions leur fermeté dans la foi.
         Par Jésus Christ, ton Fils, notre Seigneur,
-        qui vit et règne avec toi dans l’unité du Saint-Esprit,
-        Dieu, pour les siècles des siècles.
+        >qui vit et règne avec toi dans l’unité du Saint-Esprit,
+        >Dieu, pour les siècles des siècles.
     prefaceList:
       - holy_martyrs_1
-    note: 'Dans la ville où cette célébration est une solennité : Gloria et Credo.'
+      
 readings:
   patristicReading:
     - title: LETTRE DE SAINT CYPRIEN, AUX PRÊTRES ET AUX DIACRES

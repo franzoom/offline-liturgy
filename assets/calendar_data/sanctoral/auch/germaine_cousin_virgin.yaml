@@ -8,12 +8,9 @@ celebration:
   color: white
 oration:
   - Dieu, qui donnes ta force aux pauvres, tu as mis en lumière, dans la vie de sainte Germaine, la foi patiente et charitable. Accorde-nous, à sa prière, de t’aimer sans cesse et d’aimer nos frères, en portant notre croix.
-vespers:
-  evangelicAntiphon:
-    common:
-      - |-
-        Par nos chants célébrons le Seigneur, chantons pour notre Dieu un chant nouveau : car il a élevé son humble servante Germaine et l’a fait entrer dans la joie du paradis.
 readings:
+  hymn:
+    - auch-nul-ne-connait-germaine
   patristicReading:
     - title: Déposition au sujet de sainte Germaine
       subtitle: Découverte du corps de Germaine dans l’église de Pibrac
@@ -24,9 +21,12 @@ readings:
       responsory: |-
         R/ Je te bénis, Père, Seigneur du ciel et de la terre ; tu as caché cela aux sages et aux savants, * Et tu l’as révélé aux tout-petits.
         V/ Heureux ceux qui pleurent ; heureux les cœurs purs ; ils verront Dieu. * Tu l’as révélé.
-  hymn:
-    - auch-nul-ne-connait-germaine
 morning:
   evangelicAntiphon:
     common:
       - Souviens-toi des jours de ta bassesse, Germaine. Prie le Seigneur, parle de nous au Roi du ciel, arrache-nous à la mort du péché.
+vespers:
+  evangelicAntiphon:
+    common:
+      - |-
+        Par nos chants célébrons le Seigneur, chantons pour notre Dieu un chant nouveau : car il a élevé son humble servante Germaine et l’a fait entrer dans la joie du paradis.

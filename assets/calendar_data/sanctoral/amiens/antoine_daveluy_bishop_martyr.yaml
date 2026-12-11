@@ -1,0 +1,137 @@
+# Propre du diocèse d’Amiens (prot. 1503/72).
+celebration:
+  title: Saint Antoine Daveluy
+  subtitle: évêque et martyr
+  commons:
+    - martyr
+    - pastors_bishop
+    - pastors_missionary
+  color: red
+  description: Né à Amiens en 1818, il y fut ordonné prêtre en 1841. D’abord vicaire à Roye, il entra ensuite aux Missions étrangères de Paris
+    et fut envoyé en Corée. Ordonné évêque en 1857, il fut décapité le Vendredi Saint, 30 mars 1866 après de nombreuses années d’un apostolat
+    pénible et pauvre, exercé dans un climat de persécution. C’est en union avec l’Église de Corée que sa fête est célébrée ce jour.
+oration:
+  - Seigneur, tu as donné la gloire du martyre à l’évêque Antoine Daveluy, pour que le peuple de Corée reçoive l’annonce de l’Évangile ; accorde
+    à l’Église qu’il a fécondée de son sang de te donner une abondante moisson.
+mass:
+  - massType: DAY_MASS
+    collect:
+      - |-
+        Seigneur, tu as donné la gloire du martyre
+        à l’évêque Antoine Daveluy,
+        pour que le peuple de Corée reçoive l’annonce de l’Évangile ;
+        accorde à l’Église qu’il a fécondée de son sang
+        de te donner une abondante moisson.
+        Par Jésus Christ, ton Fils, notre Seigneur,
+        qui vit et règne avec toi dans l’unité du Saint-Esprit,
+        Dieu, pour les siècles des siècles.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Ac 13, 46-49
+            headline: « Nous nous tournons vers les nations païennes »
+            content: |-
+              En ces jours-là, à Antioche de Pisidie,
+              Paul et Barnabé déclarèrent aux Juifs avec assurance :
+              >« C’est à vous d’abord
+              >qu’il était nécessaire d’adresser la parole de Dieu.
+              Puisque vous la rejetez
+              >et que vous-mêmes ne vous jugez pas dignes de la vie éternelle,
+              >eh bien ! nous nous tournons vers les nations païennes.
+              C’est le commandement que le Seigneur nous a donné :
+              >J’ai fait de toi la lumière des nations
+              >pour que, grâce à toi,
+              >le salut parvienne jusqu’aux extrémités de la terre. »
+              En entendant cela, les païens étaient dans la joie
+              >et rendaient gloire à la parole du Seigneur ;
+              tous ceux qui étaient destinés à la vie éternelle
+              >devinrent croyants.
+              Ainsi la parole du Seigneur se répandait dans toute la région.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 95 (96), 1-2a, 2b-3, 7-8a, 9-10a
+            label: null
+            refAbbr: cf. 95, 3
+            chorus:
+              - chorusRef: cf. 95, 3
+                content: |-
+                  Racontez à tous les peuples
+                  les merveilles du Seigneur !
+            content: |-
+              Chantez au Seigneur un chant nouveau,
+              chantez au Seigneur, terre entière,
+              chantez au Seigneur et bénissez son nom !
+
+              De jour en jour, proclamez son salut,
+              racontez à tous les peuples sa gloire,
+              à toutes les nations ses merveilles !
+
+              Rendez au Seigneur, familles des peuples,
+              rendez au Seigneur la gloire et la puissance,
+              rendez au Seigneur la gloire de son nom.
+
+              Adorez le Seigneur, éblouissant de sainteté :
+              tremblez devant lui, terre entière.
+              Allez dire aux nations : « Le Seigneur est roi ! »
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Lc 5, 1-11
+            headline: « Sur ta parole, je vais jeter les filets »
+            acclamationAntiphon: null
+            content: |-
+              En ce temps-là,
+              la foule se pressait autour de Jésus
+              >pour écouter la parole de Dieu,
+              >tandis qu’il se tenait au bord du lac de Génésareth.
+              Il vit deux barques qui se trouvaient au bord du lac ;
+              >les pêcheurs en étaient descendus
+              >et lavaient leurs filets.
+              Jésus monta dans une des barques qui appartenait à Simon,
+              >et lui demanda de s’écarter un peu du rivage.
+              Puis il s’assit et, de la barque, il enseignait les foules.
+              Quand il eut fini de parler,
+              il dit à Simon :
+              >« Avance au large,
+              >et jetez vos filets pour la pêche. »
+              Simon lui répondit :
+              >« Maître, nous avons peiné toute la nuit sans rien prendre ;
+              >mais, sur ta parole, je vais jeter les filets. »
+              Et l’ayant fait,
+              ils capturèrent une telle quantité de poissons
+              >que leurs filets allaient se déchirer.
+              Ils firent signe à leurs compagnons de l’autre barque
+              >de venir les aider.
+              Ceux-ci vinrent,
+              et ils remplirent les deux barques,
+              >à tel point qu’elles enfonçaient.
+              À cette vue,
+              Simon-Pierre tomba aux genoux de Jésus, en disant :
+              >« Éloigne-toi de moi, Seigneur,
+              >car je suis un homme pécheur. »
+              En effet, un grand effroi l’avait saisi,
+              >lui et tous ceux qui étaient avec lui,
+              >devant la quantité de poissons qu’ils avaient pêchés ;
+              et de même Jacques et Jean, fils de Zébédée,
+              >les associés de Simon.
+              Jésus dit à Simon :
+              >« Sois sans crainte,
+              >désormais ce sont des hommes que tu prendras. »
+              Alors ils ramenèrent les barques au rivage
+              >et, laissant tout, ils le suivirent.
+readings:
+  patristicReading:
+    - title: Lettre de saint Antoine Daveluy, évêque et martyr
+      subtitle: Confiance en Dieu dans la persécution.
+      content: |-
+        Je ne sais ce que Dieu me réserve, mais avec le secours de la grâce, avec le concours des prières de ceux qui veulent bien s’intéresser à moi, J’espère ne pas manquer à sa voix, ne pas négliger l’œuvre
+
+        qu’il veut bien me confier, et s’il y a des peines, des sacrifices, des souffrances, comment pourrais-je me défier de sa bonté ?... Plus que jamais je dois adresser au Seigneur des actions de grâces, recevons de sa main les choses pénibles, elles tourneront à sa gloire, à notre profit et peut-être même à notre consolation. Je suis heureux de la détermination que le Seigneur m’a donnée la force de prendre et si jamais quelqu’un craignait de faire pour Dieu un sacrifice, on pourra lui dire que Dieu est riche en miséricorde et ne se laisse jamais vaincre en générosité… Je ne puis me permettre de vous cacher tout ce que ma position a de critique, à l’envisager humainement. Notre présence ici est ignorée non seulement du gouvernement et des païens, mais aussi du plus grand nombre de chrétiens ; nous ne nous ferons connaître qu’après avoir appris la langue et lorsque nous pourrons administrer. Mais alors, il sera très difficile de rester inconnus ; et si le gouvernement en a bruit, aucun doute qu’il fera des perquisitions, et, dès lors, il est probable qu’il pourra nous trouver ; les Coréens sont très habiles dans l’art de trouver ceux qu’ils cherchent. Que nous arriverait-il alors ? Dieu seul le sait. Pour nous, vous le savez, quelques jours de souffrances seraient bien compensés par le bonheur de confesser le nom de Jésus Christ ; et si Dieu permettait que la palme nous fût accordée, nous serions trop heureux. En priant pour moi, songez toujours que Dieu veille sur les missionnaires d’une manière spéciale : déjà j’ai éprouvé d’une manière sensible les effets de sa bonté, puisqu’au milieu de toutes nos misères, j’ai joui d’une excellente santé. Et puisque je n’ai pas l’ombre d’un souci, pas d’ennuis, de découragement, je suis toujours calme, gai, content, heureux ; c’est le commencement des grâces signalées dont Dieu veut bien nous entourer. Sous sa garde, que puis-je craindre ? Je ne changerais pas mon état pour tout au monde. Aux yeux de la foi, tout est donc très bien.
+      responsory: |-
+        Nous voudrions vous donner non seulement l’Évangile de Dieu mais tout ce que nous sommes.
+
+        R/ Car vous nous êtes devenus très chers,
+
+        Mes petits-enfants,
+        vous que j’enfante à nouveau
+        dans la douleur
+        jusqu’à ce que le Christ soit formé en vous.

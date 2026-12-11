@@ -1,6 +1,7 @@
 celebration:
   title: Nativité de la Vierge Marie
-  description: 'Dans les régions de l’Ouest : Normandie, Bretagne, Maine, Poitou, Anjou, la fête s’intitule Notre-Dame-l’Angevine. L’origine de cette appellation suppose que la fête était particulièrement populaire et solennelle en Anjou. Saint Maurille aurait introduit cette fête en Anjou au Ve siècle suite à une apparition de la Vierge Marie lui demandant de célébrer sa naissance. La Vierge venant supplanter les idoles païennes permettait l’évangélisation et la proclamation du mystère de l’Incarnation, début de la Rédemption. Cette fête se développe en Orient à partir de la première moitié du VIe siècle, sans doute à partir du protévangile de Jacques et en consonance avec les affirmations théologiques du Concile d’Ephèse. En ce jour, nous confions à la Vierge Sainte, l’évangélisation et le renouveau des paroisses de notre diocèse.'
+  description: |-
+    Dans les régions de l’Ouest : Normandie, Bretagne, Maine, Poitou, Anjou, la fête s’intitule Notre-Dame-l’Angevine. L’origine de cette appellation suppose que la fête était particulièrement populaire et solennelle en Anjou. Saint Maurille aurait introduit cette fête en Anjou au Ve siècle suite à une apparition de la Vierge Marie lui demandant de célébrer sa naissance. La Vierge venant supplanter les idoles païennes permettait l’évangélisation et la proclamation du mystère de l’Incarnation, début de la Rédemption. Cette fête se développe en Orient à partir de la première moitié du VIe siècle, sans doute à partir du protévangile de Jacques et en consonance avec les affirmations théologiques du Concile d’Ephèse. En ce jour, nous confions à la Vierge Sainte, l’évangélisation et le renouveau des paroisses de notre diocèse.
   commons:
     - virgin-mary
   color: white
@@ -48,13 +49,15 @@ morning:
   psalmody:
     - psalm: PSALM_62
       antiphon:
-        - 'Célébrons la naissance de la Vierge Marie : elle est de la race d’Abraham, de la tribu de Juda, de la maison de David.'
+        - |-
+          Célébrons la naissance de la Vierge Marie : elle est de la race d’Abraham, de la tribu de Juda, de la maison de David.
     - psalm: OT_41
       antiphon:
         - Par ta naissance, Vierge très pure, tu as illuminé le monde.
     - psalm: PSALM_149
       antiphon:
-        - 'Célébrons dans la joie la naissance de Marie : qu’elle intercède pour nous auprès de son fils !'
+        - |-
+          Célébrons dans la joie la naissance de Marie : qu’elle intercède pour nous auprès de son fils !
   reading:
     biblicalReference: Is 11, 1-2
     content: |-
@@ -79,7 +82,8 @@ middleOfDay:
       V/ Tu es bénie entre toutes les femmes,
       et le fruit de tes entrailles est béni.
   sexte:
-    antiphon: 'Ta naissance, ô Marie, nous est une lumière : que ta prière nous soutienne et nous aide.'
+    antiphon: |-
+      Ta naissance, ô Marie, nous est une lumière : que ta prière nous soutienne et nous aide.
     reading:
       biblicalReference: Jdt 13, 18b.19
       content: |-
@@ -120,7 +124,8 @@ vespers:
     Gloire au Père. R/ Réjouis-toi.
   evangelicAntiphon:
     common:
-      - 'Célébrons la Vierge Marie au jour de sa naissance : en elle nous fêtons la mère du Sauveur.'
+      - |-
+        Célébrons la Vierge Marie au jour de sa naissance : en elle nous fêtons la mère du Sauveur.
 mass:
   - massType: DAY_MASS
     entranceAntiphon:

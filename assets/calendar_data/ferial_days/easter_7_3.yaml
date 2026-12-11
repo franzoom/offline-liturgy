@@ -114,16 +114,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_14
-    antiphon:
-    - Alléluia, alléluia, alléluia.
   - psalm: PSALM_69
-    antiphon:
-    - Alléluia, alléluia, alléluia.
   - psalm: PSALM_74
-    antiphon:
-    - Alléluia, alléluia, alléluia.
 
   tierce:
+    antiphon: Alléluia, alléluia, alléluia.
     reading:
       biblicalReference: Rm 4, 24b-25
       content: Nous croyons en Dieu, qui a ressuscité d’entre les morts Jésus notre Seigneur, livré pour nos fautes et ressuscité pour notre justification.
@@ -131,6 +126,7 @@ middleOfDay:
       Le Seigneur est vraiment ressuscité, alléluia :
       il est apparu à Simon, alléluia.
   sexte:
+    antiphon: Alléluia, alléluia, alléluia.
     reading:
       biblicalReference: 1Jn 5, 5-6a
       content: |-
@@ -139,6 +135,7 @@ middleOfDay:
       Les disciples furent remplis de joie, alléluia,
       à la vue du Seigneur, alléluia.
   none:
+    antiphon: Alléluia, alléluia, alléluia.
     reading:
       biblicalReference: Ep 4, 23-24
       content: Laissez-vous guider intérieurement par un esprit renouvelé. Adoptez le comportement de l’homme nouveau créé saint et juste dans la vérité, à l’image de Dieu.

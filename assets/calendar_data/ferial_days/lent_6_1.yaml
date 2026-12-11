@@ -140,15 +140,10 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_6
-    antiphon:
-    - Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
   - psalm: PSALM_39_1
-    antiphon:
-    - Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
   - psalm: PSALM_39_2
-    antiphon:
-    - Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
   tierce:
+    antiphon: Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
     reading:
       biblicalReference: Ez 33, 11
       content: |-
@@ -157,6 +152,7 @@ middleOfDay:
       V/ Maltraité, il s’humilie,
       il n’ouvre pas la bouche.
   sexte:
+    antiphon: Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
     reading:
       biblicalReference: Jr 18, 20
       content: Comment peut-on rendre le mal pour le bien ? Mes adversaires ont creusé une fosse pour me perdre. Souviens-toi que je me suis tenu en ta présence pour te parler en leur faveur, pour détourner d’eux ta colère.
@@ -164,6 +160,7 @@ middleOfDay:
       V/ Ce sont nos souffrances qu’il a portées,
       nos douleurs qu’il a supportées.
   none:
+    antiphon: Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
     reading:
       biblicalReference: Jr 31, 2.3b-4a
       content: |-

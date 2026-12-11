@@ -168,16 +168,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_117_1
-    antiphon:
-    - Alléluia, alléluia, alléluia.
   - psalm: PSALM_117_2
-    antiphon:
-    - Alléluia, alléluia, alléluia.
   - psalm: PSALM_117_3
-    antiphon:
-    - Alléluia, alléluia, alléluia.
 
   tierce:
+    antiphon: Alléluia, alléluia, alléluia.
     reading:
       biblicalReference: 1Co 15, 3b-5
       content: Le Christ est mort pour nos péchés, conformément aux Écritures, et il a été mis au tombeau ; il est ressuscité le troisième jour, conformément aux Écritures, et il est apparu à Pierre, puis aux Douze.
@@ -185,6 +180,7 @@ middleOfDay:
       Le Seigneur est vraiment ressuscité, alléluia :
       il est apparu à Simon, alléluia.
   sexte:
+    antiphon: Alléluia, alléluia, alléluia.
     reading:
       biblicalReference: Ep 2, 4-6a
       content: |-
@@ -193,6 +189,7 @@ middleOfDay:
       Les disciples furent remplis de joie, alléluia,
       à la vue du Seigneur, alléluia.
   none:
+    antiphon: Alléluia, alléluia, alléluia.
     reading:
       biblicalReference: Rm 6, 4
       content: Si par le baptême dans la mort du Christ, nous avons été mis au tombeau avec le Christ, c’est pour que nous menions une vie nouvelle, nous aussi, de même que le Christ, par la toute puissance du Père, est ressuscité d’entre les morts.

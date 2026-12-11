@@ -123,16 +123,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_117_1
-    antiphon:
-    - Alléluia !
   - psalm: PSALM_117_2
-    antiphon:
-    - Alléluia !
   - psalm: PSALM_117_3
-    antiphon:
-    - Alléluia !
 
   tierce:
+    antiphon: Alléluia !
     reading:
       biblicalReference: 1Jn 4, 16
       content: |-
@@ -141,6 +136,7 @@ middleOfDay:
       V/ Incline mon cœur vers tes exigences,
       que tes chemins me fassent vivre.
   sexte:
+    antiphon: Alléluia !
     reading:
       biblicalReference: Ga 6, 7b-8
       content: |-
@@ -149,6 +145,7 @@ middleOfDay:
       V/ Pour toujours, ta parole, Seigneur,
       ta fidélité demeure d’âge en âge.
   none:
+    antiphon: Alléluia !
     reading:
       biblicalReference: Ga 6, 9-10
       content: Ne nous lassons pas de faire le bien ; en son temps viendra la récolte, si nous ne nous relâchons pas. Ainsi donc, tant que nous en avons l’occasion, pratiquons le bien à l’égard de tous et surtout de nos frères dans la foi.

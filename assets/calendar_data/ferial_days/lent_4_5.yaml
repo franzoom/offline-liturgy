@@ -128,15 +128,10 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_21
-    antiphon:
-    - Grande est la paix de qui aime ta loi.
   - psalm: PSALM_132
-    antiphon:
-    - Grande est la paix de qui aime ta loi.
   - psalm: PSALM_139
-    antiphon:
-    - Grande est la paix de qui aime ta loi.
   tierce:
+    antiphon: Grande est la paix de qui aime ta loi.
     reading:
       biblicalReference: Is 55, 3
       content: Prêtez l’oreille ! Venez à moi ! Écoutez et vous vivrez, je ferai avec vous une Alliance éternelle, qui confirmera ma bienveillance envers David.
@@ -144,6 +139,7 @@ middleOfDay:
       V/ Crée en moi un cœur pur, ô mon Dieu,
       renouvelle et raffermis au fond de moi mon esprit.
   sexte:
+    antiphon: Grande est la paix de qui aime ta loi.
     reading:
       biblicalReference: Cf. Jr 3, 12.14a
       content: Revenez à moi, dit le Seigneur, ma présence ne vous sera plus accablante. Oui, je suis fidèle - oracle du Seigneur - ; je ne tiens pas rigueur pour toujours. Revenez, fils apostats - oracle du Seigneur.
@@ -151,6 +147,7 @@ middleOfDay:
       V/ Détourne ta face de mes fautes,
       enlève tous mes péchés.
   none:
+    antiphon: Grande est la paix de qui aime ta loi.
     reading:
       biblicalReference: Jc 1, 27
       content: Devant Dieu notre Père, la manière pure et irréprochable de pratiquer la religion, c’est de venir en aide aux orphelins et aux veuves dans leur malheur, et de se garder propre au milieu du monde.

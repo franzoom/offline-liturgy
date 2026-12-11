@@ -116,19 +116,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_5
-    antiphon:
-    - |-
-      Venez, mes fils, écoutez-moi : je vous enseigne la crainte du Seigneur.
   - psalm: PSALM_33_1
-    antiphon:
-    - |-
-      Venez, mes fils, écoutez-moi : je vous enseigne la crainte du Seigneur.
   - psalm: PSALM_33_2
-    antiphon:
-    - |-
-      Venez, mes fils, écoutez-moi : je vous enseigne la crainte du Seigneur.
 
   tierce:
+    antiphon: "Venez, mes fils, écoutez-moi : je vous enseigne la crainte du Seigneur."
     reading:
       biblicalReference: 1Jn 1, 8-9
       content: Si nous disons que nous n’avons pas de péché, nous nous égarons nous-mêmes et la vérité n’est pas en nous. Si nous reconnaissons nos péchés, lui qui est fidèle et juste nous pardonnera nos péchés et nous purifiera de tout ce qui nous oppose à lui.
@@ -136,6 +128,7 @@ middleOfDay:
       V/ Crée en moi un cœur pur, ô mon Dieu,
       renouvelle et raffermis au fond de moi mon esprit.
   sexte:
+    antiphon: "Venez, mes fils, écoutez-moi : je vous enseigne la crainte du Seigneur."
     reading:
       biblicalReference: 1Jn 2, 1b-2
       content: |-
@@ -144,6 +137,7 @@ middleOfDay:
       V/ Détourne ta face de mes fautes,
       enlève tous mes péchés.
   none:
+    antiphon: "Venez, mes fils, écoutez-moi : je vous enseigne la crainte du Seigneur."
     reading:
       biblicalReference: 1Jn 2, 8b-10
       content: Les ténèbres sont en train de disparaître, et déjà brille la vraie lumière. Celui qui déclare être dans la lumière et qui a de la haine contre son frère est encore maintenant dans les ténèbres. Celui qui aime son frère demeure dans la lumière, et il n’y a pour lui aucune occasion de chute.

@@ -112,15 +112,10 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_3
-    antiphon:
-    - Vois ma misère et ma peine, enlève tous mes péchés.
   - psalm: PSALM_24_1
-    antiphon:
-    - Vois ma misère et ma peine, enlève tous mes péchés.
   - psalm: PSALM_24_2
-    antiphon:
-    - Vois ma misère et ma peine, enlève tous mes péchés.
   tierce:
+    antiphon: Vois ma misère et ma peine, enlève tous mes péchés.
     reading:
       biblicalReference: He 4, 14-15
       content: En Jésus, le Fils de Dieu, nous avons le grand prêtre par excellence, celui qui a pénétré au-delà des cieux ; tenons donc ferme l’affirmation de notre foi. En effet, le grand prêtre que nous avons n’est pas incapable, lui, de partager nos faiblesses ; en toutes choses, il a connu l’épreuve comme nous, et il n’a pas péché.
@@ -128,6 +123,7 @@ middleOfDay:
       V/ Crée en moi un cœur pur, ô mon Dieu,
       renouvelle et raffermis au fond de moi mon esprit.
   sexte:
+    antiphon: Vois ma misère et ma peine, enlève tous mes péchés.
     reading:
       biblicalReference: He 7, 26-27
       content: |-
@@ -136,6 +132,7 @@ middleOfDay:
       V/ Détourne ta face de mes fautes,
       enlève tous mes péchés.
   none:
+    antiphon: Vois ma misère et ma peine, enlève tous mes péchés.
     reading:
       biblicalReference: He 9, 11-12
       content: |-

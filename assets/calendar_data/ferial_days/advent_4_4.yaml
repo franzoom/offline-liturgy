@@ -30,17 +30,14 @@ morning:
 middleOfDay:
   psalmody:
     - psalm: PSALM_118_20
-      antiphon:
-        - |-
-          Les Prophètes l’ont dit : le Sauveur naîtra de la Vierge Marie.
     - psalm: PSALM_127
-      antiphon:
-        - |-
-          Les Prophètes l’ont dit : le Sauveur naîtra de la Vierge Marie.
     - psalm: PSALM_128
-      antiphon:
-        - |-
-          Les Prophètes l’ont dit : le Sauveur naîtra de la Vierge Marie.
+  tierce:
+    antiphon: "Les Prophètes l’ont dit : le Sauveur naîtra de la Vierge Marie."
+  sexte:
+    antiphon: "Les Prophètes l’ont dit : le Sauveur naîtra de la Vierge Marie."
+  none:
+    antiphon: "Les Prophètes l’ont dit : le Sauveur naîtra de la Vierge Marie."
 
 vespers:
   psalmody:

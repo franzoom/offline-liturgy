@@ -110,15 +110,10 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_18
-    antiphon:
-    - Que ma prière parvienne jusqu’à toi ! Ouvre l’oreille à ma plainte.
   - psalm: PSALM_87_1
-    antiphon:
-    - Que ma prière parvienne jusqu’à toi ! Ouvre l’oreille à ma plainte.
   - psalm: PSALM_87_2
-    antiphon:
-    - Que ma prière parvienne jusqu’à toi ! Ouvre l’oreille à ma plainte.
   tierce:
+    antiphon: Que ma prière parvienne jusqu’à toi ! Ouvre l’oreille à ma plainte.
     reading:
       biblicalReference: Jl 2, 17
       content: |-
@@ -127,6 +122,7 @@ middleOfDay:
       V/ Crée en moi un cœur pur, ô mon Dieu,
       renouvelle et raffermis au fond de moi mon esprit.
   sexte:
+    antiphon: Que ma prière parvienne jusqu’à toi ! Ouvre l’oreille à ma plainte.
     reading:
       biblicalReference: Jr 3, 25b
       content: Oui, nous sommes fautifs envers le Seigneur notre Dieu, nous et nos pères, depuis notre jeunesse jusqu’à ce jour ; nous n’avons pas écouté la voix du Seigneur notre Dieu.
@@ -134,6 +130,7 @@ middleOfDay:
       V/ Détourne ta face de mes fautes,
       enlève tous mes péchés.
   none:
+    antiphon: Que ma prière parvienne jusqu’à toi ! Ouvre l’oreille à ma plainte.
     reading:
       biblicalReference: Is 58, 1-2
       content: Crie à pleine gorge ! Ne te retiens pas ! Que ta voix résonne comme le cor ! Dénonce à mon peuple ses fautes, à la maison de Jacob ses péchés. Ils viennent me consulter jour après jour, ils veulent connaître mes chemins, comme une nation qui pratiquerait la justice et n’abandonnerait pas la loi de son Dieu.

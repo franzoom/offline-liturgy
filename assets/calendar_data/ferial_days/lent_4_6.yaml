@@ -118,16 +118,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_22
-    antiphon:
-    - Je m’égare, brebis perdue ; mon Dieu, viens chercher ton serviteur.
   - psalm: PSALM_44_1
-    antiphon:
-    - Je m’égare, brebis perdue ; mon Dieu, viens chercher ton serviteur.
   - psalm: PSALM_44_2
-    antiphon:
-    - Je m’égare, brebis perdue ; mon Dieu, viens chercher ton serviteur.
 
   tierce:
+    antiphon: Je m’égare, brebis perdue ; mon Dieu, viens chercher ton serviteur.
     reading:
       biblicalReference: Ap 3, 19-20
       content: Tous ceux que j’aime, je leur montre leurs fautes, et je les châtie. Sois donc fervent et convertis-toi. Voici que je me tiens à la porte, et je frappe. Si quelqu’un entend ma voix et ouvre la porte, j’entrerai chez lui ; je prendrai mon repas avec lui, et lui avec moi.
@@ -135,6 +130,7 @@ middleOfDay:
       V/ Crée en moi un cœur pur, ô mon Dieu,
       renouvelle et raffermis au fond de moi mon esprit.
   sexte:
+    antiphon: Je m’égare, brebis perdue ; mon Dieu, viens chercher ton serviteur.
     reading:
       biblicalReference: Is 44, 21-22
       content: |-
@@ -143,6 +139,7 @@ middleOfDay:
       V/ Détourne ta face de mes fautes,
       enlève tous mes péchés.
   none:
+    antiphon: Je m’égare, brebis perdue ; mon Dieu, viens chercher ton serviteur.
     reading:
       biblicalReference: Ga 6, 7b-8
       content: |-

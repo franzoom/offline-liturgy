@@ -136,19 +136,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_8
-    antiphon:
-    - |-
-      De tout mon cœur, je quête ton regard : pitié pour moi selon ta promesse.
   - psalm: PSALM_54_1_2
-    antiphon:
-    - |-
-      De tout mon cœur, je quête ton regard : pitié pour moi selon ta promesse.
   - psalm: PSALM_54_3
-    antiphon:
-    - |-
-      De tout mon cœur, je quête ton regard : pitié pour moi selon ta promesse.
 
   tierce:
+    antiphon: "De tout mon cœur, je quête ton regard : pitié pour moi selon ta promesse."
     reading:
       biblicalReference: Is 2, 11-12
       content: |-
@@ -157,6 +149,7 @@ middleOfDay:
       V/ Les nations craindront le nom du Seigneur,
       et tous les rois de la terre, sa gloire.
   sexte:
+    antiphon: "De tout mon cœur, je quête ton regard : pitié pour moi selon ta promesse."
     reading:
       biblicalReference: Is 12, 2
       content: |-
@@ -165,6 +158,7 @@ middleOfDay:
       V/ Le Seigneur apparaîtra dans sa gloire :
       le peuple nouveau chantera son Dieu.
   none:
+    antiphon: "De tout mon cœur, je quête ton regard : pitié pour moi selon ta promesse."
     reading:
       biblicalReference: Dn 9, 19
       content: Seigneur écoute ! Seigneur, pardonne ! Seigneur, sois attentif et agis, ne tarde pas ! À cause de toi-même, ô mon Dieu, car ton nom est invoqué sur ton peuple.

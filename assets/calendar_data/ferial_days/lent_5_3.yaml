@@ -112,15 +112,10 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_2
-    antiphon:
-    - Pour me conduire selon ta parole, j’ai tenu mes pas sur tes traces.
   - psalm: PSALM_16_1
-    antiphon:
-    - Pour me conduire selon ta parole, j’ai tenu mes pas sur tes traces.
   - psalm: PSALM_16_2
-    antiphon:
-    - Pour me conduire selon ta parole, j’ai tenu mes pas sur tes traces.
   tierce:
+    antiphon: Pour me conduire selon ta parole, j’ai tenu mes pas sur tes traces.
     reading:
       biblicalReference: 1Tm 2, 4-6
       content: |-
@@ -129,6 +124,7 @@ middleOfDay:
       V/ Crée en moi un cœur pur, ô mon Dieu,
       renouvelle et raffermis au fond de moi mon esprit.
   sexte:
+    antiphon: Pour me conduire selon ta parole, j’ai tenu mes pas sur tes traces.
     reading:
       biblicalReference: Rm 15, 3
       content: |-
@@ -137,6 +133,7 @@ middleOfDay:
       V/ Détourne ta face de mes fautes,
       enlève tous mes péchés.
   none:
+    antiphon: Pour me conduire selon ta parole, j’ai tenu mes pas sur tes traces.
     reading:
       biblicalReference: He 9, 28
       content: Le Christ, après s’être offert une seule fois pour enlever les péchés de la multitude, apparaîtra une seconde fois, non plus à cause du péché, mais pour le salut de ceux qui l’attendent.

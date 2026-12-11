@@ -132,16 +132,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_7
-    antiphon:
-    - Oh si tu déchirais les cieux et si tu descendais !
   - psalm: PSALM_52
-    antiphon:
-    - Oh si tu déchirais les cieux et si tu descendais !
   - psalm: PSALM_53
-    antiphon:
-    - Oh si tu déchirais les cieux et si tu descendais !
 
   tierce:
+    antiphon: Oh si tu déchirais les cieux et si tu descendais !
     reading:
       biblicalReference: Is 45, 13
       content: C’est moi qui, selon la justice, ai fait surgir cet homme et j’aplanirai tous ses chemins. C’est lui qui rebâtira ma ville ; et il renverra mes déportés, sans qu’il leur en coûte ni paiement, ni commission, dit le Seigneur, le Tout-Puissant.
@@ -149,6 +144,7 @@ middleOfDay:
       V/ Il est apparu sur la terre,
       il a vécu parmi les hommes.
   sexte:
+    antiphon: Oh si tu déchirais les cieux et si tu descendais !
     reading:
       biblicalReference: Is 48, 20b
       content: |-
@@ -157,6 +153,7 @@ middleOfDay:
       V/ Les nations verront ta justice,
       tous les rois verront ta gloire.
   none:
+    antiphon: Oh si tu déchirais les cieux et si tu descendais !
     reading:
       biblicalReference: Is 65, 1
       content: |-

@@ -116,16 +116,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_7
-    antiphon:
-    - Alléluia, alléluia, alléluia.
   - psalm: PSALM_52
-    antiphon:
-    - Alléluia, alléluia, alléluia.
   - psalm: PSALM_53
-    antiphon:
-    - Alléluia, alléluia, alléluia.
 
   tierce:
+    antiphon: Alléluia, alléluia, alléluia.
     reading:
       biblicalReference: Ac 4, 11-12
       content: Jésus est la pierre qu’ont rejetée les bâtisseurs, et il est devenu la pierre d’angle. En dehors de lui, il n’y a pas de salut. Et son nom, donné aux hommes, est le seul qui puisse nous sauver.
@@ -133,6 +128,7 @@ middleOfDay:
       Le Seigneur est vraiment ressuscité, alléluia :
       il est apparu à Simon, alléluia.
   sexte:
+    antiphon: Alléluia, alléluia, alléluia.
     reading:
       biblicalReference: 1P 3, 21-22a
       content: Maintenant le baptême vous sauve. Être baptisé, ce n’est pas être purifié de souillures extérieures, mais s’engager envers Dieu avec une conscience droite, et participer ainsi à la résurrection de Jésus Christ qui est à la droite de Dieu.
@@ -140,6 +136,7 @@ middleOfDay:
       Les disciples furent remplis de joie, alléluia,
       à la vue du Seigneur, alléluia.
   none:
+    antiphon: Alléluia, alléluia, alléluia.
     reading:
       biblicalReference: Col 3, 1-2
       content: |-

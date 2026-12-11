@@ -107,15 +107,10 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_1
-    antiphon:
-    - Heureux qui cherche Dieu de tout son cœur et marche dans sa loi.
   - psalm: PSALM_12
-    antiphon:
-    - Heureux qui cherche Dieu de tout son cœur et marche dans sa loi.
   - psalm: PSALM_13
-    antiphon:
-    - Heureux qui cherche Dieu de tout son cœur et marche dans sa loi.
   tierce:
+    antiphon: Heureux qui cherche Dieu de tout son cœur et marche dans sa loi.
     reading:
       biblicalReference: 1Co 1, 18-19
       content: |-
@@ -124,6 +119,7 @@ middleOfDay:
       V/ Crée en moi un cœur pur, ô mon Dieu,
       renouvelle et raffermis au fond de moi mon esprit.
   sexte:
+    antiphon: Heureux qui cherche Dieu de tout son cœur et marche dans sa loi.
     reading:
       biblicalReference: 1Co 1, 22-24
       content: Alors que les Juifs réclament les signes du Messie, et que le monde grec recherche une sagesse, nous, nous proclamons un Messie crucifié, scandale pour les Juifs, folie pour les peuples païens, mais pour ceux que Dieu appelle, qu’ils soient Juifs ou Grecs, ce Messie est puissance de Dieu et sagesse de Dieu.
@@ -131,6 +127,7 @@ middleOfDay:
       V/ Détourne ta face de mes fautes,
       enlève tous mes péchés.
   none:
+    antiphon: Heureux qui cherche Dieu de tout son cœur et marche dans sa loi.
     reading:
       biblicalReference: 1Co 1, 25.27a
       content: La folie de Dieu est plus sage que l’homme, et la faiblesse de Dieu est plus forte que l’homme. Ce qu’il y a de fou dans le monde, voilà ce que Dieu a choisi pour couvrir de confusion les sages.

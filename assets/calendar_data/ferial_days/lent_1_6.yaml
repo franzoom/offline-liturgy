@@ -123,19 +123,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_5
-    antiphon:
-    - |-
-      Venez, mes fils, écoutez-moi : je vous enseigne la crainte du Seigneur.
   - psalm: PSALM_33_1
-    antiphon:
-    - |-
-      Venez, mes fils, écoutez-moi : je vous enseigne la crainte du Seigneur.
   - psalm: PSALM_33_2
-    antiphon:
-    - |-
-      Venez, mes fils, écoutez-moi : je vous enseigne la crainte du Seigneur.
 
   tierce:
+    antiphon: "Venez, mes fils, écoutez-moi : je vous enseigne la crainte du Seigneur."
     reading:
       biblicalReference: Ap 3, 19-20
       content: Tous ceux que j’aime, je leur montre leurs fautes, et je les châtie. Sois donc fervent et convertis-toi. Voici que je me tiens à la porte, et je frappe. Si quelqu’un entend ma voix et ouvre la porte, j’entrerai chez lui ; je prendrai mon repas avec lui, et lui avec moi.
@@ -143,6 +135,7 @@ middleOfDay:
       V/ Crée en moi un cœur pur, ô mon Dieu,
       renouvelle et raffermis au fond de moi mon esprit.
   sexte:
+    antiphon: "Venez, mes fils, écoutez-moi : je vous enseigne la crainte du Seigneur."
     reading:
       biblicalReference: Is 44, 21-22
       content: |-
@@ -151,6 +144,7 @@ middleOfDay:
       V/ Détourne ta face de mes fautes,
       enlève tous mes péchés.
   none:
+    antiphon: "Venez, mes fils, écoutez-moi : je vous enseigne la crainte du Seigneur."
     reading:
       biblicalReference: Ga 6, 7b-8
       content: |-

@@ -111,16 +111,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_12
-    antiphon:
-    - Alléluia, alléluia, alléluia.
   - psalm: PSALM_70_1
-    antiphon:
-    - Alléluia, alléluia, alléluia.
   - psalm: PSALM_70_2
-    antiphon:
-    - Alléluia, alléluia, alléluia.
 
   tierce:
+    antiphon: Alléluia, alléluia, alléluia.
     reading:
       biblicalReference: Cf. Ap 1, 17c-18
       content: |-
@@ -129,6 +124,7 @@ middleOfDay:
       Le Seigneur est vraiment ressuscité, alléluia :
       il est apparu à Simon, alléluia.
   sexte:
+    antiphon: Alléluia, alléluia, alléluia.
     reading:
       biblicalReference: Col 2, 9.10a.12
       content: Dans le corps du Christ habite la plénitude de la divinité. En lui vous avez tout reçu en plénitude. Par le baptême, vous avez été mis au tombeau avec lui, avec lui vous avez été ressuscités, parce que vous avez cru en la force de Dieu qui a ressuscité le Christ d’entre les morts.
@@ -136,6 +132,7 @@ middleOfDay:
       Les disciples furent remplis de joie, alléluia,
       à la vue du Seigneur, alléluia.
   none:
+    antiphon: Alléluia, alléluia, alléluia.
     reading:
       biblicalReference: 2Tm 2, 8.11
       content: |-

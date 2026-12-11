@@ -172,16 +172,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_22
-    antiphon:
-    - De toi, Bethléem, sortira le berger d’Israël.
   - psalm: PSALM_75_1
-    antiphon:
-    - De toi, Bethléem, sortira le berger d’Israël.
   - psalm: PSALM_75_2
-    antiphon:
-    - De toi, Bethléem, sortira le berger d’Israël.
 
   tierce:
+    antiphon: De toi, Bethléem, sortira le berger d’Israël.
     reading:
       biblicalReference: Rm 13, 13-14a
       content: Conduisons-nous honnêtement, comme on le fait en plein jour, sans ripailles ni beuveries, sans orgies ni débauches, sans dispute ni jalousie. Mais revêtez le Seigneur Jésus Christ.
@@ -189,6 +184,7 @@ middleOfDay:
       V/ Les nations craindront le nom du Seigneur,
       et tous les rois de la terre, sa gloire.
   sexte:
+    antiphon: De toi, Bethléem, sortira le berger d’Israël.
     reading:
       biblicalReference: 1Th 3, 12-13
       content: Que le Seigneur vous donne, entre vous et à l’égard de tous les hommes, un amour de plus en plus intense et débordant, comme celui que nous avons pour vous. Et qu’ainsi il vous établisse fermement dans une sainteté sans reproche devant Dieu notre Père, pour le jour où notre Seigneur Jésus viendra avec tous les saints.
@@ -196,6 +192,7 @@ middleOfDay:
       V/ Le Seigneur apparaîtra dans sa gloire :
       le peuple nouveau chantera son Dieu.
   none:
+    antiphon: De toi, Bethléem, sortira le berger d’Israël.
     reading:
       biblicalReference: Cf. 2Th 1, 6.7.10
       content: Il est juste que Dieu vous donne, à vous les opprimés, le repos avec nous, lors de la révélation du Seigneur Jésus qui viendra du ciel, avec les anges de sa puissance, pour être glorifié en la personne de ses saints et pour être admiré en tous ceux qui auront cru.

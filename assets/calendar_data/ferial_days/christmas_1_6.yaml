@@ -38,14 +38,14 @@ morning:
 middleOfDay:
   psalmody:
     - psalm: PSALM_118_5
-      antiphon:
-        - Qui regarde vers lui resplendira.
     - psalm: PSALM_33_1
-      antiphon:
-        - Qui regarde vers lui resplendira.
     - psalm: PSALM_33_2
-      antiphon:
-        - Qui regarde vers lui resplendira.
+  tierce:
+    antiphon: Qui regarde vers lui resplendira.
+  sexte:
+    antiphon: Qui regarde vers lui resplendira.
+  none:
+    antiphon: Qui regarde vers lui resplendira.
 
 vespers:
   psalmody:

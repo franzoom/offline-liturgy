@@ -115,15 +115,10 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_18B
-    antiphon:
-    - Recevons avec amour la parole qui peut nous sauver.
   - psalm: PSALM_7_1
-    antiphon:
-    - Recevons avec amour la parole qui peut nous sauver.
   - psalm: PSALM_7_2
-    antiphon:
-    - Recevons avec amour la parole qui peut nous sauver.
   tierce:
+    antiphon: Recevons avec amour la parole qui peut nous sauver.
     reading:
       biblicalReference: Sg 11, 23-24a
       content: Seigneur, tu as pitié de tous les hommes, parce que tu peux tout. Tu fermes les yeux sur leurs péchés, pour qu’ils se convertissent. Tu aimes en effet tout ce qui existe, tu n’as de répulsion envers aucune de tes œuvres.
@@ -131,6 +126,7 @@ middleOfDay:
       V/ Crée en moi un cœur pur, ô mon Dieu,
       renouvelle et raffermis au fond de moi mon esprit.
   sexte:
+    antiphon: Recevons avec amour la parole qui peut nous sauver.
     reading:
       biblicalReference: Ez 18, 23
       content: Est-ce donc la mort du méchant que je désire, déclare le Seigneur, n’est-ce pas plutôt qu’il se détourne de sa conduite et qu’il vive ?
@@ -138,6 +134,7 @@ middleOfDay:
       V/ Détourne ta face de mes fautes,
       enlève tous mes péchés.
   none:
+    antiphon: Recevons avec amour la parole qui peut nous sauver.
     reading:
       biblicalReference: Is 58, 7
       content: Partage ton pain avec celui qui a faim, recueille chez toi le malheureux sans abri, couvre celui que tu verras sans vêtement, ne te dérobe pas à ton semblable.

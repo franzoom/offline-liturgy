@@ -170,15 +170,10 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_117_1
-    antiphon:
-    - Ma force et mon chant, c’est le Seigneur.
   - psalm: PSALM_117_2
-    antiphon:
-    - Ma force et mon chant, c’est le Seigneur.
   - psalm: PSALM_117_3
-    antiphon:
-    - Ma force et mon chant, c’est le Seigneur.
   tierce:
+    antiphon: Ma force et mon chant, c’est le Seigneur.
     reading:
       biblicalReference: 1Th 4, 1.7
       content: Frères, vous avez appris de nous comment il faut vous conduire pour plaire à Dieu ; et c’est ainsi que vous vous conduisez déjà. Faites donc de nouveaux progrès, nous vous en prions, frères, nous vous le demandons dans le Seigneur Jésus. Si Dieu nous a appelés, ce n’est pas pour que nous restions dans l’impureté, mais pour que nous vivions dans la sainteté.
@@ -186,6 +181,7 @@ middleOfDay:
       V/ Crée en moi un cœur pur, ô mon Dieu,
       renouvelle et raffermis au fond de moi mon esprit.
   sexte:
+    antiphon: Ma force et mon chant, c’est le Seigneur.
     reading:
       biblicalReference: Is 30, 15.18
       content: |-
@@ -194,6 +190,7 @@ middleOfDay:
       V/ Détourne ta face de mes fautes,
       enlève tous mes péchés.
   none:
+    antiphon: Ma force et mon chant, c’est le Seigneur.
     reading:
       biblicalReference: Dt 4, 29-31
       content: |-

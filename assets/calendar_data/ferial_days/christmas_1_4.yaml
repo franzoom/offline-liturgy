@@ -35,14 +35,14 @@ morning:
 middleOfDay:
   psalmody:
     - psalm: PSALM_118_3
-      antiphon:
-        - Dieu enseigne aux humbles son chemin, il leur fait connaître son alliance.
     - psalm: PSALM_24_1
-      antiphon:
-        - Dieu enseigne aux humbles son chemin, il leur fait connaître son alliance.
     - psalm: PSALM_24_2
-      antiphon:
-        - Dieu enseigne aux humbles son chemin, il leur fait connaître son alliance.
+  tierce:
+    antiphon: Dieu enseigne aux humbles son chemin, il leur fait connaître son alliance.
+  sexte:
+    antiphon: Dieu enseigne aux humbles son chemin, il leur fait connaître son alliance.
+  none:
+    antiphon: Dieu enseigne aux humbles son chemin, il leur fait connaître son alliance.
 
 vespers:
   psalmody:

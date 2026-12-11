@@ -121,15 +121,10 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_8
-    antiphon:
-    - Sachant que son heure était venue, Jésus, qui aimait les siens, les aima jusqu’au bout.
   - psalm: PSALM_54_1_2 
-    antiphon:
-    - Sachant que son heure était venue, Jésus, qui aimait les siens, les aima jusqu’au bout.
   - psalm: PSALM_54_3
-    antiphon:
-    - Sachant que son heure était venue, Jésus, qui aimait les siens, les aima jusqu’au bout.
   tierce:
+    antiphon: Sachant que son heure était venue, Jésus, qui aimait les siens, les aima jusqu’au bout.
     reading:
       biblicalReference: 1Tm 2, 4-6
       content: |-
@@ -138,6 +133,7 @@ middleOfDay:
       V/ Maltraité, il s’humilie,
       il n’ouvre pas la bouche.
   sexte:
+    antiphon: Sachant que son heure était venue, Jésus, qui aimait les siens, les aima jusqu’au bout.
     reading:
       biblicalReference: Rm 15, 3
       content: |-
@@ -146,6 +142,7 @@ middleOfDay:
       V/ Ce sont nos souffrances qu’il a portées,
       nos douleurs qu’il a supportées.
   none:
+    antiphon: Sachant que son heure était venue, Jésus, qui aimait les siens, les aima jusqu’au bout.
     reading:
       biblicalReference: He 9, 28
       content: Le Christ, après s’être offert une seule fois pour enlever les péchés de la multitude, apparaîtra une seconde fois, non plus à cause du péché, mais pour le salut de ceux qui l’attendent.

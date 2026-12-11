@@ -117,16 +117,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_12
-    antiphon:
-    - Je revivrai les exploits du Seigneur, et ma langue redira sa justice.
   - psalm: PSALM_70_1
-    antiphon:
-    - Je revivrai les exploits du Seigneur, et ma langue redira sa justice.
   - psalm: PSALM_70_2
-    antiphon:
-    - Je revivrai les exploits du Seigneur, et ma langue redira sa justice.
 
   tierce:
+    antiphon: Je revivrai les exploits du Seigneur, et ma langue redira sa justice.
     reading:
       biblicalReference: Cf. Is 10, 20-21
       content: Il adviendra, en ce jour-là, que le reste d’Israël et les rescapés de la maison de Jacob s’appuieront vraiment sur le Seigneur, sur le Saint d’Israël. Un reste reviendra, le reste de Jacob, vers le Dieu-Fort.
@@ -134,6 +129,7 @@ middleOfDay:
       V/ Les nations craindront le nom du Seigneur,
       et tous les rois de la terre, sa gloire.
   sexte:
+    antiphon: Je revivrai les exploits du Seigneur, et ma langue redira sa justice.
     reading:
       biblicalReference: Cf. Is 10, 24-27
       content: |-
@@ -142,6 +138,7 @@ middleOfDay:
       V/ Le Seigneur apparaîtra dans sa gloire :
       le peuple nouveau chantera son Dieu.
   none:
+    antiphon: Je revivrai les exploits du Seigneur, et ma langue redira sa justice.
     reading:
       biblicalReference: Is 13, 22b ; 14, 1a
       content: Son heure est proche, son jour ne tardera pas. Le Seigneur aura pitié de Jacob. Il choisira encore Israël.

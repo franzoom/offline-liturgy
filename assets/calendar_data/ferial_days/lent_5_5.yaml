@@ -110,15 +110,10 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_4
-    antiphon:
-    - J’ai choisi la voie de la fidélité ; mets au large mon cœur.
   - psalm: PSALM_25
-    antiphon:
-    - J’ai choisi la voie de la fidélité ; mets au large mon cœur.
   - psalm: PSALM_27
-    antiphon:
-    - J’ai choisi la voie de la fidélité ; mets au large mon cœur.
   tierce:
+    antiphon: J’ai choisi la voie de la fidélité ; mets au large mon cœur.
     reading:
       biblicalReference: Is 53, 2-3
       content: Devant Dieu, le serviteur a poussé comme une plante chétive, enracinée dans une terre aride. Il n’était ni beau ni brillant pour attirer nos regards, son extérieur n’avait rien pour nous plaire. Il était méprisé, abandonné de tous, homme de douleurs, familier de la souffrance, semblable au lépreux dont on se détourne ; et nous l’avons méprisé, compté pour rien.
@@ -126,6 +121,7 @@ middleOfDay:
       V/ Crée en moi un cœur pur, ô mon Dieu,
       renouvelle et raffermis au fond de moi mon esprit.
   sexte:
+    antiphon: J’ai choisi la voie de la fidélité ; mets au large mon cœur.
     reading:
       biblicalReference: Is 53, 4-5
       content: C’était nos souffrances qu’il portait, nos douleurs dont il était chargé. Et nous, nous pensions qu’il était châtié, frappé par Dieu, humilié. Or, c’est à cause de nos fautes qu’il a été transpercé, c’est par nos péchés qu’il a été broyé. Le châtiment qui nous obtient la paix est tombé sur lui, et c’est par ses blessures que nous sommes guéris.
@@ -133,6 +129,7 @@ middleOfDay:
       V/ Détourne ta face de mes fautes,
       enlève tous mes péchés.
   none:
+    antiphon: J’ai choisi la voie de la fidélité ; mets au large mon cœur.
     reading:
       biblicalReference: Is 53, 6-7
       content: |-

@@ -30,14 +30,14 @@ morning:
 middleOfDay:
   psalmody:
     - psalm: PSALM_118_19
-      antiphon:
-        - Vierge bénie entre toutes les femmes, Jésus, ton Enfant, est béni !
     - psalm: PSALM_93_1
-      antiphon:
-        - Vierge bénie entre toutes les femmes, Jésus, ton Enfant, est béni !
     - psalm: PSALM_93_2
-      antiphon:
-        - Vierge bénie entre toutes les femmes, Jésus, ton Enfant, est béni !
+  tierce:
+    antiphon: Vierge bénie entre toutes les femmes, Jésus, ton Enfant, est béni !
+  sexte:
+    antiphon: Vierge bénie entre toutes les femmes, Jésus, ton Enfant, est béni !
+  none:
+    antiphon: Vierge bénie entre toutes les femmes, Jésus, ton Enfant, est béni !
 
 vespers:
   psalmody:

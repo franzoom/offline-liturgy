@@ -121,16 +121,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_14
-    antiphon:
-    - Mon secours, mon libérateur, Seigneur, ne tarde pas.
   - psalm: PSALM_69
-    antiphon:
-    - Mon secours, mon libérateur, Seigneur, ne tarde pas.
   - psalm: PSALM_74
-    antiphon:
-    - Mon secours, mon libérateur, Seigneur, ne tarde pas.
 
   tierce:
+    antiphon: Mon secours, mon libérateur, Seigneur, ne tarde pas.
     reading:
       biblicalReference: Is 2, 11-12
       content: |-
@@ -139,6 +134,7 @@ middleOfDay:
       V/ Les nations craindront le nom du Seigneur,
       et tous les rois de la terre, sa gloire.
   sexte:
+    antiphon: Mon secours, mon libérateur, Seigneur, ne tarde pas.
     reading:
       biblicalReference: Is 12, 2
       content: |-
@@ -147,6 +143,7 @@ middleOfDay:
       V/ Le Seigneur apparaîtra dans sa gloire :
       le peuple nouveau chantera son Dieu.
   none:
+    antiphon: Mon secours, mon libérateur, Seigneur, ne tarde pas.
     reading:
       biblicalReference: Dn 9, 19
       content: Seigneur écoute ! Seigneur, pardonne ! Seigneur, sois attentif et agis, ne tarde pas ! À cause de toi-même, ô mon Dieu, car ton nom est invoqué sur ton peuple.

@@ -109,15 +109,10 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_9
-    antiphon:
-    - C’est pour mon bien que j’ai souffert, ainsi ai-je appris tes commandements.
   - psalm: PSALM_55
-    antiphon:
-    - C’est pour mon bien que j’ai souffert, ainsi ai-je appris tes commandements.
   - psalm: PSALM_56
-    antiphon:
-    - C’est pour mon bien que j’ai souffert, ainsi ai-je appris tes commandements.
   tierce:
+    antiphon: C’est pour mon bien que j’ai souffert, ainsi ai-je appris tes commandements.
     reading:
       biblicalReference: Is 55, 6-7
       content: Cherchez le Seigneur tant qu’il se laisse trouver. Invoquez-le tant qu’il est proche. Que le méchant abandonne son chemin, et l’homme pervers, ses pensées ! Qu’il revienne vers le Seigneur, qui aura pitié de lui, vers notre Dieu, qui est riche en pardon.
@@ -125,6 +120,7 @@ middleOfDay:
       V/ Crée en moi un cœur pur, ô mon Dieu,
       renouvelle et raffermis au fond de moi mon esprit.
   sexte:
+    antiphon: C’est pour mon bien que j’ai souffert, ainsi ai-je appris tes commandements.
     reading:
       biblicalReference: Dt 30, 2-3a
       content: Tu reviendras au Seigneur ton Dieu, toi et tes fils, tu écouteras sa voix de tout ton cœur et de toute ton âme, tu observeras tout ce que je te commande aujourd’hui. Alors le Seigneur changera ton sort, il aura pitié de toi.
@@ -132,6 +128,7 @@ middleOfDay:
       V/ Détourne ta face de mes fautes,
       enlève tous mes péchés.
   none:
+    antiphon: C’est pour mon bien que j’ai souffert, ainsi ai-je appris tes commandements.
     reading:
       biblicalReference: He 10, 35-36
       content: Ne perdez pas votre confiance ; grâce à elle vous serez largement récompensés. Car vous avez bien besoin d’endurance pour accomplir la volonté de Dieu et obtenir ainsi la réalisation des promesses.

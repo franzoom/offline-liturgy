@@ -36,14 +36,14 @@ morning:
 middleOfDay:
   psalmody:
     - psalm: PSALM_118_4
-      antiphon:
-        - Seigneur, j’aime la maison que tu habites, le lieu où demeure ta gloire.
     - psalm: PSALM_25
-      antiphon:
-        - Seigneur, j’aime la maison que tu habites, le lieu où demeure ta gloire.
     - psalm: PSALM_27
-      antiphon:
-        - Seigneur, j’aime la maison que tu habites, le lieu où demeure ta gloire.
+  tierce:
+    antiphon: Seigneur, j’aime la maison que tu habites, le lieu où demeure ta gloire.
+  sexte:
+    antiphon: Seigneur, j’aime la maison que tu habites, le lieu où demeure ta gloire.
+  none:
+    antiphon: Seigneur, j’aime la maison que tu habites, le lieu où demeure ta gloire.
 
 vespers:
   psalmody:

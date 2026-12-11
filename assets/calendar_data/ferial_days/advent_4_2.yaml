@@ -33,17 +33,14 @@ morning:
 middleOfDay:
   psalmody:
     - psalm: PSALM_118_18
-      antiphon:
-        - |-
-          L’Ange dit à Marie : je te salue, comblée de grâce ! Le Seigneur est avec toi !
     - psalm: PSALM_87_1
-      antiphon:
-        - |-
-          L’Ange dit à Marie : je te salue, comblée de grâce ! Le Seigneur est avec toi !
     - psalm: PSALM_87_2
-      antiphon:
-        - |-
-          L’Ange dit à Marie : je te salue, comblée de grâce ! Le Seigneur est avec toi !
+  tierce:
+    antiphon: "L’Ange dit à Marie : je te salue, comblée de grâce ! Le Seigneur est avec toi !"
+  sexte:
+    antiphon: "L’Ange dit à Marie : je te salue, comblée de grâce ! Le Seigneur est avec toi !"
+  none:
+    antiphon: "L’Ange dit à Marie : je te salue, comblée de grâce ! Le Seigneur est avec toi !"
 
 vespers:
   psalmody:

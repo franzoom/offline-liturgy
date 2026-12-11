@@ -119,16 +119,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_9
-    antiphon:
-    - Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
   - psalm: PSALM_55
-    antiphon:
-    - Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
   - psalm: PSALM_56
-    antiphon:
-    - Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
 
   tierce:
+    antiphon: Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
     reading:
       biblicalReference: He 4, 14-15
       content: En Jésus, le Fils de Dieu, nous avons le grand prêtre par excellence, celui qui a pénétré au-delà des cieux ; tenons donc ferme l’affirmation de notre foi. En effet, le grand prêtre que nous avons n’est pas incapable, lui, de partager nos faiblesses ; en toutes choses, il a connu l’épreuve comme nous, et il n’a pas péché.
@@ -136,6 +131,7 @@ middleOfDay:
       V/ Maltraité, il s’humilie,
       il n’ouvre pas la bouche.
   sexte:
+    antiphon: Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
     reading:
       biblicalReference: He 7, 26-27
       content: |-
@@ -144,6 +140,7 @@ middleOfDay:
       V/ Ce sont nos souffrances qu’il a portées,
       nos douleurs qu’il a supportées.
   none:
+    antiphon: Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
     reading:
       biblicalReference: He 9, 11-12
       content: |-

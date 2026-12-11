@@ -121,15 +121,10 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_8
-    antiphon:
-    - Avec un grand cri et des larmes, il priait celui qui pouvait le sauver de la mort.
   - psalm: PSALM_54_1_2
-    antiphon:
-    - Avec un grand cri et des larmes, il priait celui qui pouvait le sauver de la mort.
   - psalm: PSALM_54_3
-    antiphon:
-    - Avec un grand cri et des larmes, il priait celui qui pouvait le sauver de la mort.
   tierce:
+    antiphon: Avec un grand cri et des larmes, il priait celui qui pouvait le sauver de la mort.
     reading:
       biblicalReference: Ez 18, 30b-32
       content: Revenez à moi, détournez-vous de vos péchés, et vous ne risquerez plus de tomber dans le mal. Rejetez tous vos péchés, faites-vous un cœur nouveau et un esprit nouveau. Pourquoi vouloir mourir, maison d’Israël ? Je ne prends plaisir à la mort de personne, déclare le Seigneur, convertissez-vous et vivez.
@@ -137,6 +132,7 @@ middleOfDay:
       V/ Crée en moi un cœur pur, ô mon Dieu,
       renouvelle et raffermis au fond de moi mon esprit.
   sexte:
+    antiphon: Avec un grand cri et des larmes, il priait celui qui pouvait le sauver de la mort.
     reading:
       biblicalReference: Za 1, 3b-4b
       content: |-
@@ -145,6 +141,7 @@ middleOfDay:
       V/ Détourne ta face de mes fautes,
       enlève tous mes péchés.
   none:
+    antiphon: Avec un grand cri et des larmes, il priait celui qui pouvait le sauver de la mort.
     reading:
       biblicalReference: Dn 4, 24b
       content: Rachète tes péchés par la justice, et tes fautes en ayant pitié des pauvres ! Peut-être Dieu te pardonnera-t-il !

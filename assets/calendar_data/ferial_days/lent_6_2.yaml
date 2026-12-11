@@ -114,15 +114,10 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_7
-    antiphon:
-    - Pour moi, vivre, c’est le Christ et mourir est un gain, j’ai mis ma fierté dans la croix du Seigneur.
   - psalm: PSALM_52
-    antiphon:
-    - Pour moi, vivre, c’est le Christ et mourir est un gain, j’ai mis ma fierté dans la croix du Seigneur.
   - psalm: PSALM_53
-    antiphon:
-    - Pour moi, vivre, c’est le Christ et mourir est un gain, j’ai mis ma fierté dans la croix du Seigneur.
   tierce:
+    antiphon: Pour moi, vivre, c’est le Christ et mourir est un gain, j’ai mis ma fierté dans la croix du Seigneur.
     reading:
       biblicalReference: 1Co 1, 18-19
       content: |-
@@ -131,6 +126,7 @@ middleOfDay:
       V/ Maltraité, il s’humilie,
       il n’ouvre pas la bouche.
   sexte:
+    antiphon: Pour moi, vivre, c’est le Christ et mourir est un gain, j’ai mis ma fierté dans la croix du Seigneur.
     reading:
       biblicalReference: 1Co 1, 22-24
       content: |-
@@ -139,6 +135,7 @@ middleOfDay:
       V/ Ce sont nos souffrances qu’il a portées,
       nos douleurs qu’il a supportées.
   none:
+    antiphon: Pour moi, vivre, c’est le Christ et mourir est un gain, j’ai mis ma fierté dans la croix du Seigneur.
     reading:
       biblicalReference: 1Co 1, 25.27a
       content: La folie de Dieu est plus sage que l’homme, et la faiblesse de Dieu est plus forte que l’homme. Ce qu’il y a de fou dans le monde, voilà ce que Dieu a choisi pour couvrir de confusion les sages.

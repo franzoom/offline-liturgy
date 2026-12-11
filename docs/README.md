@@ -148,6 +148,14 @@ final Compline compline = await complineExport(complineDefinition);
 
 Setting `CelebrationContext.psalmTones` to `true` also loads the psalm-tone SVG scores (`assets/svg/psalm-tones/`), each carrying the MIDI of its psalmody.
 
+When optional imprecatory verses are hidden, `Psalm.imprecatoryOmissions`
+describes numbered passages removed by the engine. Each omission has an offset
+in the filtered `content` (Dart UTF-16 index) and the affected verse numbers in
+source order, including a partial opening verse when applicable. Content is
+unchanged from plain filtering: no inline markers are inserted, unnumbered
+passages are not assigned invented numbers, and numerical gaps alone do not
+create omissions. Language variants use their own text and numbering.
+
 ---
 
 ## Office Structure

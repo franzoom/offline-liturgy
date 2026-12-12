@@ -37,6 +37,12 @@ class Calendar {
   final Map<DateTime, DayContent> calendarData = {};
   Calendar(); // default constructor
 
+  // Days computed for France or one of its dioceses.
+  final Set<DateTime> frenchAelfDays = {};
+
+  bool usesFrenchAelf(DateTime date) =>
+      frenchAelfDays.contains(DateTime(date.year, date.month, date.day));
+
   void addDayContent(DateTime date, DayContent content) {
     calendarData[date] = content;
   }

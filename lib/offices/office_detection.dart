@@ -316,6 +316,7 @@ Future<List<CelebrationContext>> _detectCelebrationsImpl(
       commonTitles: celebrationCommonTitles,
       celebrationOrigin: dayContent.feastOrigins[celebrationCode],
       liturgicalYear: dayContent.liturgicalYear,
+      usesFrenchAelf: calendar.usesFrenchAelf(date),
     ));
   }
 

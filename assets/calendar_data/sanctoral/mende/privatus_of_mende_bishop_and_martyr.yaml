@@ -220,3 +220,135 @@ vespers:
       - donne aux pasteurs qui ont dirigé notre Église et à nos frères qui nous ont transmis la foi, de te chanter sans fin dans la maison du Père.
 
       [rubric](Intentions libres)[/rubric]
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Ex 4, 30-31
+        content: |-
+          Saint Privat nous a transmis la Parole qu’il avait reçue du Seigneur. Devant tout le peuple, il a accompli des signes éclatants, et le peuple a cru à sa parole.
+    collect:
+      - |-
+        Seigneur notre Dieu, tu as fait briller la lumière de ton Évangile dans la vie et le martyre de saint Privat.
+
+        Accorde-nous, à sa prière et par ses mérites, une existence tout entière consacrée à ton service, de sorte que la foi reçue par sa prédication devienne agissante en nous et s’épanouisse en vie éternelle.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Jr 20, 7-9
+            headline: « Comme le prophète Jérémie, saint Privat a ressenti la violence de l’appel de Dieu »
+            content: |-
+              Seigneur, tu m’as séduit, et j’ai été séduit ;
+              >tu m’as saisi, et tu as réussi.
+              À longueur de journée je suis exposé à la raillerie,
+              >tout le monde se moque de moi.
+              Chaque fois que j’ai à dire la parole,
+              je dois crier, je dois proclamer :
+              >« Violence et dévastation ! »
+              À longueur de journée, la parole du Seigneur
+              >attire sur moi l’insulte et la moquerie.
+              Je me disais : « Je ne penserai plus à lui,
+              >je ne parlerai plus en son nom. »
+              Mais elle était comme un feu brûlant dans mon cœur,
+              >elle était enfermée dans mes os.
+              Je m’épuisais à la maîtriser,
+              >sans y réussir.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 21 (22), 23bc-24.26-28.32
+            chorus:
+              - content: |-
+                  Je proclame ton nom
+                  devant mes frères.
+            content: |-
+              Je proclame ton nom devant mes frères ;
+              je te loue en pleine assemblée :
+              vous qui l’adorez, louez le Seigneur :
+              vous tous, glorifiez-le, race de Jacob,
+              vous tous, redoutez-le, race d’Israël.
+
+              Tu seras ma louange dans la grande assemblée ;
+              je tiendrai mes promesses devant ceux qui t’adorent.
+              Les pauvres mangeront : ils seront rassasiés ;
+              ils loueront le Seigneur, ceux qui le cherchent :
+              « À vous, toujours, vie et bonheur ! »
+
+              La terre entière se souviendra
+              et reviendra vers le Seigneur,
+              chaque famille de nations
+              se prosternera devant lui :
+              on annoncera sa justice au peuple qui va naître :
+              « Voilà l’œuvre du Seigneur. »
+      - partType: READING_2
+        outsideSolemnity: omit
+        partContents:
+          - biblicalRef: 2 Co 12, 11c-15
+            headline: « Par l’entremise de saint Paul, saint Privat nous dit ce qu’a été son ministère, tout d’amour désintéressé et accrédité par les miracles »
+            content: |-
+              Frères, j’aurais dû plutôt être recommandé par vous ;
+              en effet, je n’ai été en rien inférieur à ces super-apôtres,
+              >quoique je ne sois rien.
+              Les signes auxquels on reconnaît l’apôtre
+              ont été mis en œuvre chez vous :
+              >toute cette persévérance,
+              >tant de signes, de prodiges, de miracles !
+              Que vous a-t-il manqué
+              >par rapport aux autres Églises,
+              sinon que moi, je ne vous ai pas été à charge ?
+              Pardonnez-moi cette injustice !
+              Me voici prêt à venir chez vous pour la troisième fois,
+              >et je ne vous serai pas à charge,
+              >car ce que je cherche, ce n’est pas vos biens,
+              >mais vous-mêmes.
+              En effet, ce ne sont pas les enfants
+              >qui doivent mettre de l’argent de côté pour leurs parents,
+              >mais les parents pour leurs enfants.
+              Et moi, je serai très heureux de dépenser
+              >et de me dépenser tout entier pour vous.
+              Si je vous aime davantage,
+              >faut-il qu’en retour je sois moins aimé ?
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Mc 16, 15-18
+            headline: « Les miracles accomplis par saint Privat montrent l’origine divine de son message »
+            acclamationAntiphon: |-
+              Parole du Seigneur :
+              Moi, je vous ai choisis du milieu du monde
+              afin que vous alliez, que vous portiez du fruit,
+              un fruit qui demeure.
+            acclamationAntiphonReference: Jn 15, 16
+            content: |-
+              Jésus ressuscité dit aux onze Apôtres :
+              « Allez dans le monde entier.
+              Proclamez l’Évangile à toute la création.
+              Celui qui croira et sera baptisé
+              sera sauvé ;
+              celui qui refusera de croire
+              sera condamné.
+              Voici les signes qui accompagneront ceux qui deviendront croyants :
+              en mon nom, ils expulseront les démons ;
+              ils parleront en langues nouvelles ;
+
+              ils prendront des serpents dans leurs mains
+              et, s’ils boivent un poison mortel,
+              il ne leur fera pas de mal ;
+              ils imposeront les mains aux malades,
+              et les malades s’en trouveront bien. »
+    offeringPrayer:
+      - |-
+        Que ton Esprit, Seigneur, bénisse nos offrandes, et qu’il nous garde fidèles à la vraie foi dont saint Privat fut le témoin par l’enseignement de sa parole et par l’effusion de son sang.
+        Par le Christ, notre Seigneur.
+    prefaceList:
+      - privatus_of_mende_bishop_and_martyr
+      - holy_martyrs_1
+      - holy_martyrs_2
+      - holy_pastors
+    communionAntiphon:
+      - biblicalReference: 2 Co 4, 11
+        content: |-
+          Nous sommes continuellement livrés à la mort à cause de Jésus, afin que la vie de Jésus, elle aussi, soit manifestée dans notre existence mortelle.
+    prayerAfterCommunion:
+      - |-
+        Par ce sacrement qui donne le salut, renouvelle ta miséricorde, Seigneur, pour ton peuple fidèle ; et tandis que nous célébrons (la fête de) saint Privat, augmente notre attachement à suivre tes commandements.
+        Par le Christ, notre Seigneur.

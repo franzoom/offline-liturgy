@@ -13,3 +13,9 @@ Sources : *Église de Mende, Liturgie des Heures* (approbation du 5 septembre 19
 ## Liturgie des Heures
 
 Les parties non propres renvoient à la férie ou aux communs. La dédicace utilise le commun, sans texte local ajouté. L’office de saint Privat reprend ses hymnes et les deux sections imprimées du psaume 117 (1–18 et 19–29) pour les premières vêpres de la solennité locale. Les trois petites heures ont chacune leur antienne et leur lecture propre. Les strophes, versets et articulations des répons sont conservés ; la prose conserve ses paragraphes, pas les coupures de la page.
+
+## Missel et Lectionnaire
+
+Les formulaires et péricopes propres sont disponibles pour onze célébrations ; la dédicace reprend le commun. Les lectures bibliques déjà présentes, pour les mêmes péricopes, utilisent le texte du lectionnaire du moteur. La deuxième lecture de saint Privat (2 Co 12, 11c-15) n’est affichée qu’au rang de solennité. Pour saint Frézal, sainte Énimie et saint Hilaire, hors solennité, les deux lectures figurent comme choix de première lecture, sans seconde lecture. À la solennité, elles reprennent chacune leur place.
+
+Dans le YAML, `outsideSolemnity` sur une deuxième lecture propre applique la rubrique au rang effectif : `omit` la réserve aux solennités ; `firstReadingChoice` permet de la choisir comme première lecture hors solennité. Une entrée sans cette indication ne change pas.

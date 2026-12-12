@@ -33,3 +33,119 @@ vespers:
   evangelicAntiphon:
     common:
       - Soyez les bergers du troupeau de Dieu qui vous est confié ; veillez sur lui. Et quand se manifestera le berger suprême, vous remporterez la couronne de gloire qui ne se flétrit pas.
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Si 45, 30
+        content: |-
+          Le Seigneur a conclu avec le bienheureux Urbain une alliance de paix. Il en a fait un chef qui possède à jamais la dignité du sacerdoce.
+    collect:
+      - |-
+        Seigneur notre Dieu, tu as donné au bienheureux Urbain une force inébranlable pour défendre la foi catholique et la répandre au loin. Accorde-nous l’appui de sa protection, pour qu’en servant ton Église dans les combats de cette vie, nous ayons part à sa gloire, dans l’éternité.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: 1 Th 2, 2b-8
+            headline: « Donner non seulement l’Évangile, mais tout ce que nous sommes »
+            content: |-
+              Frères,
+              nous avons trouvé en notre Dieu pleine assurance
+              >pour vous annoncer, au prix de grandes luttes,
+              >l’Évangile de Dieu.
+              Et quand nous vous exhortions,
+              ce n’était pas avec des doctrines fausses,
+              >ni des motifs impurs, ni par ruse.
+              En effet, pour nous confier l’Évangile,
+              >Dieu a éprouvé notre valeur,
+              de sorte que nous parlons,
+              >non pas pour plaire aux hommes, mais à Dieu,
+              >lui qui met nos cœurs à l’épreuve.
+              Jamais, nous n’avons eu un mot de flatterie, vous le savez,
+              >jamais de motifs intéressés, Dieu en est témoin ;
+              jamais nous n’avons recherché la gloire qui vient des hommes,
+              >ni auprès de vous ni auprès d’autres personnes.
+              Alors que nous aurions pu nous imposer
+              >en qualité d’apôtres du Christ,
+              au contraire, nous avons été pleins de douceur avec vous,
+              >comme une mère qui entoure de soins ses nourrissons.
+              Ayant pour vous une telle affection,
+              nous aurions voulu vous donner non seulement l’Évangile de Dieu,
+              >mais jusqu’à nos propres vies,
+              car vous nous étiez devenus très chers.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 88 (89), 2-3.4-5.21-22.25-27
+            chorus:
+              - content: |-
+                  Sans fin Seigneur,
+                  je chanterai ton amour !
+            content: |-
+              Sans fin, Seigneur, je chanterai ton amour
+              et d’âge en âge proclamerai ta fidélité.
+              Oui, je le dis : ton amour est établi pour toujours,
+              ta fidélité, plus ferme que les cieux.
+
+              Avec mon élu, j’ai fait une alliance,
+              j’ai juré à David, mon serviteur :
+              j’affermirai ta dynastie pour toujours,
+              j’établirai ton trône pour la suite des âges.
+
+              J’ai trouvé en David un serviteur,
+              je l’ai sacré avec mon huile sainte,
+              pour que mon bras lui soit un appui
+              et que ma main le rende fort.
+
+              Mon amour et ma fidélité l’accompagnent,
+              mon nom accroît sa vigueur.
+              Il me dira : Tu es mon Père,
+              mon Dieu, mon roc et mon salut !
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Jn 21, 15-17
+            headline: « Pierre, m’aimes-tu ? »
+            acclamationAntiphon: |-
+              Je suis le Bon Pasteur,
+              je connais mes brebis,
+              et mes brebis me connaissent.
+            acclamationAntiphonReference: Jn 10, 14
+            content: |-
+              Jésus se manifesta à ses disciples au bord du lac.
+              Quand ils eurent mangé, il dit à Simon-Pierre :
+              >« Simon, fils de Jean,
+              >m’aimes-tu vraiment, plus que ceux-ci ? »
+              Il lui répond :
+              >« Oui, Seigneur ! Toi, tu le sais : je t’aime. »
+              Jésus lui dit :
+              >« Sois le berger de mes agneaux. »
+              Il lui dit une deuxième fois :
+              >« Simon, fils de Jean, m’aimes-tu vraiment ? »
+              Il lui répond :
+              >« Oui, Seigneur ! Toi, tu le sais : je t’aime. »
+              Jésus lui dit :
+              >« Sois le pasteur de mes brebis. »
+              Il lui dit, pour la troisième fois :
+              >« Simon, fils de Jean, m’aimes-tu ? »
+              Pierre fut peiné
+              parce que, la troisième fois, Jésus lui demandait :
+              >« M’aimes-tu ? »
+              Il lui répond :
+              >« Seigneur, toi, tu sais tout :
+              >tu sais bien que je t’aime. »
+              Jésus lui dit :
+              >« Sois le berger de mes brebis. »
+    offeringPrayer:
+      - |-
+        Regarde, Seigneur, les offrandes que nous te présentons, en la fête du bienheureux Urbain : qu’elles nous apportent la guérison et la gloire.
+        Par le Christ, notre Seigneur.
+    prefaceList:
+      - saints_1
+    communionAntiphon:
+      - biblicalReference: Jn 21, 17
+        content: |-
+          Seigneur, tu sais tout : tu sais que je t’aime vraiment.
+    prayerAfterCommunion:
+      - |-
+        Que cette communion, Seigneur notre Dieu, alimente en nous la foi reçue par la prédication des Apôtres et gardée vivante par le zèle du bienheureux Urbain.
+        Par le Christ, notre Seigneur.

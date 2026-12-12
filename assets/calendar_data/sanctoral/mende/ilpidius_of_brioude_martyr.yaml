@@ -20,3 +20,109 @@ readings:
         Car lorsque je suis faible, c’est alors que je suis fort.
 
         J’aurais beau distribuer toute ma fortune aux affamés, j’aurai beau me faire brûler vif, s’il me manque l’amour, cela ne sert à rien.
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Ps 61, 6.8a
+        content: |-
+          Je n’ai de repos qu’avec Dieu. Oui, mon espoir vient de lui ;
+          Mon salut et ma gloire se trouvent près de Dieu.
+    collect:
+      - |-
+        Dieu, qui as élevé saint Ilpide à une admirable sainteté et lui as donné la victoire du martyre, accorde-nous à son exemple, une foi solide et une charité sans défaillance pour que nous entrions dans la gloire de l’éternité.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Sg 3, 1-9
+            headline: « Comme un sacrifice offert sans réserve, Dieu accueille les martyrs »
+            content: |-
+              Les âmes des justes sont dans la main de Dieu ;
+              >aucun tourment n’a de prise sur eux.
+              Aux yeux de l’insensé, ils ont paru mourir ;
+              leur départ est compris comme un malheur,
+              >et leur éloignement, comme une fin :
+              mais ils sont dans la paix.
+              Au regard des hommes, ils ont subi un châtiment,
+              >mais l’espérance de l’immortalité les comblait.
+              Après de faibles peines,
+              >de grands bienfaits les attendent,
+              car Dieu les a mis à l’épreuve
+              >et trouvés dignes de lui.
+              Comme l’or au creuset, il les a éprouvés ;
+              >comme une offrande parfaite, il les accueille.
+              Au temps de sa visite, ils resplendiront :
+              >comme l’étincelle qui court sur la paille, ils avancent.
+              Ils jugeront les nations, ils auront pouvoir sur les peuples,
+              >et le Seigneur régnera sur eux pour les siècles.
+              Qui met en lui sa foi comprendra la vérité ;
+              >ceux qui sont fidèles resteront, dans l’amour, près de lui.
+              Pour ses amis, grâce et miséricorde :
+              >il visitera ses élus.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 125 (126), 1-6
+            chorus:
+              - content: |-
+                  Qui sème dans les larmes moissonne dans la joie
+            content: |-
+              Quand le Seigneur ramena les captifs à Sion,
+              nous étions comme en rêve !
+              Alors notre bouche était pleine de rires,
+              nous poussions des cris de joie.
+
+              Alors on disait parmi les nations :
+              « Quelles merveilles fait pour eux le Seigneur ! »
+              Quelles merveilles le Seigneur fit pour nous :
+              nous étions en grande fête !
+
+              Ramène, Seigneur, nos captifs,
+              comme les torrents au désert.
+              Qui sème dans les larmes
+              moissonne dans la joie.
+
+              Il s’en va, il s’en va en pleurant,
+              il jette la semence ;
+              il s’en vient, il s’en vient dans la joie,
+              il rapporte les gerbes.
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Lc 9, 23-26
+            headline: « Celui qui perd sa vie pour le Christ la sauve »
+            acclamationAntiphon: |-
+              Heureux êtes-vous, si vous êtes outragés pour le nom de Jésus-Christ :
+              l’Esprit de Dieu repose sur vous.
+            acclamationAntiphonReference: 1 P 4, 14
+            content: |-
+              En ce temps-là,
+              Jésus disait à tous :
+              >« Celui qui veut marcher à ma suite,
+              >qu’il renonce à lui-même,
+              >qu’il prenne sa croix chaque jour
+              >et qu’il me suive.
+              Car celui qui veut sauver sa vie
+              >la perdra ;
+              >mais celui qui perdra sa vie à cause de moi
+              >la sauvera.
+              Quel avantage un homme aura-t-il
+              >à gagner le monde entier,
+              >s’il se perd ou se ruine lui-même ?
+              Celui qui a honte de moi et de mes paroles,
+              >le Fils de l’homme aura honte de lui,
+              >quand il viendra dans la gloire,
+              >la sienne, celle du Père et des saints anges. »
+    offeringPrayer:
+      - |-
+        Reçois nos offrandes, Seigneur, et affermis-nous par la puissance de ce sacrifice. Tes saints martyrs y ont refait leurs forces pour supporter la haine des hommes, quand ils étaient pourchassés et mis à mort à cause de ton Fils Jésus-Christ, notre Seigneur.
+        Lui qui vit et règne pour les siècles des siècles.
+    prefaceList:
+      - ilpidius_of_brioude_martyr
+    communionAntiphon:
+      - biblicalReference: Ph 3, 20-21
+        content: |-
+          Nous attendons notre Sauveur, le Seigneur Jésus-Christ, lui qui transformera nos pauvres corps à l’image de son corps glorieux.
+    prayerAfterCommunion:
+      - |-
+        Par ce repas eucharistique, Seigneur, nous célébrons le triomphe du martyr saint Ilpide. Fais qu’en mangeant ce pain de vie nous obtenions la victoire et qu’une fois victorieux, nous mangions, dans le ciel, les fruits de l’arbre de vie.
+        Par le Christ, notre Seigneur.

@@ -1,0 +1,354 @@
+celebration:
+  title: Saint Privat
+  subtitle: évêque et martyr, patron principal du diocèse
+  description: |-
+    %Fête dans le diocèse. Solennité dans la ville de Mende et là où saint Privat est patron du lieu ou titulaire de l’église.%
+
+    Évêque du Gévaudan au IIIᵉ siècle, Privat est le patron de la ville et du diocèse. Grégoire de Tours rapporte son martyre à la suite de l’invasion du Gévaudan. Son tombeau a donné naissance à un culte ancien à Mende.
+  commons:
+    - martyr
+    - pastors_bishop
+  color: red
+
+oration:
+  - Seigneur notre Dieu, tu as fait briller la lumière de ton Évangile dans la vie et le martyre de saint Privat. Accorde-nous, à sa prière et par ses mérites, une existence tout entière consacrée à ton service, de sorte que la foi reçue par sa prédication devienne agissante en nous et s’épanouisse en vie éternelle.
+firstVespers:
+  hymn:
+    - mende-privat-vepres-i
+  psalmody:
+    - psalm: PSALM_117_1_18
+      antiphon:
+        - |-
+          Le bras du Seigneur est fort ; le bras du Seigneur se lève. Non je ne mourrai pas, je vivrai pour annoncer les actions du Seigneur.
+    - psalm: PSALM_117_19_29
+      antiphon:
+        - Pour moi la vie ne compte pas, pourvu que je tienne jusqu’au bout de ma course et que j’achève le ministère que j’ai reçu du Seigneur Jésus.
+    - psalm: NT_8
+      antiphon:
+        - Ni la mort, ni la vie, ni aucune créature ne pourra nous séparer de l’amour de Dieu qui est en Jésus-Christ notre Seigneur.
+  reading:
+    biblicalReference: 1 Jn 5, 4-5
+    content: |-
+      Tout être qui est né de Dieu est vainqueur du monde. Et ce qui nous a fait vaincre le monde c’est notre foi. Qui donc est vainqueur du monde ? N’est-ce pas celui qui croit que Jésus est le Fils de Dieu ?
+  responsory: |-
+    R/ Je sais en qui j’ai mis ma foi,
+    * il a détruit la mort.
+
+    V/ Il a fait resplendir la vie et l’immortalité par l’annonce de l’Évangile.
+    R/ Je sais en qui j’ai mis ma foi, il a détruit la mort.
+
+    Gloire au Père.
+  evangelicAntiphon:
+    common:
+      - Voici venir sur les montagnes le messager qui annonce la paix. Célèbre tes fêtes, Juda, accomplis tes vœux.
+  intercession: &privat_praise
+    content: |-
+      Frères très chers, rendons grâce au Seigneur qui nous a appelés par saint Privat, à le servir en justice et en sainteté, tous les jours de notre vie, et acclamons-le :
+
+      R/ Toi seul es saint, Seigneur.
+
+      - Nous te louons pour ton Église de Mende, affermie par le martyre et par les prières de saint Privat.
+
+      - Nous te louons pour la prédication de ton Évangile transmise jusqu’à nos jours de génération en génération.
+
+      - Nous te louons pour la grâce du baptême, pour l’onction de l’Esprit-Saint, pour la table eucharistique et pour tous les dons de ton amour gardés dans la fidélité.
+
+      - Nous te louons pour le sacerdoce de notre évêque et de nos prêtres, ils présentent l’offrande de ton peuple et le nourrissent de tes sacrements.
+
+      - Nous te louons pour les merveilles de ton Esprit-Saint, qui poursuit son œuvre dans le monde et achève toute sanctification.
+
+      [rubric](Intentions libres)[/rubric]
+invitatory:
+  antiphon:
+    - Dieu nous a appelés des ténèbres à son admirable lumière. Venez, adorons-le.
+readings:
+  hymn:
+    - mende-privat-lectures
+  psalmody:
+    - psalm: PSALM_2
+      antiphon:
+        - Le serviteur n’est pas plus grand que son maître. Si l’on m’a persécuté, on vous persécutera, vous aussi.
+    - psalm: PSALM_10
+      antiphon:
+        - Le vrai berger donne sa vie pour ses brebis.
+    - psalm: PSALM_16
+      antiphon:
+        - Je n’adore pas d’idoles faites de main d’hommes, mais seulement le Dieu vivant, qui a fait le ciel et la terre.
+  verse: |-
+    V/ Venez, fils, écoutez-moi.
+    Je vous enseignerai la crainte du Seigneur.
+  biblicalReading:
+    - title: DE LA PREMIÈRE LETTRE DE SAINT PAUL APÔTRE AUX THESSALONICIENS
+      subtitle: L’annonce de l’Évangile aux nations
+      ref: 1 Th 1, 2-10 ; 2, 1-8
+      content: |-
+        Frères, à tout instant nous rendons grâce à Dieu à cause de vous tous, en faisant mention de vous dans nos prières. Sans cesse, nous nous souvenons que votre foi est active, que votre charité se donne de la peine, que votre espérance tient bon en notre Seigneur Jésus-Christ, en présence de Dieu notre père. Nous le savons, frères bien-aimés de Dieu, vous avez été choisis par lui. En effet, notre annonce de l’Évangile chez vous n’a pas été simple parole, mais puissance, action de l’Esprit-Saint, certitude absolue : vous savez comment nous nous sommes comportés chez vous pour votre bien.
+
+        Et vous, vous avez commencé à nous imiter, nous et le Seigneur, en accueillant la Parole au milieu de bien des épreuves avec la joie de l’Esprit-Saint. Ainsi vous êtes devenus un modèle pour tous les croyants. La nouvelle de votre foi en Dieu s’est si bien répandue partout que nous n’avons plus rien à en dire. En effet, quand les gens parlent de nous, ils racontent l’accueil que vous nous avez fait ; ils disent comment vous vous êtes convertis à Dieu en vous détournant des idoles, afin de servir le Dieu vivant et véritable, et afin d’attendre des cieux son Fils qu’il a ressuscité d’entre les morts, Jésus, qui nous délivre de la colère qui vient.
+
+        Frères, vous le savez bien vous-mêmes, notre venue chez vous n’a pas été inutile. Nous venions de souffrir et d’être insultés comme vous le savez ; nous avons cependant trouvé en Dieu l’assurance qu’il fallait pour vous annoncer, au prix de grandes luttes, l’Évangile de Dieu. Et quand nous vous exhortions, nous n’étions pas au service de doctrines fausses, nous n’avions pas de motifs impurs, nous n’agissions pas par ruse. En effet, pour nous confier l’Évangile, Dieu nous a mis à l’épreuve ; de même aujourd’hui, il continue de mettre notre cœur à l’épreuve si bien que nous parlons pour plaire non pas aux hommes, mais à Dieu.
+
+        Jamais, vous le savez, nous n’avons eu un mot de flatterie, jamais de motifs intéressés, Dieu en est témoin ; jamais nous n’avons recherché les honneurs, ni auprès de vous ni auprès des autres hommes. Au contraire, avec vous nous avons été pleins de douceur, comme une mère qui entoure de soins ses nourrissons.
+
+        Ayant pour vous une telle affection, nous voudrions vous donner non seulement l’Évangile de Dieu, mais tout ce que nous sommes, car vous nous êtes devenus très chers.
+      responsory: |-
+        V/ Libre à l’égard de tous, je me suis fait le serviteur de tous, afin d’en gagner le plus grand nombre possible.
+        R/ Je me suis fait tout à tous.
+
+        V/ Et tout cela, je le fais à cause de l’Évangile, pour bénéficier moi aussi du salut.
+        R/ Je me suis fait tout à tous.
+  patristicReading:
+    - title: EXTRAIT DES HOMÉLIES DE SAINT AUGUSTIN, ÉVÊQUE
+      subtitle: La mort a été vaincue par le Christ
+      content: |-
+        Vous avez entendu ce que le Seigneur a dit à ses disciples après la résurrection ; il les a envoyés prêcher l’Évangile et c’est ce qu’ils ont fait : l’Évangile a été annoncé, il est parvenu jusqu’à nous… C’est en peu de paroles que, parlant à ses disciples, il nous a prescrit ce que nous devons faire et ce que nous devons espérer. Il leur a dit, comme vous l’avez entendu : %Celui qui croira et sera baptisé sera sauvé% (Mc 16, 16). Il exige de nous la foi et nous offre le salut… Ranimez votre foi, que votre cœur se réveille ; rappelez-vous l’homme qui nous a séduits, rappelez-vous l’homme qui nous a rachetés. Le premier homme était-il fils de l’homme ? Non. Adam était homme, il n’était pas fils de l’homme. C’est pourquoi le Christ Seigneur ne cesse de se dire fils de l’homme, pour nous rappeler l’homme qui n’a pas été fils de l’homme, pour nous rappeler que nous avons reçu du premier homme la mort, du second la vie ; de l’un le péché, de l’autre la rémission des péchés, de celui-ci l’asservissement, de celui-là la liberté, du premier la condamnation, du second la délivrance…
+
+        Il est venu comme sauveur : il est mort et il a fait mourir la mort ; il a mis fin, en lui, à la mort qui nous faisait peur. Il l’a reçue et il l’a fait mourir. Où est la mort ? Cherche-la en Jésus-Christ ; elle n’y est plus. Elle y a été, mais c’est là qu’elle a été mise à mort. Ô vie, tu es la mort de la mort !
+
+        Ayez confiance : elle mourra aussi en vous. Ce qui a été commencé dans la tête s’accomplira dans les membres. En nous aussi la mort sera mise à mort. Quand ? À la fin du monde, à la résurrection des morts en laquelle nous croyons, sur laquelle nous n’avons pas de doute… %Il faut%, dit l’apôtre Paul, %que ce qui est périssable en nous devienne impérissable ; il faut que ce qui est mortel revête l’immortalité ; alors se réalisera la parole de l’Écriture : la mort a été engloutie dans la victoire.% (1 Cor. 15, 53-54)… Voilà la mort de la mort. Elle a été engloutie à tel point qu’elle n’apparaîtra plus. Qu’est-ce-à-dire qu’elle n’apparaîtra plus ? Elle n’existera plus ni au dedans ni au dehors. %La mort a été engloutie dans la victoire.% Que les vainqueurs se réjouissent, qu’ils se réjouissent en disant la suite des paroles de Paul : %Ô mort, où est ta victoire ? Ô mort, où est ton dard venimeux ?% Où donc ?… Est-ce que mon Seigneur ne l’a pas brisé ? Ô mort, quand tu t’en es prise à mon Seigneur, c’est alors que pour moi aussi tu as été mise à mort. Le voilà, le salut : %Celui qui croira et sera baptisé sera sauvé. Celui qui refusera de croire sera condamné.% Fuyez cette condamnation. Aimez le salut éternel. Espérez-le.
+      responsory: |-
+        V/ Privat a vaincu par le sang de l’Agneau et le témoignage de sa parole.
+        R/ Dépassant l’amour de lui-même, il est allé jusqu’à la mort.
+
+        V/ Voici maintenant le salut, la puissance et la royauté de notre Dieu et le pouvoir de son Christ.
+        R/ Dépassant l’amour de lui-même, il est allé jusqu’à la mort.
+morning:
+  hymn:
+    - mende-privat-laudes
+  psalmody:
+    - psalm: PSALM_62
+      antiphon:
+        - Dieu est témoin de mon attachement pour vous tous, dans la tendresse du Christ Jésus.
+    - psalm: OT_41
+      antiphon:
+        - Vous vous êtes convertis à Dieu en vous détournant des idoles, pour servir le Dieu vivant et véritable.
+    - psalm: PSALM_149
+      antiphon:
+        - Dans ma prière, je demande que votre amour vous fasse progresser de plus en plus.
+  reading:
+    biblicalReference: 2 Co 1, 5-6
+    content: |-
+      De même que nous avons largement part aux souffrances du Christ, de même, par le Christ, nous sommes largement réconfortés. Quand nous sommes dans la détresse, c’est pour que vous obteniez le réconfort et le salut ; quand nous sommes réconfortés, c’est encore pour que vous obteniez le réconfort et cela vous permet de supporter avec persévérance les mêmes souffrances que nous.
+  responsory: |-
+    R/ Pour ceux que Dieu a choisis, * je supporte tout.
+
+    V/ Afin qu’ils obtiennent eux aussi le salut.
+    * Je supporte tout.
+
+    Gloire au Père.
+    R/ Pour ceux que Dieu a choisis.
+  evangelicAntiphon:
+    common:
+      - |-
+        C’est comme mes enfants bien-aimés que je vous reprends. C’est moi qui, par l’annonce de l’Évangile, vous ai fait naître à la vie du Christ Jésus. Prenez-moi pour modèle ; mon modèle à moi, c’est le Christ.
+  intercession: *privat_praise
+middleOfDay:
+  tierce:
+    antiphon: Je souffre jusqu’à être enchaîné comme un malfaiteur. Mais on n’enchaîne pas la parole de Dieu.
+    reading:
+      biblicalReference: 2 Co 10, 4-5
+      content: |-
+        Non, les armes de notre combat ne sont pas d’origine humaine ; mais leur puissance vient de Dieu, pour la destruction des forteresses. Nous détruisons les raisonnements prétentieux et toute puissance hautaine qui se dresse contre la connaissance de Dieu. Nous faisons captive toute pensée pour l’amener à obéir au Christ.
+    responsory: |-
+      V/ Et moi, je vis pour le Seigneur
+      R/ Ma descendance le servira.
+  sexte:
+    antiphon: Je me suis battu, j’ai tenu jusqu’au bout de la course, je suis resté fidèle.
+    reading:
+      biblicalReference: Si 34, 16.19a
+      content: |-
+        Celui qui craint le Seigneur n’a peur de rien ; il ne tremble pas, car Dieu est son espérance. Les regards du Seigneur sont fixés sur ceux qui l’aiment.
+    responsory: |-
+      V/ Sur Dieu je prends appui ; plus rien ne me fait peur.
+      R/ Que peuvent sur moi des humains ?
+  none:
+    antiphon: Qui sème dans les larmes, moissonne dans la joie.
+    reading:
+      biblicalReference: Ph 2, 16b-18
+      content: |-
+        Je n’aurai pas couru pour rien ni peiné pour rien. Et si je dois verser mon sang pour l’ajouter au sacrifice que vous offrez à Dieu par votre foi, je m’en réjouis et je partage ma joie avec vous tous. Et vous-même, réjouissez-vous et partagez votre joie avec moi.
+    responsory: |-
+      V/ Il s’en vient, il s’en vient dans la joie
+      R/ Il rapporte les gerbes.
+vespers:
+  hymn:
+    - mende-privat-vepres-ii
+  psalmody:
+    - psalm: PSALM_114
+      antiphon:
+        - Je suis devenu ministre de l’Évangile par la grâce que Dieu m’a accordée, par la force de sa puissance.
+    - psalm: PSALM_115
+      antiphon:
+        - Je n’ai rien négligé pour vous annoncer le plan de Dieu tout entier.
+    - psalm: NT_9
+      antiphon:
+        - Et maintenant, je vous confie à Dieu et à son message de grâce, qui a le pouvoir de construire l’édifice et de faire participer les hommes à l’héritage de ceux qui ont été sanctifiés.
+  reading:
+    biblicalReference: 2 P 1, 10-11.15
+    content: |-
+      Frères, redoublez d’efforts pour confirmer l’appel et le choix dont vous avez bénéficié ; en agissant ainsi, vous ne risquez pas de tomber. C’est ainsi que vous sera généreusement accordée l’entrée dans le royaume éternel de notre Seigneur et sauveur Jésus-Christ. Mais, je veillerai soigneusement à ce qu’après mon départ vous ayez la possibilité, en toute occasion, de conserver le souvenir de ces enseignements.
+  responsory: |-
+    R/ C’est lui qui était dans l’assemblée avec nos pères.
+
+    V/ Il reçut les paroles de vie pour nous les donner.
+    * Dans l’assemblée avec nos pères.
+
+    Gloire au Père.
+    R/ C’est lui qui était dans l’assemblée avec nos pères.
+  evangelicAntiphon:
+    common:
+      - Notre annonce de l’Évangile chez vous n’a pas été simple parole, mais puissance, action de l’Esprit-Saint, certitude absolue.
+  intercession:
+    content: |-
+      Frères très chers, pour que le Christ notre Seigneur garde et conduise toujours son Église de Mende, prions-le en disant :
+
+      R/ Sois le pasteur de ton peuple, Seigneur.
+
+      Seigneur Jésus, tu as envoyé ton serviteur Privat pour annoncer l’Évangile à nos pères,
+      - bénis notre évêque N. pour qu’il transmette fidèlement ta parole de vérité.
+
+      Seigneur Jésus, tu as donné à saint Privat de se dépenser sans compter dans le champ du Père,
+      - envoie des ouvriers dans ta moisson.
+
+      Seigneur Jésus, tu as fait rayonner sur ton Église le courageux témoignage de saint Privat,
+      - fais que nous sachions toujours rendre compte de l’espérance qui est en nous.
+
+      Seigneur Jésus, tu as fait de saint Privat notre intercesseur auprès du Père,
+      - regarde avec amour nos villes, nos bourgs et nos campagnes et tous leurs habitants.
+
+      Seigneur Jésus, qui as élevé saint Privat à la gloire du ciel,
+      - donne aux pasteurs qui ont dirigé notre Église et à nos frères qui nous ont transmis la foi, de te chanter sans fin dans la maison du Père.
+
+      [rubric](Intentions libres)[/rubric]
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Ex 4, 30-31
+        content: |-
+          Saint Privat nous a transmis la Parole qu’il avait reçue du Seigneur. Devant tout le peuple, il a accompli des signes éclatants, et le peuple a cru à sa parole.
+    collect:
+      - |-
+        Seigneur notre Dieu, tu as fait briller la lumière de ton Évangile dans la vie et le martyre de saint Privat.
+
+        Accorde-nous, à sa prière et par ses mérites, une existence tout entière consacrée à ton service, de sorte que la foi reçue par sa prédication devienne agissante en nous et s’épanouisse en vie éternelle.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Jr 20, 7-9
+            headline: « Comme le prophète Jérémie, saint Privat a ressenti la violence de l’appel de Dieu »
+            content: |-
+              Seigneur, tu m’as séduit, et j’ai été séduit ;
+              >tu m’as saisi, et tu as réussi.
+              À longueur de journée je suis exposé à la raillerie,
+              >tout le monde se moque de moi.
+              Chaque fois que j’ai à dire la parole,
+              je dois crier, je dois proclamer :
+              >« Violence et dévastation ! »
+              À longueur de journée, la parole du Seigneur
+              >attire sur moi l’insulte et la moquerie.
+              Je me disais : « Je ne penserai plus à lui,
+              >je ne parlerai plus en son nom. »
+              Mais elle était comme un feu brûlant dans mon cœur,
+              >elle était enfermée dans mes os.
+              Je m’épuisais à la maîtriser,
+              >sans y réussir.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 21 (22), 23bc-24.26-28.32
+            chorus:
+              - content: |-
+                  Je proclame ton nom
+                  devant mes frères.
+            content: |-
+              Je proclame ton nom devant mes frères ;
+              je te loue en pleine assemblée :
+              vous qui l’adorez, louez le Seigneur :
+              vous tous, glorifiez-le, race de Jacob,
+              vous tous, redoutez-le, race d’Israël.
+
+              Tu seras ma louange dans la grande assemblée ;
+              je tiendrai mes promesses devant ceux qui t’adorent.
+              Les pauvres mangeront : ils seront rassasiés ;
+              ils loueront le Seigneur, ceux qui le cherchent :
+              « À vous, toujours, vie et bonheur ! »
+
+              La terre entière se souviendra
+              et reviendra vers le Seigneur,
+              chaque famille de nations
+              se prosternera devant lui :
+              on annoncera sa justice au peuple qui va naître :
+              « Voilà l’œuvre du Seigneur. »
+      - partType: READING_2
+        outsideSolemnity: omit
+        partContents:
+          - biblicalRef: 2 Co 12, 11c-15
+            headline: « Par l’entremise de saint Paul, saint Privat nous dit ce qu’a été son ministère, tout d’amour désintéressé et accrédité par les miracles »
+            content: |-
+              Frères, j’aurais dû plutôt être recommandé par vous ;
+              en effet, je n’ai été en rien inférieur à ces super-apôtres,
+              >quoique je ne sois rien.
+              Les signes auxquels on reconnaît l’apôtre
+              ont été mis en œuvre chez vous :
+              >toute cette persévérance,
+              >tant de signes, de prodiges, de miracles !
+              Que vous a-t-il manqué
+              >par rapport aux autres Églises,
+              sinon que moi, je ne vous ai pas été à charge ?
+              Pardonnez-moi cette injustice !
+              Me voici prêt à venir chez vous pour la troisième fois,
+              >et je ne vous serai pas à charge,
+              >car ce que je cherche, ce n’est pas vos biens,
+              >mais vous-mêmes.
+              En effet, ce ne sont pas les enfants
+              >qui doivent mettre de l’argent de côté pour leurs parents,
+              >mais les parents pour leurs enfants.
+              Et moi, je serai très heureux de dépenser
+              >et de me dépenser tout entier pour vous.
+              Si je vous aime davantage,
+              >faut-il qu’en retour je sois moins aimé ?
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Mc 16, 15-18
+            headline: « Les miracles accomplis par saint Privat montrent l’origine divine de son message »
+            acclamationAntiphon: |-
+              Parole du Seigneur :
+              Moi, je vous ai choisis du milieu du monde
+              afin que vous alliez, que vous portiez du fruit,
+              un fruit qui demeure.
+            acclamationAntiphonReference: Jn 15, 16
+            content: |-
+              Jésus ressuscité dit aux onze Apôtres :
+              « Allez dans le monde entier.
+              Proclamez l’Évangile à toute la création.
+              Celui qui croira et sera baptisé
+              sera sauvé ;
+              celui qui refusera de croire
+              sera condamné.
+              Voici les signes qui accompagneront ceux qui deviendront croyants :
+              en mon nom, ils expulseront les démons ;
+              ils parleront en langues nouvelles ;
+
+              ils prendront des serpents dans leurs mains
+              et, s’ils boivent un poison mortel,
+              il ne leur fera pas de mal ;
+              ils imposeront les mains aux malades,
+              et les malades s’en trouveront bien. »
+    offeringPrayer:
+      - |-
+        Que ton Esprit, Seigneur, bénisse nos offrandes, et qu’il nous garde fidèles à la vraie foi dont saint Privat fut le témoin par l’enseignement de sa parole et par l’effusion de son sang.
+        Par le Christ, notre Seigneur.
+    prefaceList:
+      - privatus_of_mende_bishop_and_martyr
+      - holy_martyrs_1
+      - holy_martyrs_2
+      - holy_pastors
+    communionAntiphon:
+      - biblicalReference: 2 Co 4, 11
+        content: |-
+          Nous sommes continuellement livrés à la mort à cause de Jésus, afin que la vie de Jésus, elle aussi, soit manifestée dans notre existence mortelle.
+    prayerAfterCommunion:
+      - |-
+        Par ce sacrement qui donne le salut, renouvelle ta miséricorde, Seigneur, pour ton peuple fidèle ; et tandis que nous célébrons (la fête de) saint Privat, augmente notre attachement à suivre tes commandements.
+        Par le Christ, notre Seigneur.

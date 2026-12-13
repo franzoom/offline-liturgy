@@ -1,0 +1,140 @@
+celebration:
+  title: Translation des reliques de saint Privat
+  subtitle: évêque et martyr
+  description: |-
+    Cette mémoire rappelle les déplacements et la redécouverte des reliques du patron du diocèse. Elles furent retrouvées à Mende en 1170, au temps de l’évêque Aldebert du Tournel.
+  commons:
+    - martyr
+  color: red
+
+oration:
+  - Seigneur notre Dieu, tu nous donnes comme protecteur ton martyr saint Privat. Réveille en nous cet amour qu’il annonce à tous ceux qui vénèrent sa tombe, et, à sa prière, préserve-nous de tout mal.
+readings:
+  patristicReading:
+    - title: EXTRAIT DES MORALES SUR JOB DU PAPE SAINT GRÉGOIRE LE GRAND
+      subtitle: La prière des martyrs
+      content: |-
+        Autre est la manière dont Dieu parle aux âmes des saints, autre celle dont ceux-ci s’adressent à lui. Aussi est-il dit… dans l’Apocalypse de S. Jean : « Je vis sous l’autel, les âmes de ceux qui avaient été immolés pour la parole de Dieu et pour le témoignage qu’ils avaient eu à rendre. Et ils criaient d’une voix forte en disant : Jusques à quand, ô Maître saint et véritable, tarderez-vous à faire justice et à venger notre sang sur ceux qui habitent la terre ? » Et le texte poursuit : « Alors une robe blanche fut donnée à chacun d’eux et il leur dit de se tenir en repos quelques temps encore, jusqu’à ce que fût complété le nombre de leurs compagnons et de leurs frères » (Ap. 6, 9-11). Qu’est-ce pour les âmes, que réclamer vengeance, sinon désirer le jugement dernier et la résurrection des morts ? Leur grand cri, c’est leur grand désir. L’âme frappe les oreilles de l’Esprit infini, d’une voix d’autant plus forte, qu’un plus grand désir de Lui, la remplit davantage. Le langage des âmes, c’est leur désir. Si le désir n’était une sorte de langage, le prophète n’aurait pas dit : « Votre oreille a entendu le désir de leur cœur (Ps 9, 17). »
+
+        Mais tandis qu’ordinairement l’esprit qui demande, se porte dans un autre sens que celui à qui il s’adresse, les âmes des saints adhèrent à Dieu du plus profond de leur cœur, et, dans cette adhésion, trouvent leur repos. Comment alors peut-on dire qu’elles réclament, elles, dont on sait que la volonté s’accorde parfaitement avec celle de Dieu ? Comment peut-on dire qu’elles réclament, elles qui certainement n’ignorent ni la volonté de Dieu, ni ce qui doit arriver ? En fait, se reposant en lui, on dit qu’elles lui font une demande, non qu’elles puissent désirer rien qui ne soit conforme à sa volonté qu’elles connaissent ; mais, plus ardemment elles lui sont unies en esprit, plus aussi, il les incite à le prier d’accomplir ce qu’elles savent être dans ses desseins. Elles boivent de lui le breuvage dont lui-même leur inspire la soif ; et d’une manière encore incompréhensible pour nous, elles se trouvent rassasiées, en les prévoyant, des grâces dont justement la prière les affame. Elles s’écarteraient de la volonté de leur Créateur, si elles ne demandaient l’accomplissement des volontés qu’elles voient en Lui ; elles lui seraient moins étroitement unies, si elles pressaient de désirs moins ardents Celui qui veut donner. Aussi Dieu leur répondit-il « Tenez-vous en repos quelque temps encore jusqu’à ce que soit complété le nombre de vos compagnons et de vos frères ». Dire à des âmes pleines d’attente : « Tenez-vous en repos quelques temps encore » c’est déjà, parmi l’ardeur de leur désir, leur faire goûter les prémices d’une apaisante consolation. La voix des âmes n’est autre chose que leur amoureux désir ; et la réponse de Dieu consiste à leur donner, au sein de leurs désirs, la ferme certitude qu’elles seront exaucées. Répondre qu’il faut attendre la réunion des frères, c’est verser dans ces âmes l’acceptation patiente du retard ; pour que, tout en aspirant à la résurrection des corps, elles trouvent cependant du plaisir à voir s’accroître le nombre de leurs frères.
+      responsory: |-
+        V/ La vie de Privat est dans la main de Dieu ; aucun tourment n’a de prise sur lui. Celui qui ne réfléchit pas s’est imaginé qu’il était mort ; son départ de ce monde a passé pour un malheur.
+        R/ * Quand il nous a quittés, on le croyait anéanti, alors qu’il est dans la paix.
+
+        V/ Vous saurez que je suis le Seigneur quand j’ouvrirai vos tombeaux et vous en ferai sortir.
+        R/ * Quand il nous a quittés, on le croyait anéanti, alors qu’il est dans la paix.
+morning:
+  evangelicAntiphon:
+    common:
+      - Que ses ossements refleurissent dans la tombe. Jusque dans la mort son corps manifeste son pouvoir de prophète. Pendant sa vie, il a fait des prodiges et après sa mort des œuvres merveilleuses.
+vespers:
+  evangelicAntiphon:
+    common:
+      - Son corps a été enseveli dans la paix et son nom reste vivant pour toutes les générations.
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Ps 34, 10-11
+        content: |-
+          Tous mes os diront, Seigneur : « Qui est comme toi, pour libérer le faible du puissant qui l’écrase, le pauvre, de ceux qui le dépouillent ? »
+    collect:
+      - |-
+        Seigneur notre Dieu, tu nous donnes comme protecteur ton martyr saint Privat. Réveille en nous cet amour qu’il annonce à tous ceux qui vénèrent sa tombe et à sa prière, préserve-nous de tout mal.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Sg 3, 1-9
+            headline: « Les justes sont en paix, dans la main du Seigneur »
+            content: |-
+              Les âmes des justes sont dans la main de Dieu ;
+              >aucun tourment n’a de prise sur eux.
+              Aux yeux de l’insensé, ils ont paru mourir ;
+              leur départ est compris comme un malheur,
+              >et leur éloignement, comme une fin :
+              mais ils sont dans la paix.
+              Au regard des hommes, ils ont subi un châtiment,
+              >mais l’espérance de l’immortalité les comblait.
+              Après de faibles peines,
+              >de grands bienfaits les attendent,
+              car Dieu les a mis à l’épreuve
+              >et trouvés dignes de lui.
+              Comme l’or au creuset, il les a éprouvés ;
+              >comme une offrande parfaite, il les accueille.
+              Au temps de sa visite, ils resplendiront :
+              >comme l’étincelle qui court sur la paille, ils avancent.
+              Ils jugeront les nations, ils auront pouvoir sur les peuples,
+              >et le Seigneur régnera sur eux pour les siècles.
+              Qui met en lui sa foi comprendra la vérité ;
+              >ceux qui sont fidèles resteront, dans l’amour, près de lui.
+              Pour ses amis, grâce et miséricorde :
+              >il visitera ses élus.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 125 (126), 1-2ab.2cd-3.4-5.6
+            chorus:
+              - content: |-
+                  Ceux qui sèment dans les larmes
+                  moissonnent en chantant.
+            content: |-
+              Quand le Seigneur ramenait nos captifs,
+              nous étions en rêve !
+              Les rires jaillissaient de nos lèvres,
+              nous poussions des cris de joie !
+
+              Et l’on disait dans les autres nations :
+              « Merveilles que fit pour eux le Seigneur ! »
+              Merveilles que fit pour nous le Seigneur,
+              nous étions en pleine fête !
+
+              Ramène, Seigneur, nos captifs
+              comme torrents au désert.
+              Celui qui a semé dans les larmes
+              moissonnera dans la joie.
+
+              Il s’en va, il s’en va en pleurant,
+              il jette la semence ;
+              il s’en vient, il s’en vient dans la joie,
+              il rapporte les gerbes.
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Lc 9, 23-26
+            headline: « Prendre sa croix pour marcher à la suite de Jésus »
+            acclamationAntiphon: |-
+              Heureux êtes-vous, si vous êtes outragés pour le nom de Jésus-Christ :
+              l’Esprit de Dieu repose sur vous.
+            content: |-
+              En ce temps-là,
+              Jésus disait à tous :
+              >« Celui qui veut marcher à ma suite,
+              >qu’il renonce à lui-même,
+              >qu’il prenne sa croix chaque jour
+              >et qu’il me suive.
+              Car celui qui veut sauver sa vie
+              >la perdra ;
+              >mais celui qui perdra sa vie à cause de moi
+              >la sauvera.
+              Quel avantage un homme aura-t-il
+              >à gagner le monde entier,
+              >s’il se perd ou se ruine lui-même ?
+              Celui qui a honte de moi et de mes paroles,
+              >le Fils de l’homme aura honte de lui,
+              >quand il viendra dans la gloire,
+              >la sienne, celle du Père et des saints anges. »
+    offeringPrayer:
+      - |-
+        Reçois nos offrandes, Seigneur, et affermis-nous par la puissance de ce sacrifice. Tes saints martyrs y ont refait leurs forces pour supporter la haine des hommes, quand ils étaient pourchassés et mis à mort à cause de ton Fils, Jésus-Christ, notre Seigneur.
+        Lui qui vit et règne pour les siècles des siècles.
+    prefaceList:
+      - privatus_of_mende_bishop_and_martyr
+      - holy_martyrs_1
+      - holy_martyrs_2
+    communionAntiphon:
+      - biblicalReference: Ph 3, 20-21
+        content: |-
+          Nous attendons notre Sauveur, le Seigneur Jésus-Christ, lui qui transformera nos pauvres corps à l’image de son corps glorieux.
+    prayerAfterCommunion:
+      - |-
+        Par ce repas eucharistique, Seigneur, nous célébrons le triomphe du martyr saint Privat. Fais qu’en mangeant ce pain de vie, nous obtenions la victoire et qu’une fois victorieux nous mangions, dans le ciel, les fruits de l’arbre de vie.
+        Par le Christ, notre Seigneur.

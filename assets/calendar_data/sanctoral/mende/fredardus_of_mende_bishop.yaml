@@ -1,0 +1,176 @@
+celebration:
+  title: Saint Frézal
+  subtitle: évêque de Mende
+  description: |-
+    %Solennité là où il est patron ou titulaire.%
+
+    La tradition diocésaine place son épiscopat à l’époque carolingienne. Il est notamment vénéré à La Canourgue, où une chapelle conserve son tombeau.
+  commons:
+    - pastors_bishop
+  color: white
+
+oration:
+  - Seigneur notre Dieu, tu prends plaisir à nous voir invoquer les saints. Abaisse ton regard sur nous, qui célébrons saint Frézal, et fais-nous bénéficier encore de la protection qu’il a accordée à nos pères.
+readings:
+  patristicReading:
+    - title: DES HOMÉLIES DE SAINT CÉSAIRE D’ARLES, ÉVÊQUE
+      subtitle: Pensons au salut de notre âme
+      content: |-
+        Votre foi et votre dévotion, frères très chers, nous ont causé une grande joie. En effet, plus nous vous voyons empressés à venir à l’église, plus nous exultons d’une grande allégresse et rendons grâce à Dieu, qui daigne posséder votre cœur, au point que votre conduite fait naître en nous une grande joie. Mais, je vous en prie, ce que vous manifestez extérieurement, soyez-y fidèles dans votre cœur…
+
+        Assurément, nous nourrissons le corps ; que nous le voulions ou non, dans peu d’années, les vers le dévoreront dans le sépulcre ; mais l’âme, que nous regardons de haut et que nous méprisons, est présentée au ciel à Dieu et aux anges ; alors apparaîtra sa véritable ignominie, si elle s’est salie par la débauche et l’avarice. Et c’est pourquoi, je vous en prie, frères, pensons autant que nous le pouvons, au salut de notre âme… Quand vous vous réunissez à l’église, que chacun présente ce qu’il peut pour le distribuer aux pauvres ; accueillez les voyageurs dans vos maisons avec une grande bonté ; dépensez pour eux ce que vous pouvez, lavez-leur les pieds. Avant tout, visitez les malades ; ceux qui sont en désaccord, essayez de toutes vos forces de les ramener à la concorde, afin qu’au jour du Jugement cette parole désirable vous soit adressée : « J’ai eu faim et vous m’avez donné à manger… » (Mt 25, 35). Que personne ne conserve dans son cœur de la haine, contre son prochain, mais de l’amour ; car celui qui a de la haine, même contre un seul homme, ne pourra être sans inquiétude devant Dieu. Dieu n’entend pas sa prière, aussi longtemps qu’il conserve de la colère dans son cœur…
+
+        Je vous exhorte de nouveau à détruire tous les sanctuaires païens, où que vous en trouviez. Ne rendez pas de culte aux arbres ; ne priez pas auprès des fontaines. Fuyez les enchanteurs comme poison du diable. Les phylactères diaboliques, les grimoires, l’ambre et les herbes, ne les suspendez ni sur vous, ni sur les vôtres, car celui qui aura commis cette mauvaise action, qu’il ne doute pas d’avoir commis un sacrilège…
+
+        Voyez, frères, que nous nous écrions : voici que Dieu nous entend ainsi que les anges : ne méprisez pas le héraut, si vous voulez échapper au juge. Autant qu’il dépend de nous, nous vous avertissons. Daigne le Seigneur, dans sa puissance, en pénétrer votre cœur.
+      responsory: |-
+        Garde-moi, mon Dieu : j’ai fait de toi mon refuge.
+        J’ai dit au Seigneur : Tu es mon Dieu, je n’ai pas d’autre bonheur que toi.
+
+        Toutes les idoles du pays, ces dieux que j’aimais ne cessent d’étendre leurs ravages et on se rue à leur suite.
+
+        Je n’irai pas leur offrir le sang des sacrifices, leur nom ne viendra pas sur mes lèvres.
+
+        R/ Tu es mon Dieu, je n’ai pas d’autre bonheur que toi.
+
+mass:
+  - massType: DAY_MASS
+    note: Là où il n’y a pas de solennité, on prend au choix l’une des deux lectures proposées avant le psaume.
+    entranceAntiphon:
+      - biblicalReference: Ps 91, 13-14
+        content: |-
+          Le juste grandira comme un palmier,
+          il poussera comme un cèdre du Liban ;
+          transplanté dans les parvis du Seigneur
+          il grandira dans la maison de notre Dieu.
+    collect:
+      - |-
+        Seigneur notre Dieu, tu prends plaisir à nous voir invoquer les saints. Abaisse ton regard sur nous, qui célébrons saint Frézal, et fais-nous bénéficier encore de la protection qu’il a accordée à nos pères.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Dt 6, 3-9
+            headline: « L’amour pour Dieu, au cœur de la vie de son peuple »
+            content: |-
+              Moïse disait au peuple :
+              « Israël, tu écouteras,
+              >tu veilleras à mettre en pratique
+              ce qui t’apportera bonheur et fécondité,
+              >dans un pays ruisselant de lait et de miel,
+              comme te l’a dit le Seigneur, le Dieu de tes pères.
+              Écoute, Israël :
+              >le Seigneur notre Dieu est l’Unique.
+              Tu aimeras le Seigneur ton Dieu de tout ton cœur,
+              >de toute ton âme et de toute ta force.
+              Ces paroles que je te donne aujourd’hui
+              >resteront dans ton cœur.
+              Tu les rediras à tes fils,
+              >tu les répéteras sans cesse,
+              >à la maison ou en voyage,
+              >que tu sois couché ou que tu sois levé ;
+              tu les attacheras à ton poignet comme un signe,
+              >elles seront un bandeau sur ton front,
+              tu les inscriras à l’entrée de ta maison
+              >et aux portes de ta ville. »
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 111 (112), 1-2.3-4.5-6.7-8.9
+            chorus:
+              - content: |-
+                  Heureux l’homme qui adore le Seigneur
+            content: |-
+              Heureux l’homme qui adore le Seigneur
+              et s’attache à tout ce qu’il commande ;
+              sa lignée sera puissante sur la terre,
+              la race des justes est bénie.
+
+              Les richesses affluent dans sa maison :
+              sa justice ne cesse d’agir ;
+              lumière pour les justes, il se lève dans les ténèbres,
+              compatissant, loyal et généreux.
+
+              L’homme de bien compatit et partage,
+              il mène honnêtement ses affaires :
+              jamais cet homme-là ne tombera,
+              jamais on n’oubliera le juste.
+
+              Il ne craint pas les rumeurs perfides ;
+              confiant, il s’appuie sur le Seigneur ;
+              plein d’assurance, il ne craint rien :
+              il finira par démasquer ses adversaires.
+
+              À pleine main il donne au pauvre ;
+              sa justice ne cesse d’agir :
+              il voit monter sa gloire et son prestige.
+      - partType: READING_2
+        outsideSolemnity: firstReadingChoice
+        partContents:
+          - biblicalRef: Col 3, 12-17
+            headline: « Tout faire comme le Christ et en son nom dans l’action de grâce »
+            content: |-
+              Frères,
+              puisque vous avez été choisis par Dieu,
+              >que vous êtes sanctifiés, aimés par lui,
+              revêtez-vous de tendresse et de compassion,
+              >de bonté, d’humilité, de douceur et de patience.
+              Supportez-vous les uns les autres,
+              et pardonnez-vous mutuellement
+              >si vous avez des reproches à vous faire.
+              Le Seigneur vous a pardonné :
+              >faites de même.
+              Par-dessus tout cela, ayez l’amour,
+              >qui est le lien le plus parfait.
+              Et que, dans vos cœurs, règne la paix du Christ
+              >à laquelle vous avez été appelés,
+              >vous qui formez un seul corps.
+              Vivez dans l’action de grâce.
+              Que la parole du Christ habite en vous
+              >dans toute sa richesse ;
+              instruisez-vous et reprenez-vous les uns les autres
+              >en toute sagesse ;
+              >par des psaumes, des hymnes et des chants inspirés,
+              chantez à Dieu, dans vos cœurs, votre reconnaissance.
+              Et tout ce que vous dites, tout ce que vous faites,
+              que ce soit toujours au nom du Seigneur Jésus,
+              en offrant par lui votre action de grâce à Dieu le Père.
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Mt 5, 13-16
+            headline: '« Discours sur la montagne : le sel de la terre et la lumière du monde »'
+            acclamationAntiphon: |-
+              Brille votre lumière aux yeux des hommes !
+              Devant le bien que vous accomplirez,
+              ils rendront gloire à Dieu votre Père.
+            content: |-
+              En ce temps-là,
+              Jésus disait à ses disciples :
+              >« Vous êtes le sel de la terre.
+              Mais si le sel devient fade,
+              >comment lui rendre de la saveur ?
+              Il ne vaut plus rien :
+              >on le jette dehors et il est piétiné par les gens.
+              Vous êtes la lumière du monde.
+              Une ville située sur une montagne
+              >ne peut être cachée.
+              Et l’on n’allume pas une lampe
+              >pour la mettre sous le boisseau ;
+              >on la met sur le lampadaire,
+              >et elle brille pour tous ceux qui sont dans la maison.
+              De même, que votre lumière brille devant les hommes :
+              >alors, voyant ce que vous faites de bien,
+              >ils rendront gloire à votre Père qui est aux cieux. »
+    offeringPrayer:
+      - |-
+        Dieu tout-puissant, nous t’apportons nos présents tandis que nous célébrons saint Frézal. Fais que nous trouvions ta faveur en les offrant et la vie en les recevant.
+        Par le Christ, notre Seigneur.
+    prefaceList:
+      - fredardus_of_mende_bishop
+    communionAntiphon:
+      - biblicalReference: Ps 22, 5
+        content: |-
+          Devant moi tu apprêtes une table, et ma coupe déborde.
+    prayerAfterCommunion:
+      - |-
+        Dieu de miséricorde, sois attentif aux prières que nous t’adressons en ce jour où nous célébrons saint Frézal : nous qui avons mangé le pain de vie, fais-nous vivre de telle manière que tu nous trouves éveillés quand tu viendras frapper à notre porte.
+        Par le Christ, notre Seigneur.

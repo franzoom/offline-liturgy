@@ -2,6 +2,11 @@ import 'package:yaml/yaml.dart';
 import 'calendar_class.dart';
 import '../tools/date_tools.dart';
 
+/// Location names are display labels; the YAML files write "diocèse de …" in
+/// lower case.
+String _capitalizeFirst(String text) =>
+    text.isEmpty ? text : text[0].toUpperCase() + text.substring(1);
+
 enum LocationGeography {
   continent,
   country,
@@ -169,7 +174,7 @@ class Location {
       language: doc['language'] as String,
       geography: LocationGeography.fromString(doc['geography'] as String),
       parent: doc['parent'] as String?,
-      frenchName: doc['frenchName'] as String,
+      frenchName: _capitalizeFirst(doc['frenchName'] as String),
       frenchLocative: doc['frenchLocative'] as String? ?? '',
       epiphanyDate: doc['epiphanyDate'] as String?,
       ascensionDate: doc['ascensionDate'] as String?,

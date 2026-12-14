@@ -29,7 +29,7 @@ void main() {
     'diocesan rank stays distinct from a local feast or solemnity',
     () async {
       expect(
-        day(1, 14)[10],
+        day(1, 14)[11],
         contains('mende/firmin_and_the_holy_bishops_of_mende'),
       );
       expect(day(6, 16)[12], contains('mende/ilpidius_of_brioude_martyr'));
@@ -52,7 +52,7 @@ void main() {
 
   test('Saint Louvent has one Mende celebration, on October 21', () {
     const louvent = 'mende/louvent_of_saint_privat_martyr';
-    expect(day(10, 21)[10], contains(louvent));
+    expect(day(10, 21)[11], contains(louvent));
     expect(
       day(10, 22).values.expand((values) => values),
       isNot(contains(louvent)),

@@ -12,7 +12,7 @@ feasts:
   ivo_of_kermartin_priest:
     month: 5
     day: 19
-    precedence: 10
+    precedence: 11
   hyacinth_cormier_priest:
     month: 5
     day: 21
@@ -20,19 +20,19 @@ feasts:
   germanus_of_auxerre_bishop:
     month: 7
     day: 28
-    precedence: 10
+    precedence: 11
   lupus_of_sens_bishop:
     month: 9
     day: 1
-    precedence: 10
+    precedence: 11
   martyrs_of_september:
     month: 9
     day: 2
-    precedence: 10
+    precedence: 11
   evurtius_of_orleans_bishop:
     month: 9
     day: 7
-    precedence: 10
+    precedence: 11
   paul_of_the_cross_priest:
     month: 10
     day: 20
@@ -48,7 +48,7 @@ feasts:
   maximin_and_saint_euspicius_abbots:
     month: 12
     day: 15
-    precedence: 10
+    precedence: 11
 
 move:
   # Feast proper to Orleans: elevated [F] and moved to May 8 (liberation of Orleans)
@@ -60,4 +60,4 @@ move:
   elizabeth_of_hungary_religious:
     month: 11
     day: 19
-    precedence: 10
+    precedence: 11

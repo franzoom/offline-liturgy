@@ -8,7 +8,7 @@ feasts:
   odilo_of_cluny_abbot:
     month: 1
     day: 4
-    precedence: 10
+    precedence: 11
   robert_of_molesmes_abbot:
     month: 4
     day: 24
@@ -40,7 +40,7 @@ feasts:
   our_lady_of_olives:
     month: 8
     day: 22
-    precedence: 10
+    precedence: 11
   sidonius_apollinaris_and_saint_bonnet_bishops:
     month: 8
     day: 23
@@ -64,7 +64,7 @@ feasts:
   gerald_of_aurillac:
     month: 10
     day: 13
-    precedence: 10
+    precedence: 11
   agnes_of_jesus_religious:
     month: 10
     day: 19
@@ -72,7 +72,7 @@ feasts:
   austremonius_of_auvergne_bishop:
     month: 11
     day: 8
-    precedence: 10
+    precedence: 11
   adeltrude_of_aurillac:
     month: 11
     day: 14
@@ -86,9 +86,9 @@ move:
   justin_martyr:
     month: 6
     day: 2
-    precedence: 10
+    precedence: 11
   # Moved from 07/12 to 09/12 to avoid conflict with a proper feast
   ambrose_of_milan_bishop:
     month: 12
     day: 9
-    precedence: 10
+    precedence: 11

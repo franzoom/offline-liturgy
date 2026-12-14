@@ -16,7 +16,7 @@ feasts:
   theodore_of_marseille_bishop:
     month: 2
     day: 3
-    precedence: 10
+    precedence: 11
   marie_de_jesus_deluil_martiny_virgin:
     month: 2
     day: 27
@@ -32,7 +32,7 @@ feasts:
   eugene_de_mazenod_bishop:
     month: 5
     day: 21
-    precedence: 10
+    precedence: 11
   eutropius_of_orange_bishop:
     month: 5
     day: 27
@@ -40,7 +40,7 @@ feasts:
   victor_of_marseille_martyr:
     month: 7
     day: 21
-    precedence: 10
+    precedence: 11
   john_cassian_abbot:
     month: 7
     day: 24
@@ -52,7 +52,7 @@ feasts:
   isarn_of_marseille_abbot:
     month: 9
     day: 24
-    precedence: 10
+    precedence: 11
   elzear_of_sabran_and_blessed_delphine_of_glandeves_spouses:
     month: 9
     day: 26
@@ -60,7 +60,7 @@ feasts:
   eusebia_virgin:
     month: 9
     day: 28
-    precedence: 10
+    precedence: 11
   cyprian_of_toulon_bishop:
     month: 10
     day: 3
@@ -72,15 +72,15 @@ feasts:
   mauront_of_marseille_bishop:
     month: 10
     day: 21
-    precedence: 10
+    precedence: 11
   urban_v_pope:
     month: 11
     day: 6
-    precedence: 10
+    precedence: 11
 
 move:
   # Moved from 17/10 to 20/10 to avoid conflict with a proper feast
   ignatius_of_antioch_bishop:
     month: 10
     day: 20
-    precedence: 10
+    precedence: 11

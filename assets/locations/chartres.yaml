@@ -28,7 +28,7 @@ feasts:
   joan_of_france_religious:
     month: 2
     day: 4
-    precedence: 10
+    precedence: 11
   bernard_of_thiron_abbot:
     month: 4
     day: 14
@@ -36,7 +36,7 @@ feasts:
   francois_de_montmorency_laval_bishop:
     month: 5
     day: 6
-    precedence: 10
+    precedence: 11
   eman_of_chartres_martyr:
     month: 5
     day: 16
@@ -44,7 +44,7 @@ feasts:
   ivo_of_chartres_bishop:
     month: 5
     day: 20
-    precedence: 10
+    precedence: 11
   mary_of_clopas_and_saint_mary_salome:
     month: 5
     day: 22
@@ -72,7 +72,7 @@ feasts:
   louis_ix_of_france:
     month: 8
     day: 25
-    precedence: 10
+    precedence: 11
   martyrs_of_september:
     month: 9
     day: 2
@@ -84,11 +84,11 @@ feasts:
   fulbert_of_chartres_bishop:
     month: 9
     day: 7
-    precedence: 10
+    precedence: 11
   leobinus_of_chartres_bishop:
     month: 9
     day: 17
-    precedence: 10
+    precedence: 11
   solen_of_chartres_bishop:
     month: 9
     day: 25
@@ -108,11 +108,11 @@ feasts:
   all_saints_of_the_diocese:
     month: 11
     day: 8
-    precedence: 10
+    precedence: 11
 
 move:
   # Moved from 17/10 to 20/10 to avoid conflict with a proper feast
   ignatius_of_antioch_bishop:
     month: 10
     day: 20
-    precedence: 10
+    precedence: 11

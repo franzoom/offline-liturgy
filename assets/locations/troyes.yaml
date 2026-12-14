@@ -11,7 +11,7 @@ feasts:
   potentien_bishop_and_serotin_deacon_martyrs:
     month: 1
     day: 4
-    precedence: 10
+    precedence: 11
   frobert_abbot:
     month: 1
     day: 8
@@ -57,7 +57,7 @@ feasts:
   prudence_of_troyes_bishop:
     month: 5
     day: 6
-    precedence: 10
+    precedence: 11
   mathie_helene_exuperance_syre_and_evronie_virgins:
     month: 5
     day: 7
@@ -81,7 +81,7 @@ feasts:
   holy_bishops_of_troyes:
     month: 7
     day: 6
-    precedence: 10
+    precedence: 11
   # Fête in the diocese (solennité only at the cathedral itself) — tout au
   # Commun, no proper text of its own.
   dedication_of_the_cathedral_of_troyes:
@@ -126,7 +126,7 @@ feasts:
   claude_eustache_louis_joseph_and_pierre_nicolas_martyrs:
     month: 9
     day: 2
-    precedence: 10
+    precedence: 11
   mesmin_deacon_and_companions_martyrs:
     month: 9
     day: 7
@@ -146,7 +146,7 @@ feasts:
   our_lady_of_the_holy_hope:
     month: 10
     day: 23
-    precedence: 10
+    precedence: 11
   # dedication_of_consecrated_churches (25 October) is already inherited
   # from france.yaml, same date — no entry needed here.
   # Date conflict in the source itself: the calendar's narrative pages and
@@ -155,14 +155,14 @@ feasts:
   relics_of_the_diocese_of_troyes:
     month: 11
     day: 6
-    precedence: 10
+    precedence: 11
   # Date conflict: the calendar's narrative page says 8 November, the
   # alphabetical table says 7. Kept at 8 (the narrative page). No Mass
   # text found for this entry (printed page 49 is missing from the scan).
   all_saints_of_the_diocese_of_troyes:
     month: 11
     day: 8
-    precedence: 10
+    precedence: 11
 
 move:
   # The Congregation fixed Saint Martha's feast at 27 July for this
@@ -170,4 +170,4 @@ move:
   martha_of_bethany_mary_of_bethany_and_lazarus_of_bethany:
     month: 7
     day: 27
-    precedence: 10
+    precedence: 11

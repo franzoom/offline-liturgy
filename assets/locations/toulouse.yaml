@@ -5,7 +5,6 @@ frenchName: archidiocèse de Toulouse
 frenchLocative: dans l’archidiocèse de Toulouse
 
 feasts:
-  # texte au Missel romain
   thomas_aquinas_priest:
     month: 1
     day: 28
@@ -13,6 +12,10 @@ feasts:
   peter_nolasco_religious:
     month: 1
     day: 30
+    precedence: 11
+  bernadette_soubirous_virgin:
+    month: 2
+    day: 18
     precedence: 11
   erembert_of_toulouse_bishop:
     month: 5
@@ -57,11 +60,11 @@ feasts:
   urban_ii_pope:
     month: 7
     day: 28
-    precedence: 11
+    precedence: 12
   louis_of_toulouse_bishop:
     month: 8
     day: 19
-    precedence: 12
+    precedence: 11
   # dédicace de la cathédrale Saint-Étienne : texte au Missel romain
   anniversary_of_the_dedication_of_the_cathedral:
     month: 8

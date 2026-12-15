@@ -10,56 +10,180 @@ celebration:
   color: white
 
 oration:
-- Dieu qui as fait de saint Thomas d’Aquin un modèle admirable par sa recherche d’une vie sainte et son amour de la science sacrée, accorde-nous de comprendre ses enseignements et de suivre ses exemples.
+  - |-
+    Dieu qui as fait de saint Thomas d’Aquin un modèle admirable par sa recherche d’une vie sainte et son amour de la science sacrée, accorde-nous de comprendre ses enseignements et de suivre ses exemples.
+
+invitatory:
+  antiphon: Jésus-Christ, Sagesse éternelle du Père, louange à toi.
 
 readings:
+  hymn:
+    - toulouse-thomas-ouvre-nos-sens
+  psalmody:
+    - psalm: PSALM_1
+      antiphon: Seigneur, tout mon désir est devant toi, et rien de ma plainte ne t’échappe.
+    - psalm: PSALM_20
+      antiphon: 'Puisque tu as demandé la Sagesse, j’exauce ta prière : je te donne un cœur intelligent et sage, parole du Seigneur.'
+    - psalm: PSALM_91
+      antiphon: Ce que nous avons contemplé du Verbe de Vie, nous vous l’annonçons, pour que vous aussi vous soyez en communion avec nous.
+  verse: |-
+    V/ En toi est la source de vie.
+    R/ Par ta lumière nous voyons la lumière.
+  biblicalReading:
+    - title: DU LIVRE DE SIRAC LE SAGE
+      ref: Si 39, 1-14
+      content: |-
+        Le sage s’applique à réfléchir sur la loi du Très-Haut, il étudie la sagesse de tous les anciens et consacre ses loisirs aux prophéties. Il conserve les récits des hommes renommés et pénètre dans les détours des paraboles. Il étudie le sens caché des proverbes, il passe sa vie parmi les énigmes des paraboles.
+
+        Chez les grands, il assure un service et il se fait voir parmi les chefs. Il voyage dans le pays des nations étrangères, car il sait d’expérience ce qui est bien et mal chez les hommes.
+
+        Il applique son cœur à aller de bon matin auprès du Seigneur qui l’a créé et, en présence du Très-Haut, il prie. Il ouvre sa bouche pour prier et, pour ses péchés, il supplie.
+
+        Si le Seigneur Grand le veut, il sera rempli de l’esprit d’intelligence, il fera pleuvoir les paroles de sagesse et dans la prière il louera le Seigneur. Il possédera la rectitude du jugement et de la science et il réfléchira sur les secrets de Dieu. Il fera briller l’instruction qu’on lui a donnée et dans la loi de l’alliance du Seigneur il mettra son orgueil.
+
+        Beaucoup loueront son intelligence et jamais elle ne sera effacée de leur mémoire. Son souvenir ne disparaîtra pas et son nom vivra de génération en génération. Des nations parleront de sa sagesse, l’assemblée proclamera sa louange.
+      responsory: |-
+        R/ Du trône de ta gloire, Seigneur, envoie la Sagesse, pour qu’elle m’assiste et prenne part à mes travaux,
+        * Et que je sache en tout temps ce qui te plaît.
+
+        V/ Donne-la moi, Seigneur, cette Sagesse qui siège auprès de toi.
+        * Et que je sache en tout temps ce qui te plaît.
   patristicReading:
-  - title: CONFÉRENCE DE SAINT THOMAS D’AQUIN À SES ÉTUDIANTS SUR LE CREDO
-    content: |-
-      Quelle nécessité y avait-il à ce que le Fils de Dieu souffrît pour nous ? Une grande nécessité, que l’on peut résumer en deux points : nécessité de remède à l’égard de nos péchés, nécessité d’exemple pour notre conduite.
-      Pour ce qui est du remède contre tous les maux que nous inflige le péché, nous trouvons un remède grâce à la passion du Christ. ~
-      Mais son utilité n’est pas moindre à l’égard de l’exemple. Car la passion du Christ nous fournit un modèle valable pour toute notre vie. En effet, celui qui veut mener la vie parfaite n’a rien d’autre à faire qu’à mépriser ce que le Christ a méprisé sur la croix et à désirer ce que le Christ a désiré. Car aucun exemple de vertu n’est absent de la croix.
-      Si tu cherches un exemple de charité : %Il n’y a pas de plus grand amour que de donner sa vie pour ses amis%. C’est ce que le Christ a fait sur la croix. Et par conséquent, s’il a donné sa vie pour nous, il ne doit pas être trop dur de supporter n’importe quel mal pour lui. ~
-      Si tu cherches la patience, c’est sur la croix qu’on la trouve au maximum. En effet la patience est grande pour deux motifs : ou bien lorsqu’on souffre patiemment de grands maux, ou bien lorsqu’on souffre des maux qu’on aurait pu éviter, et que l’on n’évite pas. Or le Christ a souffert de grands maux sur la croix, et avec patience, puisque %couvert d’insultes il ne menaçait pas ; comme une brebis conduite à l’abattoir, il n’ouvrait pas la bouche%. ~ Elle est donc grande, la patience du Christ sur la croix : %Par la patience, courons au combat qui nous est proposé, les yeux fixés sur Jésus, qui est à l’origine et au terme de la foi. Renonçant à la joie qui lui était proposée, il a enduré, sans avoir de honte, l’humiliation de la croix%.
-      Si tu cherches un exemple d’humilité, regarde le crucifié. Car un Dieu a voulu être jugé sous Ponce Pilate, et mourir. ~
-      Si tu cherches un exemple d’obéissance, tu n’as qu’à suivre celui qui s’est fait obéissant au Père jusqu’à la mort : %De même que la faute commise par un seul%, c’est-à-dire Adam, %a rendu tous les hommes pécheurs, de même tous deviendront justes par l’obéissance d’un seul.%
-      Si tu cherches un exemple de mépris pour les biens terrestres, tu n’as qu’à suivre celui qui est %le Roi des rois et le Seigneur des seigneurs, en qui sont cachés tous les trésors de la sagesse et de la connaissance% ; sur la croix, il est nu, tourné en dérision, couvert de crachats, frappé, couronné d’épines, enfin abreuvé de fiel et de vinaigre.
-      Ne sois donc pas attaché aux vêtements et aux richesses, car %ils se sont partagé mes habits% ; ni aux honneurs, car j’ai subi les moqueries et les coups ; ni aux dignités car, %tressant une couronne d’épines, ils l’ont enfoncée sur ma tête% ; ni aux plaisirs car, %dans ma soif, ils m’ont abreuvé de vinaigre%.
-    responsory: |-
-      [rubric](Stance)[/rubric]
-      Ta mort est vaine aux yeux de chair :
-      mais, pour celui qui croit,
-      elle est vie éternelle.
-      Jésus, tu es vainqueur
-      chaque fois que dans l’homme,
-      l’Esprit peut s’écrier :
-      « Tu es le Christ,
-      le Fils du Dieu vivant » !
+    - title: EXTRAIT DES OPUSCULES THÉOLOGIQUES DE SAINT THOMAS, PRÊTRE ET DOCTEUR DE L’ÉGLISE (DES MOTIFS DE LA FOI, ÉD. LEONINA, T. 40, ROME, 1969, P. B 66-67)
+      subtitle: Plus sage est la folie de Dieu que la sagesse des hommes
+      content: |-
+        Le Christ a fait choix de parents pauvres, mais d’une vertu éminente, pour que nul ne tire vanité de la seule noblesse du sang et de la fortune des parents. Il a mené une vie pauvre pour nous apprendre à mépriser les richesses. Il a vécu en simple particulier, sans le prestige d’aucune charge ou dignité, pour ôter aux hommes l’appétit désordonné des honneurs et du prestige. Il a supporté la fatigue, la faim, la soif, les incommodités physiques, pour que l’attrait des plaisirs et des jouissances recherchés en vue d’échapper aux désagréments de cette vie ne détourne pas les hommes du bien de la vertu. Finalement, il a enduré la mort, pour que personne, par crainte de la mort, ne trahisse la cause de la vérité ; et, pour que personne, en luttant pour la vérité, ne redoute une mort infamante, il a choisi le genre de mort le plus ignominieux de tous, la mort de la croix.
 
-      R/ Tu es le Fils du Dieu vivant,
-      Tu es le Seigneur !
+        Ainsi convenait-il que le Fils de Dieu fait homme souffrît la mort, afin que son exemple incitât les hommes à la pratique de la vertu et que fût reconnue la vérité de ce que dit l’Apôtre Pierre : %Le Christ a souffert pour nous et vous a laissé un exemple, afin que vous suiviez ses traces% (1 P 2, 21).
 
-      Comme un surgeon, tu as grandit devant nous,
-      racine vive sur notre terre aride,
-      et nous te méprisons.
+        S’il eût vécu, en effet, riche, puissant et revêtu de quelque haute dignité dans le monde, on aurait pu croire que l’accueil fait à son enseignement et à ses miracles était dû à une sympathie humaine, à une puissance d’ordre humain. C’est pour rendre manifeste le caractère divin de la puissance qui agissait en lui qu’il a choisi tout ce qu’il y a de vil et de faible dans le monde : une mère pauvre, une existence de privations, des disciples et des messagers qui étaient des hommes du commun ; qu’il a choisi d’être rejeté et jusqu’à être condamné à mort par les grands de ce monde, pour qu’il apparût clairement aux yeux de tous que l’accueil réservé à ses miracles et à son enseignement ne résultait pas d’une puissance humaine, mais divine.
 
-      Tu as donné ta vie, tu as été comblé.
-      Après l’épreuve, tu as vu la lumière :
-      maintenant nos yeux s’ouvrent.
+        C’est pourquoi en ce que le Christ a fait ou souffert se trouvent réunies la faiblesse humaine et la puissance divine : lors de sa naissance, il est enveloppé de langes et couché dans une crèche, mais il est loué par un chœur d’anges, et des mages, guidés par une étoile, viennent l’adorer ; il est tenté par le diable, mais des anges le servent ; il mène une vie de miséreux et de mendiant, mais il ressuscite les morts, rend la vue aux aveugles… ; il meurt cloué sur un gibet et mis au nombre des brigands, mais au moment de sa mort le soleil s’obscurcit, la terre tremble, les rochers se fendent, des tombeaux s’ouvrent, des morts ressuscitent. Et ce n’était là qu’un début ; quand on considère l’ampleur des résultats qui allaient s’ensuivre, quand on voit le monde presque tout entier se convertir au Christ, si, pour croire, on réclame encore d’autres signes, c’est qu’on est de pierre, et plus dur que pierre, on peut bien le supposer, puisque à la mort de Jésus les pierres même se fendirent. Oui, l’Apôtre a bien raison d’écrire aux Corinthiens : %Le langage de la Croix est folie pour ceux qui vont à leur perte, mais pour ceux qui se sauvent, pour nous, il est puissance de Dieu% (1 Co 1, 18).
+      responsory: |-
+        R/ Tu m’apprends, Seigneur, le chemin de la vie : devant ta face, débordement de joie.
+        * À ta droite, éternité de délices.
 
-      Tous nos regards se tournent vers toi :
-      tu es le Messie, le Saint d’Israël ;
-      pour toi chantent nos cœurs.
+        V/ Seigneur, ma part d’héritage et ma coupe : c’est toi qui portes mon destin.
+        * À ta droite, éternité de délices.
+    - title: PAROLES ADRESSÉES PAR LE BIENHEUREUX PAPE URBAIN V AU MAÎTRE DE L’ORDRE DES FRÈRES PRÊCHEURS (AUDIENCE DU 9 JUIN 1368 ; PERCIN, MONUMENTA CONVENTUS TOLOSANI O. P., TOULOUSE, 1693, P. 216)
+      subtitle: Pourquoi le Pontife donne à Toulouse le corps de saint Thomas
+      content: |-
+        Monseigneur le Pape dit : Pour moi, je choisis l’église du couvent de Toulouse pour y placer à demeure le corps de saint Thomas. Et quatre raisons spéciales me déterminent à le faire.
+
+        La première est fondée sur la justice. Il est en effet certain que saint Dominique a fondé l’Ordre des Prêcheurs à Toulouse : c’est donc à Toulouse, sans nul doute, que devrait reposer son corps. Mais puisqu’en fait il se trouve à Bologne, qui est une cité d’Église sise en Italie, même si Toulouse le revendiquait de droit, je ne le donnerais point : vu que je ne voudrais pas dépouiller d’un si grand présent une cité d’Église en Italie. Cependant, au lieu du corps de saint Dominique, je te donne et concède celui de saint Thomas pour l’église toulousaine de son ordre.
+
+        La seconde raison est fondée sur la révérence due à saint Thomas. Tu m’as supplié en effet d’accorder des honneurs à saint Thomas. Je veux que tu le transportes à Toulouse, car je ne connais pas d’autre ville où se trouve un peuple plus dévot. Par conséquent, un peuple dévot comme l’est celui-là rendra les plus grands honneurs au dit Saint, je n’en doute pas.
+
+        La troisième raison, c’est qu’il y a à Toulouse une Université récente, que je veux fonder sur une doctrine solide et ferme. C’est pourquoi, puisque telle est la doctrine de ce Saint, pour la fondation de ladite Université de théologie, je te donne mandat d’y transporter le corps dudit Saint, afin qu’il soit gardé et vénéré à perpétuité dans l’église des Frères Prêcheurs de Toulouse, où se réunit chaque semaine l’Université des clercs.
+
+        La quatrième raison est que ce docteur, saint Thomas, excelle entre tous les autres docteurs tant par la beauté du style que par celle des pensées : et parce que Toulouse possède la plus belle église de tout l’Ordre des Prêcheurs, c’est elle que je choisis pour saint Thomas, et je tiens absolument à ce que, par mon autorité, son corps y soit placé.
+      responsory: |-
+        R/ Heureux l’homme qui réfléchit sur les voies de la Sagesse : elle l’élève au-dessus de ses compagnons ;
+        * au milieu de l’assemblée elle lui ouvre la bouche.
+
+        V/ Dieu l’a établi dans l’Église comme Docteur ; il l’a comblé de toutes les richesses de la parole et de la science.
+        * Au milieu de l’assemblée, il lui ouvre la bouche.
 
 morning:
-  evangelicAntiphon:
-    common:
+  hymn:
+    - toulouse-thomas-ouvre-nos-sens
+  psalmody:
+    - psalm: PSALM_62
+      antiphon: À celui qui a soif, je donnerai gratuitement l’eau de la source de vie ; je serai son Dieu et il sera mon fils.
+    - psalm: OT_41
+      antiphon: Ses œuvres ont réjoui l’Église et les siècles futurs béniront sa mémoire.
+    - psalm: PSALM_149
+      antiphon: 'Dès le point du jour il appliquait son cœur à servir son Créateur : il priait en présence du Très-Haut.'
+  reading:
+    biblicalReference: 1 Co 2, 6-10
+    content: |-
+      C’est bien une sagesse que nous proclamons devant ceux qui sont adultes dans la foi, mais ce n’est pas la sagesse de ce monde, la sagesse de ceux qui dominent le monde et qui déjà se détruisent. Au contraire, nous proclamons la sagesse du mystère de Dieu, sagesse tenue cachée, prévue par lui dès avant les siècles, pour nous donner la gloire. Aucun de ceux qui dominent ce monde ne l’a connue, car, s’ils l’avaient connue, ils n’auraient jamais crucifié le Seigneur de gloire. Mais ce que nous proclamons, c’est, comme dit l’Écriture, ce que personne n’avait vu de ses yeux ni entendu de ses oreilles, ce que le cœur de l’homme n’avait pas imaginé, ce qui avait été préparé pour ceux qui aiment Dieu. Et c’est à nous que Dieu, par l’Esprit, a révélé cette sagesse.
+  responsory: |-
+    R/ Au milieu de son Église, * le Seigneur lui a ouvert la bouche.
+    V/ Et il l’a comblé de l’Esprit de sagesse et d’intelligence. * Le Seigneur lui a ouvert la bouche.
+  evangelicAntiphon: Béni soit le Seigneur à qui saint Thomas consacra par amour ses études, ses veilles, ses travaux.
+  intercession:
+    content: |-
+      Louons le Christ Seigneur, qui a daigné illuminer son Église par les enseignements et les mérites de saint Thomas :
 
-    - Béni soit le Seigneur ! Thomas l’a aimé dans la prière, le travail et la recherche de la vérité.
+      R/ Tu es l’éclat resplendissant du Père, en toi le monde entier ne cesse d’espérer.
+
+      Seigneur, tu as dit : Je suis le chemin, la vérité et la vie :
+      — loué sois-tu pour avoir fait de ton disciple Thomas un infatigable chercheur de la vérité, pareillement animé d’un vif désir de la vie parfaite.
+
+      Seigneur, tu as dit : Celui qui agit selon la vérité vient à la lumière :
+      — loué sois-tu par la foule innombrable des hommes qui peuplent l’univers et qui s’efforcent d’agir selon la vérité qu’ils ont pu connaître.
+
+      Verbe par qui tout a été fait :
+      — loué sois-tu pour l’intelligence que tu as impartie à l’homme : grâce à elle il peut connaître Dieu et maîtriser le monde.
+
+      Lumière née de la lumière, resplendissement de la gloire du Père :
+      — loué sois-tu par le zèle fervent de tous ceux qui s’appliquent à te connaître de plus en plus, afin de mieux te manifester à leurs frères.
+
+middleOfDay:
+  tierce:
+    reading:
+      biblicalReference: 1 P 3, 15-16a
+      content: |-
+        C’est le Seigneur, le Christ, que vous devez reconnaître dans vos cœurs comme le seul saint. Vous devez toujours être prêts à vous expliquer devant tous ceux qui vous demandent de rendre compte de l’espérance qui est en vous ; mais faites-le avec douceur et respect. Ayez une conscience droite.
+    responsory: |-
+      V/ J’ai choisi le chemin de la vérité.
+      R/ Je me suis attaché à ton alliance, Seigneur.
+  sexte:
+    reading:
+      biblicalReference: Jc 1, 5-6
+      content: |-
+        S’il manque à l’un de vous la sagesse, qu’il la demande à Dieu : lui qui donne à tous avec simplicité et sans faire de reproches, il la lui donnera. Mais qu’il demande avec foi, sans la moindre hésitation, car celui qui hésite est semblable au va-et-vient des flots de la mer agités par le vent.
+    responsory: |-
+      V/ Dans son cœur repose la sagesse.
+      R/ Et la prudence habite les paroles de sa bouche.
+  none:
+    reading:
+      biblicalReference: Jc 3, 17-18
+      content: |-
+        La sagesse qui vient de Dieu est d’abord droiture, et par suite elle est paix, tolérance, compréhension ; elle est pleine de miséricorde et féconde en bienfaits, sans partialité et sans hypocrisie. C’est dans la paix qu’est semée la justice, qui donne son fruit aux artisans de paix.
+    responsory: |-
+      V/ Dieu l’a nourri du pain de l’intelligence.
+      R/ Et abreuvé de l’eau de la sagesse.
+
 vespers:
-  evangelicAntiphon:
-    common:
-    - À ceux qui la désirent la Sagesse est donnée ; ceux qui la possèdent deviennent amis de Dieu.
+  hymn:
+    - toulouse-thomas-ouvre-nos-sens
+  psalmody:
+    - psalm: PSALM_14
+      antiphon: Comme un bon architecte, avec la grâce que Dieu m’a donnée, j’ai posé les fondations.
+    - psalm: PSALM_111
+      antiphon: 'Bonté, justice, vérité : voilà quel est le fruit de la lumière.'
+    - psalm: NT_11
+      antiphon: 'Le Dieu qui a dit : « Que la lumière brille au milieu des ténèbres », a lui-même brillé dans nos cœurs pour faire resplendir la connaissance de sa gloire qui rayonne sur le visage du Christ Jésus.'
+  reading:
+    biblicalReference: 1 Co 12, 7-11
+    content: |-
+      Chacun reçoit le don de manifester l’Esprit en vue du bien de tous. À celui-ci est donné, grâce à l’Esprit, le langage de la sagesse de Dieu ; à un autre, toujours par l’Esprit, le langage de la connaissance de Dieu ; un autre reçoit, dans l’Esprit, le don de la foi ; un autre encore, des pouvoirs de guérison dans l’unique Esprit ; un autre peut faire des miracles, un autre est un prophète, un autre sait reconnaître ce qui vient vraiment de l’Esprit ; l’un reçoit le don de dire toutes sortes de paroles mystérieuses, l’autre le don de les interpréter. Mais celui qui agit en tout cela, c’est le même et unique Esprit : il distribue ses dons à chacun, selon sa volonté.
+  responsory: |-
+    R/ Les nations feront le récit * Et l’éloge de sa sagesse.
+    V/ L’assemblée publiera ses louanges * Et l’éloge de sa sagesse.
+  evangelicAntiphon: Au milieu de l’assemblée, Dieu lui a ouvert la bouche ; il l’a rempli de sagesse et d’intelligence.
+  intercession:
+    content: |-
+      Puisqu’en Dieu il n’est point de ténèbres, supplions-le d’éclairer et de guider constamment les hommes en pénétrant leur esprit d’un rayon de sa lumière.
+
+      R/ Que vienne sur nous la splendeur de notre Dieu.
+
+      Créateur dont le nom est inexprimable, toi qui as disposé le monde avec mesure, nombre et poids :
+      — donne aux savants, aux techniciens et aux artistes l’empressement à te chercher, la sagesse pour te trouver, le talent pour te révéler aux autres.
+
+      Dieu en qui nous avons la vie, le mouvement et l’être :
+      — accorde à tous les peuples qu’en te cherchant comme à tâtons, ils te pressentent proche et te découvrent effectivement.
+
+      Toi qui as donné à ton serviteur Thomas humilité de cœur et grandeur d’âme :
+      — accorde, nous t’en prions, une pareille grâce à tous ceux qui ont le devoir et la charge de transmettre au monde les vérités de la foi.
+
+      Toi qui as mis en chacun de nous un cœur incapable de trouver le repos tant qu’il ne l’a pas trouvé en toi :
+      — conduis-nous par tes sentiers jusqu’au terme désiré, à la lumière que tu habites.
+
+      Dieu, bien des hommes au regard voilé t’ont cherché durant leur vie et sont morts avant de t’avoir clairement trouvé :
+      — accorde-leur, en ta bonté, d’avoir part eux aussi à l’héritage des saints dans la lumière.
 
 mass:
 - massType: DAY_MASS

@@ -41,3 +41,20 @@ vespers:
   evangelicAntiphon:
     common:
     - Ô bienheureux Vaast, saint évêque, ta mort fut annoncée par une nuée lumineuse.
+
+mass:
+  - massType: DAY_MASS
+    collect:
+      - |-
+        Par la vie ardente de l’évêque saint Vaast, tu as daigné, Seigneur, nous appeler à te connaître ; tandis que nous célébrons sa fête, fais-nous la grâce de ressentir sa protection.
+        Par Jésus Christ, ton Fils, notre Seigneur,
+        >qui vit et règne avec toi dans l’unité du Saint-Esprit,
+        >Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Reçois avec bonté, Seigneur, les offrandes que nous te présentons, et daigne allumer en nous cet esprit apostolique dont tu as fait brûler le cœur de saint Vaast notre père.
+        Par le Christ, notre Seigneur.
+    prayerAfterCommunion:
+      - |-
+        Regarde, Seigneur, ta famille que la prédication de saint Vaast a engendrée et que le sacrement du corps du Christ a nourrie ; et nous qui avons reçu la foi par son ministère, daigne nous remplir d’amour par ses prières.
+        Par le Christ, notre Seigneur.

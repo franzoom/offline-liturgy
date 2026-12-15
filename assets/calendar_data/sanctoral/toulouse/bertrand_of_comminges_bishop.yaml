@@ -208,6 +208,26 @@ mass:
               Celle qui est malade, je lui rendrai des forces.
               Celle qui est grasse et vigoureuse,
               >je la garderai, je la ferai paître selon le droit.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 77 (78), 69-70, 71-72
+            chorus:
+              - content: |-
+                  Avec sagesse, il a guidé son peuple.
+            content: |-
+              Le Seigneur a bâti comme le ciel son temple ;
+              comme la terre, il l’a fondé pour toujours.
+              Il choisit David son serviteur ;
+              il le prend dans les parcs à moutons.
+
+              Il l’appelle à quitter ses brebis
+              pour en faire le berger
+              de Jacob, son peuple, d’Israël, son héritage.
+              Berger au cœur intègre,
+              sa main prudente les conduit.
+      - partType: READING_2
+        outsideSolemnity: firstReadingChoice
+        partContents:
           - biblicalRef: 1Co 3, 9b-11.16-17
             content: |-
               Frères, vous êtes un champ que Dieu cultive,
@@ -226,23 +246,6 @@ mass:
               >cet homme, Dieu le détruira,
               car le sanctuaire de Dieu est saint,
               >et ce sanctuaire, c’est vous.
-      - partType: PSALM
-        partContents:
-          - biblicalRef: Ps 77 (78), 69-70, 71-72
-            chorus:
-              - content: |-
-                  Avec sagesse, il a guidé son peuple.
-            content: |-
-              Le Seigneur a bâti comme le ciel son temple ;
-              comme la terre, il l’a fondé pour toujours.
-              Il choisit David son serviteur ;
-              il le prend dans les parcs à moutons.
-
-              Il l’appelle à quitter ses brebis
-              pour en faire le berger
-              de Jacob, son peuple, d’Israël, son héritage.
-              Berger au cœur intègre,
-              sa main prudente les conduit.
       - partType: GOSPEL
         partContents:
           - biblicalRef: Jn 10, 11-16
@@ -280,6 +283,8 @@ mass:
         afin que d’un cœur sincère et brûlant de charité
         >nous te présentions un sacrifice qui te plaise.
         Par le Christ, notre Seigneur.
+    prefaceList:
+      - holy_pastors
     communionAntiphon:
       - content: |-
           Je suis venu pour qu’ils aient la vie et qu’ils l’aient en abondance, dit le Seigneur.

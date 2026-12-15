@@ -187,18 +187,14 @@ vespers:
 
 mass:
 - massType: DAY_MASS
-  entranceAntiphon: null
+  entranceAntiphon:
+    - biblicalReference: cf. Si 15, 5
+      content: |-
+        Dans son Église, le Seigneur a donné la parole à saint Thomas ; il l’a rempli de sagesse et d’intelligence, il l’a revêtu de gloire.
   collect:
-  - |-
-    Seigneur Dieu, +
-    >tu as fait de saint Thomas d’Aquin
-    >un modèle admirable par son désir ardent de sainteté
-    >et l’étude de la science sacrée ; *
-    accorde-nous de contempler par l’intelligence ce qu’il a enseigné /
-    >et d’accomplir ce qu’il a lui-même pratiqué.
-    Par Jésus Christ, ton Fils, notre Seigneur, +
-    >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
-    >Dieu, pour les siècles des siècles.
+    - |-
+      Dieu, qui as fait de saint Thomas d’Aquin un modèle admirable par sa recherche d’une vie sainte et son amour de la science sacrée ; accorde-nous de comprendre ses enseignements et de suivre ses exemples.
+      Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
   readingParts:
   - partType: READING_1
     partContents:
@@ -268,6 +264,17 @@ mass:
         Le plus grand parmi vous sera votre serviteur.
         Qui s’élèvera sera abaissé,
         qui s’abaissera sera élevé. »
-  offeringPrayer: null
-  communionAntiphon: null
-  prayerAfterCommunion: null
+  offeringPrayer:
+    - |-
+      Accorde, Seigneur, une place de choix à ceux qui t’offrent ce sacrifice et rassemble-les dans ta maison. Et puisque, par saint Thomas, tu nous as fait grandir dans l’intelligence de tes sacrements, rends-nous plus dignes, à son exemple, de célébrer ces mystères.
+      Par le Christ, notre Seigneur.
+  prefaceList:
+    - holy_pastors
+  communionAntiphon:
+    - biblicalReference: cf. 1 Co 1, 23-24
+      content: |-
+        Nous proclamons un Messie crucifié, le Christ, puissance de Dieu et sagesse de Dieu.
+  prayerAfterCommunion:
+    - |-
+      Dans ce repas pascal, Seigneur, où nous avons reçu le Christ et où nous est donné un avant-goût de la gloire du ciel ; remplis nos âmes de ta grâce, en ce jour où nous fêtons saint Thomas.
+      Par le Christ, notre Seigneur.

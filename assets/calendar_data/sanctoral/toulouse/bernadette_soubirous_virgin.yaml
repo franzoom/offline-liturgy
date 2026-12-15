@@ -41,18 +41,14 @@ vespers:
 
 mass:
 - massType: DAY_MASS
+  entranceAntiphon:
+    - biblicalReference: cf. Mt 5, 8
+      content: |-
+        Heureux les cœurs purs, car ils verront Dieu.
   collect:
-  - |-
-    Tu prends la défense des humbles, Seigneur, +
-    >tu les aimes et les glorifies,
-    et tu as donné à sainte Bernadette
-    >d’étonnantes grâces de patience et de charité ; *
-    fais qu’à sa prière et à son exemple,
-    >en suivant simplement les chemins de la foi, /
-    >nous puissions te contempler dans le royaume des Cieux.
-    Par Jésus Christ, ton Fils, notre Seigneur, +
-    >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
-    >Dieu, pour les siècles des siècles.
+    - |-
+      Parmi les humbles, Seigneur, que tu aimes et que tu glorifies, tu as choisi sainte Bernadette ; tu lui as donné la joie de voir la Vierge Marie et de converser avec elle. Permets qu’à sa prière et à son exemple, nous marchions, dans la foi, par les humbles sentiers que tu nous traces et qui mènent au bonheur du ciel.
+      Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
   readingParts:
   - partType: READING_1
     partContents:
@@ -130,3 +126,15 @@ mass:
         >là aussi sera mon serviteur.
         Si quelqu’un me sert,
         >mon Père l’honorera. »
+  offeringPrayer:
+    - |-
+      Seigneur, reçois cette offrande, que nous te présentons avec humilité. Qu’elle nous obtienne d’imiter sainte Bernadette dans sa prière et dans son sacrifice.
+      Par le Christ, notre Seigneur.
+  communionAntiphon:
+    - biblicalReference: cf. Mt 5, 3
+      content: |-
+        Heureux les pauvres de cœur, le Royaume des cieux est à eux.
+  prayerAfterCommunion:
+    - |-
+      Par cette communion, Seigneur, qui nous a rassemblés dans ton amour, donne-nous la force qui animait sainte Bernadette, dans sa lutte pour la sainteté.
+      Par le Christ, notre Seigneur.

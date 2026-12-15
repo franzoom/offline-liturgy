@@ -258,7 +258,7 @@ mass:
               >ont vu le salut de notre Dieu.
       - partType: PSALM
         partContents:
-          - biblicalRef: Ps 125 (126), 1-2a, 2cd-3, 4-5, 6
+          - biblicalRef: Ps 125 (126), 1-2ab, 2cd-3, 4-5, 6
             chorus:
               - content: |-
                   Ceux qui sèment dans les larmes moissonnent en chantant.
@@ -283,6 +283,7 @@ mass:
               il s’en vient, il s’en vient dans la joie,
               il rapporte les gerbes.
       - partType: READING_2
+        outsideSolemnity: firstReadingChoice
         partContents:
           - biblicalRef: 1Th 2, 8-14
             content: |-

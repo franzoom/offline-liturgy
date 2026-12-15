@@ -30,7 +30,7 @@ mass:
   - massType: DAY_MASS
     entranceAntiphon:
       - content: |-
-          L’Esprit du Seigneur est sur moi parce que le Seigneur m’a consacré par l’onction.
+          L’Esprit du Seigneur est sur moi, dit Jésus, parce que le Seigneur m’a consacré par l’onction.
           Il m’a envoyé porter la Bonne Nouvelle aux pauvres, et guérir les cœurs brisés.
     collect:
       - |-
@@ -47,11 +47,14 @@ mass:
     offeringPrayer:
       - |-
         Que la victime d’amour offerte en sacrifice,
-        >en ce jour où nous célébrons saint Jean-François Régis,
+        >en ce jour où nous célébrons saint François Régis,
         >attire sur nous ta bonté, Seigneur.
         Qu’elle augmente en nous la patience et la charité
         >et nous obtienne le salut.
         Par le Christ, notre Seigneur.
+    prefaceList:
+      - saints_1
+      - saints_2
     communionAntiphon:
       - content: |-
           Le Seigneur Jésus envoya ses disciples annoncer partout : « Le Royaume de Dieu est tout proche de vous. »

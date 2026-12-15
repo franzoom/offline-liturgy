@@ -153,22 +153,6 @@ mass:
     readingParts:
       - partType: READING_1
         partContents:
-          - biblicalRef: Si 35, 15-17.20-22
-            content: |-
-              Le Seigneur est un juge
-              >qui se montre impartial envers les personnes.
-              Il ne défavorise pas le pauvre,
-              >il écoute la prière de l’opprimé.
-              Il ne méprise pas la supplication de l’orphelin,
-              >ni la plainte répétée de la veuve.
-              Celui dont le service est agréable à Dieu
-              >sera bien accueilli,
-              >sa supplication parviendra jusqu’au ciel.
-              La prière du pauvre traverse les nuées ;
-              >tant qu’elle n’a pas atteint son but,
-              >il demeure inconsolable.
-              Il persévère tant que le Très-Haut n’a pas jeté les yeux sur lui,
-              >ni prononcé la sentence en faveur des justes et rendu justice.
           - biblicalRef: 1Co 1, 26-31
             content: |-
               Frères, vous qui avez été appelés par Dieu, regardez bien :
@@ -209,22 +193,30 @@ mass:
               il égare les pas du méchant.
       - partType: GOSPEL
         partContents:
-          - biblicalRef: Jn 12, 24-26
-            acclamationAntiphon: |-
-              Celui qui me suit ne marchera pas dans les ténèbres,
-              dit le Seigneur,
-              il aura la lumière de la vie.
+          - biblicalRef: Mt 11, 25-30
+            headline: |-
+              « Ce que tu as caché aux sages et aux savants, tu l’as révélé aux tout-petits »
             content: |-
-              Quelques jours avant la Pâque,
-              >Jésus disait à ses disciples :
-              « Amen, amen, je vous le dis :
-              >si le grain de blé tombé en terre ne meurt pas, il reste seul ;
-              >mais s’il meurt, il porte beaucoup de fruit.
-              Qui aime sa vie la perd ;
-              >qui s’en détache en ce monde la gardera pour la vie éternelle.
-              Si quelqu’un veut me servir, qu’il me suive ;
-              >et là où moi je suis, là aussi sera mon serviteur.
-              Si quelqu’un me sert, mon Père l’honorera. »
+              En ce temps-là,
+              Jésus prit la parole et dit :
+              >« Père, Seigneur du ciel et de la terre,
+              >je proclame ta louange :
+              >ce que tu as caché aux sages et aux savants,
+              >tu l’as révélé aux tout-petits.
+              Oui, Père, tu l’as voulu ainsi dans ta bienveillance.
+              Tout m’a été remis par mon Père ;
+              >personne ne connaît le Fils, sinon le Père,
+              >et personne ne connaît le Père, sinon le Fils,
+              >et celui à qui le Fils veut le révéler.
+              Venez à moi,
+              >vous tous qui peinez sous le poids du fardeau,
+              >et moi, je vous procurerai le repos.
+              Prenez sur vous mon joug,
+              >devenez mes disciples,
+              >car je suis doux et humble de cœur,
+              >et vous trouverez le repos pour votre âme.
+              Oui, mon joug est facile à porter,
+              >et mon fardeau, léger. »
     offeringPrayer:
       - |-
         Dieu éternel et tout-puissant,
@@ -232,6 +224,9 @@ mass:
         >le sacrifice de ton Fils
         >avec une âme de pauvre et un cœur qui te cherche.
         Par le Christ, notre Seigneur.
+    prefaceList:
+      - saints_1
+      - saints_2
     communionAntiphon:
       - content: |-
           J’aime la maison du Seigneur, de toute mon âme ;

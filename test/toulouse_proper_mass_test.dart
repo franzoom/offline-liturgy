@@ -70,10 +70,11 @@ void main() {
         '1Th 2, 8-14');
   });
 
-  test('Germaine: only the verified first reading and Gospel are used', () async {
+  test('Germaine: only the verified first reading and Gospel are used',
+      () async {
     final local = await massExtract(
         'calendar_data/sanctoral/toulouse/germaine_cousin_virgin.yaml', loader,
-        properPrecedence: 12);
+        precedence: 12);
     final parts = local.ofType('DAY_MASS')!.readingParts!;
     expect((parts.last.partContents.single as MassGospel).biblicalRef,
         'Mt 11, 25-30');

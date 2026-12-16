@@ -14,7 +14,7 @@ void main() {
     var count = 0;
     for (final entity in files.whereType<File>()) {
       final file = entity.path.substring('assets/'.length);
-      final forms = await massExtract(file, loader, properPrecedence: 8);
+      final forms = await massExtract(file, loader, precedence: 8);
       final mass = forms.ofType('DAY_MASS');
       if (mass == null) continue;
       count++;

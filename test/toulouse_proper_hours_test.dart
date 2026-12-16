@@ -27,7 +27,7 @@ void main() {
     expect(office.psalmody?.map((e) => e.psalm),
         ['PSALM_117_1_18', 'PSALM_117_19_29', 'NT_8']);
     expect(office.psalmody?.every((e) => e.psalmData != null), isTrue);
-    expect(office.responsory, contains('\nV/ Annoncez'));
+    expect(office.responsory, contains('\nV/\u00a0Annoncez'));
   });
 
   test('The reading for Aventin keeps three paragraphs and the refrain',
@@ -39,7 +39,8 @@ void main() {
         (c) => c.celebrationCode == 'toulouse/aventin_of_larboust_martyr'));
     final reading = office.patristicReading!.first;
     expect(reading.content!.split('\n\n'), hasLength(3));
-    expect(reading.responsory, contains('V/ Tu en as fait une bénédiction'));
+    expect(
+        reading.responsory, contains('V/\u00a0Tu en as fait une bénédiction'));
   });
   test('Thomas has the two long readings in the printed order', () async {
     final date = DateTime(2025, 1, 28);

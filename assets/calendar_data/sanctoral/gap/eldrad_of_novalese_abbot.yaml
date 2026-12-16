@@ -1,0 +1,31 @@
+celebration:
+  title: Saint Eldrad
+  subtitle: abbé
+  description: |-
+    Originaire d’Ambel, Eldrad devint abbé de la Novalaise. Il soutint l’accueil des voyageurs dans les Alpes, notamment au Mont-Cenis et au Lautaret. Il mourut en 875.
+  commons:
+    - saints-male_religious_abbot
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: cf. Ps 23, 5-6
+        content: |-
+          Saint Eldrad a reçu la bénédiction du Seigneur ; et il a trouvé grâce devant Dieu son Sauveur : car il appartenait à la race de ceux qui cherchent Dieu.
+    collect:
+      - |-
+        Accorde-nous, Seigneur, au milieu des changements de ce monde, un amour passionné pour les choses du ciel, toi qui nous as donné dans le saint abbé Eldrad un modèle de perfection évangélique.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Accepte, Seigneur, comme un hommage de tes serviteurs l’offrande que nous déposons sur ton autel en cette fête de saint Eldrad : permets qu’en nous détachant des biens de la terre, nous n’ayons d’autres richesses que toi.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: cf. Mt 19, 27-29
+        content: |-
+          « Vraiment, dit le Seigneur, vous qui avez tout quitté pour me suivre, vous recevrez le centuple, et vous aurez en héritage la vie éternelle. »
+    prayerAfterCommunion:
+      - |-
+        Par la puissance de cette communion, Seigneur, conduis-nous toujours dans la voie de ton amour, comme tu le fis pour saint Eldrad : l’œuvre de salut que tu as entreprise en nous, poursuis-la jusqu’au jour du Christ.
+        Lui qui vit et règne pour les siècles des siècles.

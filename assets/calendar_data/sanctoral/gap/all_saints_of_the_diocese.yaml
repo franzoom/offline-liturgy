@@ -1,0 +1,30 @@
+celebration:
+  title: Tous les saints du diocèse
+  description: |-
+    L’Église de Gap et d’Embrun fait mémoire des saints qui ont marqué son histoire, notamment ceux dont le culte a été conservé dans les paroisses, les églises et les chapelles.
+  commons:
+    - saints-male
+    - saints-female
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: cf. He 4, 16 et 12, 1-2
+        content: |-
+          Approchons-nous de Dieu avec pleine assurance, entourés de la foule immense de nos saints, les yeux fixés sur Jésus qui est à l’origine et au terme de notre foi.
+    collect:
+      - |-
+        Dieu notre Père, source de toute sainteté, nous proclamons tes merveilles en fêtant aujourd’hui tous les saints de l’Église de Gap et d’Embrun. Tu leur as donné sur terre les grâces les plus diverses et tu les rassembles au ciel dans une même gloire ; par leur intercession, accorde à chacun d’entre nous de répondre fidèlement à sa vocation.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Accueille avec bonté, Seigneur, l’offrande que nous te présentons en cette fête de tous les saints de l’Église de Gap et d’Embrun ; puisque leur vie fut d’un grand prix à tes yeux, que leur intercession nous obtienne le salut.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - content: |-
+          Au banquet du Seigneur les justes sont en fête, en sa présence ils débordent d’allégresse.
+    prayerAfterCommunion:
+      - |-
+        Dieu, qui nous réconfortes par un même pain et nous soutiens d’une même espérance, resserre chaque jour les liens de notre unité, afin que formant avec tous les saints de notre Église un seul corps et un seul esprit dans le Christ, nous ressuscitions avec lui dans la gloire.
+        Lui qui vit et règne pour les siècles des siècles.

@@ -1,0 +1,23 @@
+celebration:
+  title: Saint Pélade
+  subtitle: évêque
+  description: |-
+    Selon la tradition, Pélade, originaire d’Embrun, suit l’évêque Catulin en exil. Rappelé pour lui succéder, il affermit son Église par la prière et l’austérité. Il meurt un 6 janvier, probablement en 538.
+  commons:
+    - pastors_bishop
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    collect:
+      - |-
+        Seigneur, tu as rendu saint Pélade admirable sur la terre ; répands, à sa prière, les richesses de ta grâce sur ceux qui t’implorent.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Regarde, Seigneur, ces dons et les mérites dont tu as gratifié saint Pélade. Embrase-nous du même zèle de ta maison dont tu as enflammé le cœur de ce pasteur.
+        Par le Christ, notre Seigneur.
+    prayerAfterCommunion:
+      - |-
+        Fortifiés par cette eucharistie, accorde-nous, Seigneur, à la prière de saint Pélade que tu as suscité comme père des pauvres de brûler de la même charité et de nous faire tout à tous afin d’œuvrer au salut de tous.
+        Par le Christ, notre Seigneur.

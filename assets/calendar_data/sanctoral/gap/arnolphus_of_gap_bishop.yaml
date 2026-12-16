@@ -1,0 +1,148 @@
+celebration:
+  title: Saint Arnoux
+  subtitle: évêque, patron du diocèse
+  description: |-
+    %Fête dans le diocèse. Solennité à Gap.%
+
+    Moine de la Trinité de Vendôme, Arnoux est appelé par Alexandre II à devenir évêque de Gap au XIᵉ siècle. Il travaille à la réforme de son Église. Après sa mort, son culte se développe rapidement à Gap.
+  commons:
+    - pastors_bishop
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Réjouissons-nous dans le Seigneur en célébrant saint Arnoux. Dieu lui a fait la grâce d’annoncer au peuple de cette cité la richesse insondable du Christ.
+    collect:
+      - |-
+        Dieu éternel et tout-puissant, tu as donné l’évêque saint Arnoux à ton peuple et tu as mis sa parole et son exemple à son service ; daigne diriger dans la voie du salut tous les pasteurs de l’Église et le troupeau dont ils ont la charge, afin que chacun recherche ce qui te plaît et mette toutes ses forces à l’accomplir.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Is 61, 1-3a
+            headline: |-
+              « L’Esprit du Seigneur est sur moi »
+            content: |-
+              L’esprit du Seigneur Dieu est sur moi
+              >parce que le Seigneur m’a consacré par l’onction.
+              Il m’a envoyé annoncer la bonne nouvelle aux humbles,
+              >guérir ceux qui ont le cœur brisé,
+              proclamer aux captifs leur délivrance,
+              >aux prisonniers leur libération,
+              proclamer une année de bienfaits accordée par le Seigneur,
+              >et un jour de vengeance pour notre Dieu,
+              consoler tous ceux qui sont en deuil,
+              >ceux qui sont en deuil dans Sion,
+              mettre le diadème sur leur tête au lieu de la cendre,
+              >l’huile de joie au lieu du deuil,
+              >un habit de fête au lieu d’un esprit abattu.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 39 (40), 2-4ab, 7-8a, 8b-9, 10
+            chorus:
+              - chorusRef: cf. Ps 39, 8.9
+                content: |-
+                  Me voici, Seigneur,
+                  pour accomplir ta volonté.
+            content: |-
+              D’un grand espoir, j’espérais le Seigneur :
+              il s’est penché vers moi pour entendre mon cri.
+              Dans ma bouche il a mis un chant nouveau,
+              une louange à notre Dieu.
+
+              Tu ne voulais ni offrande ni sacrifice,
+              tu as ouvert mes oreilles ;
+              tu ne demandais ni holocauste ni victime,
+              alors j’ai dit : « Voici, je viens. »
+
+              « Dans le livre, est écrit pour moi
+              ce que tu veux que je fasse.
+              Mon Dieu, voilà ce que j’aime :
+              ta loi me tient aux entrailles. »
+
+              J’annonce la justice
+              dans la grande assemblée ;
+              vois, je ne retiens pas mes lèvres,
+              Seigneur, tu le sais.
+      - partType: READING_2
+        outsideSolemnity: firstReadingChoice
+        partContents:
+          - biblicalRef: 1 Th 2, 2b-8
+            headline: |-
+              « Vous nous êtes devenus très chers »
+            content: |-
+              Frères,
+              nous avons trouvé en notre Dieu pleine assurance
+              >pour vous annoncer, au prix de grandes luttes,
+              >l’Évangile de Dieu.
+              Et quand nous vous exhortions,
+              ce n’était pas avec des doctrines fausses,
+              >ni des motifs impurs, ni par ruse.
+              En effet, pour nous confier l’Évangile,
+              >Dieu a éprouvé notre valeur,
+              de sorte que nous parlons,
+              >non pas pour plaire aux hommes, mais à Dieu,
+              >lui qui met nos cœurs à l’épreuve.
+              Jamais, nous n’avons eu un mot de flatterie, vous le savez,
+              >jamais de motifs intéressés, Dieu en est témoin ;
+              jamais nous n’avons recherché
+              >la gloire qui vient des hommes,
+              >ni auprès de vous ni auprès d’autres personnes.
+              Alors que nous aurions pu nous imposer
+              >en qualité d’apôtres du Christ,
+              au contraire, nous avons été pleins de douceur avec vous,
+              >comme une mère qui entoure de soins ses nourrissons.
+              Ayant pour vous une telle affection,
+              nous aurions voulu vous donner
+              >non seulement l’Évangile de Dieu,
+              >mais jusqu’à nos propres vies,
+              car vous nous étiez devenus très chers.
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Jn 10, 11-16
+            headline: |-
+              « Le bon pasteur donne sa vie pour ses brebis »
+            acclamationAntiphon: |-
+              « Je vous avertis comme des enfants bien aimés.
+              En effet, c’est moi qui, par l’Évangile,
+              vous ai engendrés dans le Christ Jésus.
+              Je vous en conjure donc,
+              soyez mes imitateurs comme je le suis du Christ. »
+            acclamationAntiphonReference: 1 Co 4, 15-16
+            content: |-
+              En ce temps-là, Jésus déclara :
+              « Moi, je suis le bon pasteur, le vrai berger,
+              >qui donne sa vie pour ses brebis.
+              Le berger mercenaire n’est pas le pasteur,
+              >les brebis ne sont pas à lui :
+              s’il voit venir le loup,
+              il abandonne les brebis et s’enfuit ;
+              >le loup s’en empare et les disperse.
+              Ce berger n’est qu’un mercenaire,
+              >et les brebis ne comptent pas vraiment pour lui.
+              Moi, je suis le bon pasteur ;
+              je connais mes brebis,
+              >et mes brebis me connaissent,
+              comme le Père me connaît,
+              >et que je connais le Père ;
+              et je donne ma vie pour mes brebis.
+              J’ai encore d’autres brebis,
+              >qui ne sont pas de cet enclos :
+              >celles-là aussi, il faut que je les conduise.
+              Elles écouteront ma voix :
+              il y aura un seul troupeau
+              >et un seul pasteur. »
+    offeringPrayer:
+      - |-
+        Daigne, Seigneur, regarder les offrandes présentées par ta famille en l’honneur de saint Arnoux. Que cet hommage de notre ferveur nous rende toujours vigilants dans la prière et nous dispose à toute œuvre bonne.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Mc 10, 45
+        content: |-
+          Le Fils de l’homme est venu pour servir et donner sa vie en rançon pour la multitude.
+    prayerAfterCommunion:
+      - |-
+        Seigneur Jésus Christ, qui as donné ta vie pour tes brebis et qui les as vivifiées en les nourrissant de ton Corps et de ton Sang ; répands, à la prière de ton évêque Arnoux, l’Esprit d’Amour sur les pasteurs de ton troupeau, afin qu’ils livrent volontiers leurs biens et plus volontiers encore leur personne pour le salut de tes brebis.
+        Toi qui vis et règnes pour les siècles des siècles.

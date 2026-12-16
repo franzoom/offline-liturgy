@@ -1,0 +1,29 @@
+celebration:
+  title: Bienheureux Jean-Antoine Savine et ses compagnons
+  subtitle: prêtre et martyrs
+  description: |-
+    Né à Embrun en 1760, Jean-Antoine Savine rejoint les sulpiciens. Il refuse de prêter serment à la Constitution civile du clergé et est tué à Paris, au couvent des Carmes, le 2 septembre 1792. Il est béatifié en 1926.
+  commons:
+    - martyrs
+  color: red
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Ils se réjouissent dans les cieux les saints qui ont suivi les traces du Christ ; et parce qu’ils ont répandu leur sang pour son amour, ils sont dans l’allégresse avec lui pour l’éternité.
+    collect:
+      - |-
+        En appelant ton prêtre Jean-Antoine et ses compagnons au témoignage suprême du martyre, tu as manifesté que tu n’aimes rien tant que la liberté et l’unité de ton Église. Par leur intercession, accorde à tous les baptisés de témoigner de toi sans entraves devant les hommes.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Accepte, nous t’en prions, Seigneur, l’offrande que nous te présentons pour célébrer tes martyrs, le bienheureux Jean-Antoine et ses compagnons. Que ce sacrifice nous obtienne d’être fermes dans l’adversité comme il les a rendus courageux dans la persécution.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - content: |-
+          Ne craignez pas pour votre corps, ne craignez pas devant la mort : le Seigneur est le rempart de votre vie.
+    prayerAfterCommunion:
+      - |-
+        Accorde-nous, Seigneur, par cette communion, toutes les richesses de ta grâce en la fête de tes martyrs : que leur lutte victorieuse nous rende fermes dans la souffrance et joyeux d’un même triomphe.
+        Par le Christ, notre Seigneur.

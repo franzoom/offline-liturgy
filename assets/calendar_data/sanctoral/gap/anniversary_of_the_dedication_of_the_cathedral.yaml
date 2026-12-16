@@ -1,0 +1,109 @@
+celebration:
+  title: Dédicace de la cathédrale de Gap
+  description: |-
+    %Fête dans le diocèse. Solennité à la cathédrale.%
+
+    Plusieurs cathédrales ont occupé le même emplacement. Mgr Prosper Amable Berthet consacre l’actuelle le 21 septembre 1895, sous le vocable de l’Assomption et de saint Arnoux.
+  commons:
+    - dedicace_outside
+    - dedicace_inside
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Is 28, 16-17
+            headline: |-
+              Dieu pose les fondements de la nouvelle Jérusalem
+            content: |-
+              Ainsi parle le Seigneur Dieu :
+              Moi, dans Sion, je pose une pierre,
+              >une pierre à toute épreuve,
+              choisie pour être une pierre d’angle,
+              >une véritable pierre de fondement.
+              Celui qui croit ne s’inquiétera pas.
+              Je prendrai le droit comme cordeau,
+              >et la justice comme fil à plomb.
+              Mais la grêle balaiera l’abri de mensonge
+              >et les eaux submergeront le refuge caché.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 23 (24), 1-6
+            chorus:
+              - chorusRef: cf. Ps 131, 13
+                content: |-
+                  Le Seigneur a choisi
+                  ce lieu pour demeure.
+            content: |-
+              Au Seigneur, le monde et sa richesse,
+              la terre et tous ses habitants !
+              C’est lui qui l’a fondée sur les mers
+              et la garde inébranlable sur les flots.
+
+              Qui peut gravir la montagne du Seigneur
+              et se tenir dans le lieu saint ?
+              L’homme au cœur pur, aux mains innocentes,
+              qui ne livre pas son âme aux idoles.
+
+              Il obtient, du Seigneur, la bénédiction,
+              et de Dieu son Sauveur, la justice,
+              Voici le peuple de ceux qui le cherchent !
+              Voici Jacob qui recherche ta face !
+      - partType: READING_2
+        outsideSolemnity: firstReadingChoice
+        partContents:
+          - biblicalRef: 1 Co 3, 9c-11.16-17
+            headline: |-
+              Vous êtes le temple que Dieu construit
+            content: |-
+              Frères,
+              vous êtes une maison que Dieu construit.
+              Selon la grâce que Dieu m’a donnée,
+              moi, comme un bon architecte,
+              >j’ai posé la pierre de fondation.
+              Un autre construit dessus.
+              Mais que chacun prenne garde
+              >à la façon dont il contribue à la construction.
+              La pierre de fondation, personne ne peut en poser d’autre
+              >que celle qui s’y trouve : Jésus Christ.
+              Ne savez-vous pas que vous êtes un sanctuaire de Dieu,
+              >et que l’Esprit de Dieu habite en vous ?
+              Si quelqu’un détruit le sanctuaire de Dieu,
+              >cet homme, Dieu le détruira,
+              car le sanctuaire de Dieu est saint,
+              >et ce sanctuaire, c’est vous.
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Lc 6, 46-49
+            headline: |-
+              La maison bâtie sur le roc
+            acclamationAntiphon: |-
+              Venez, crions de joie pour le Seigneur,
+              acclamons notre Rocher, notre salut !
+              Oui, il est notre Dieu.
+            acclamationAntiphonReference: Ps 94, 1.7
+            content: |-
+              En ce temps-là,
+              Jésus disait à ses disciples :
+              « Pourquoi m’appelez-vous en disant :
+              >“Seigneur ! Seigneur !”
+              >et ne faites-vous pas ce que je dis ?
+              Quiconque vient à moi,
+              >écoute mes paroles et les met en pratique,
+              je vais vous montrer à qui il ressemble.
+              Il ressemble à celui qui construit une maison.
+              Il a creusé très profond
+              >et il a posé les fondations sur le roc.
+              Quand est venue l’inondation,
+              >le torrent s’est précipité sur cette maison,
+              mais il n’a pas pu l’ébranler
+              >parce qu’elle était bien construite.
+              Mais celui qui a écouté
+              >et n’a pas mis en pratique
+              ressemble à celui qui a construit sa maison
+              >à même le sol, sans fondations.
+              Le torrent s’est précipité sur elle,
+              >et aussitôt elle s’est effondrée ;
+              la destruction de cette maison a été complète. »

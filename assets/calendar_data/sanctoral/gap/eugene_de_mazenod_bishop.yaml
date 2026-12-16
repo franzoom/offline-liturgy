@@ -1,0 +1,31 @@
+celebration:
+  title: Saint Eugène de Mazenod
+  subtitle: évêque
+  description: |-
+    Né à Aix en 1782, Eugène fonde les Missionnaires de Provence, devenus les Oblats de Marie-Immaculée. Sa communauté dessert le Laus dès 1818. Évêque de Marseille, il y meurt en 1861.
+  commons:
+    - pastors_bishop
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: cf. Lc 4, 18
+        content: |-
+          L’Esprit du Seigneur est sur moi, dit Jésus, parce que le Seigneur m’a consacré par l’onction. Il m’a envoyé porter la Bonne Nouvelle aux pauvres, apporter aux opprimés la libération (T.P. alléluia).
+    collect:
+      - |-
+        Seigneur Dieu, pour annoncer l’Évangile à de nombreux peuples, tu as donné, dans ta miséricorde, à saint Eugène de Mazenod les vertus qui font les apôtres ; accorde-nous, par son intercession, de brûler du même Esprit pour n’avoir en vue que le service de l’Église et le salut du monde.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Accepte, Seigneur, les dons que nous te présentons en la fête de saint Eugène ; ravive en nos cœurs le feu de ta charité pour qu’à l’offrande eucharistique nous sachions unir le don de toute notre vie.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: cf. Jn 15, 4-5
+        content: |-
+          « Demeurez en moi comme moi en vous, dit le Seigneur. Celui qui demeure en moi, et en qui je demeure, celui-là donne beaucoup de fruit » (T.P. alléluia).
+    prayerAfterCommunion:
+      - |-
+        Nous te rendons grâce, ô Dieu très bon, de nous avoir accueillis à la table eucharistique. Donne-nous de marcher dans les voies de la sainteté afin que nous partagions avec saint Eugène la joie promise aux fidèles serviteurs de l’Évangile.
+        Par le Christ, notre Seigneur.

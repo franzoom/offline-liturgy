@@ -1,0 +1,180 @@
+celebration:
+  title: Notre-Dame du Laus
+  description: |-
+    %Fête dans le diocèse. Solennité au sanctuaire du Laus.%
+
+    À partir de 1664, Benoîte Rencurel rapporte des apparitions de la Vierge Marie. Le pèlerinage du Laus se développe autour de la chapelle de Bon Rencontre, en lien avec la conversion des pécheurs. En 2008, l’évêque de Gap et d’Embrun reconnaît le caractère surnaturel des apparitions.
+  commons:
+    - virgin-mary
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Nous te saluons, Reine de miséricorde, Mère glorieuse du Christ, consolation des pécheurs repentants, espérance des malheureux (T.P. alléluia).
+    collect:
+      - |-
+        Dieu dont la miséricorde est sans mesure, tu nous as donné la bienheureuse Vierge Marie comme refuge des pécheurs ; accorde-nous, à nous qui faisons mémoire de Notre Dame du Laus, de goûter ici-bas la douceur de ta bonté et de suivre ton Fils par une vie de plus en plus fidèle.
+        Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Ap 11, 19a ; 12, 1-6a.10ab
+            headline: |-
+              La femme de l’Apocalypse, image de l’Église comme Marie
+            content: |-
+              Le sanctuaire de Dieu, qui est dans le ciel, s’ouvrit,
+              >et l’arche de son Alliance apparut dans le Sanctuaire.
+              Un grand signe apparut dans le ciel :
+              une Femme,
+              >ayant le soleil pour manteau,
+              >la lune sous les pieds,
+              >et sur la tête une couronne de douze étoiles.
+              Elle est enceinte, elle crie,
+              >dans les douleurs et la torture d’un enfantement.
+              Un autre signe apparut dans le ciel :
+              un grand dragon, rouge feu,
+              >avec sept têtes et dix cornes,
+              >et, sur chacune des sept têtes, un diadème.
+              Sa queue, entraînant le tiers des étoiles du ciel,
+              >les précipita sur la terre.
+              Le Dragon vint se poster devant la femme qui allait enfanter,
+              >afin de dévorer l’enfant dès sa naissance.
+              Or, elle mit au monde un fils, un enfant mâle,
+              >celui qui sera le berger de toutes les nations,
+              >les conduisant avec un sceptre de fer.
+              L’enfant fut enlevé jusqu’auprès de Dieu et de son Trône,
+              et la Femme s’enfuit au désert,
+              >où Dieu lui a préparé une place.
+              Alors j’entendis dans le ciel une voix forte,
+              >qui proclamait :
+              >« Maintenant voici le salut,
+              >la puissance et le règne de notre Dieu,
+              >voici le pouvoir de son Christ ! »
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Jdt 13, 18bcde, 18fg-19ab, 20abef
+            chorus:
+              - chorusRef: Lc 1, 42
+                content: |-
+                  Tu es bénie entre toutes les femmes.
+            content: |-
+              Bénie sois-tu par le Dieu Très-Haut
+              plus que toutes les femmes de la terre,
+              et béni soit le Seigneur Dieu,
+              Créateur du ciel et de la terre.
+
+              Car le Seigneur t’a dirigée
+              pour frapper à la tête le chef de nos ennemis.
+              Jamais l’espérance dont tu as fait preuve
+              ne s’effacera du cœur des hommes.
+
+              Oui, Dieu fasse que tu sois exaltée à jamais,
+              qu’il te visite de ses bienfaits,
+              tu es sortie pour empêcher notre ruine,
+              marchant avec droiture devant notre Dieu.
+      - partType: READING_2
+        outsideSolemnity: firstReadingChoice
+        partContents:
+          - biblicalRef: Ep 2, 1-10
+            headline: |-
+              Le choix éternel de Dieu
+            content: |-
+              Frères,
+              vous étiez des morts,
+              >par suite des fautes et des péchés
+              qui marquaient autrefois votre conduite,
+              >soumise aux forces mauvaises de ce monde,
+              au prince du mal qui s’interpose entre le ciel et nous,
+              >et dont le souffle est maintenant à l’œuvre
+              >en ceux qui désobéissent à Dieu.
+              Et nous aussi, nous étions tous de ceux-là,
+              >quand nous vivions suivant les convoitises de notre chair,
+              >cédant aux caprices de la chair et des pensées,
+              nous qui étions, de par nous-mêmes, voués à la colère
+              >comme tous les autres.
+              Mais Dieu est riche en miséricorde ;
+              à cause du grand amour dont il nous a aimés,
+              >nous qui étions des morts par suite de nos fautes,
+              >il nous a donné la vie avec le Christ :
+              c’est bien par grâce que vous êtes sauvés.
+              Avec lui, il nous a ressuscités
+              >et il nous a fait siéger aux cieux,
+              >dans le Christ Jésus.
+              Il a voulu ainsi montrer, au long des âges futurs,
+              >la richesse surabondante de sa grâce,
+              >par sa bonté pour nous dans le Christ Jésus.
+              C’est bien par la grâce que vous êtes sauvés,
+              >et par le moyen de la foi.
+              Cela ne vient pas de vous, c’est le don de Dieu.
+              >Cela ne vient pas des actes :
+              >personne ne peut en tirer orgueil.
+              C’est Dieu qui nous a faits,
+              >il nous a créés dans le Christ Jésus,
+              en vue de la réalisation d’œuvres bonnes
+              >qu’il a préparées d’avance
+              >pour que nous les pratiquions.
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Lc 1, 39-56
+            headline: |-
+              « Son amour s’étend d’âge en âge sur ceux qui le craignent »
+            acclamationAntiphon: |-
+              Chante et réjouis-toi, Vierge Marie,
+              Messagère de la Bonne Nouvelle :
+              Le Seigneur a visité son peuple.
+            content: |-
+              En ces jours-là,
+              Marie se mit en route et se rendit avec empressement
+              >vers la région montagneuse, dans une ville de Judée.
+              Elle entra dans la maison de Zacharie
+              >et salua Élisabeth.
+              Or, quand Élisabeth entendit la salutation de Marie,
+              >l’enfant tressaillit en elle.
+              Alors, Élisabeth fut remplie d’Esprit Saint,
+              et s’écria d’une voix forte :
+              >« Tu es bénie entre toutes les femmes,
+              >et le fruit de tes entrailles est béni.
+              >D’où m’est-il donné
+              >que la mère de mon Seigneur vienne jusqu’à moi ?
+              >Car, lorsque tes paroles de salutation
+              >sont parvenues à mes oreilles,
+              >l’enfant a tressailli d’allégresse en moi.
+              >Heureuse celle qui a cru à l’accomplissement des paroles
+              >qui lui furent dites de la part du Seigneur. »
+              Marie dit alors :
+              >« Mon âme exalte le Seigneur,
+              >exulte mon esprit en Dieu, mon Sauveur !
+              >Il s’est penché sur son humble servante ;
+              >désormais tous les âges me diront bienheureuse.
+              >Le Puissant fit pour moi des merveilles ;
+              >Saint est son nom !
+              >Sa miséricorde s’étend d’âge en âge
+              >sur ceux qui le craignent.
+              >Déployant la force de son bras,
+              >il disperse les superbes.
+              >Il renverse les puissants de leurs trônes,
+              >il élève les humbles.
+              >Il comble de biens les affamés,
+              >renvoie les riches les mains vides.
+              >Il relève Israël son serviteur,
+              >il se souvient de son amour,
+              >de la promesse faite à nos pères
+              >en faveur d’Abraham et sa descendance à jamais. »
+              Marie resta avec Élisabeth environ trois mois,
+              >puis elle s’en retourna chez elle.
+    offeringPrayer:
+      - |-
+        Accueille nos offrandes, Seigneur, en ce jour où nous vénérons la Vierge Marie, Refuge des pécheurs ; par cette eucharistie, apprends-nous à être miséricordieux et dirige toi-même nos cœurs incertains.
+        Par le Christ, notre Seigneur.
+    prefaceList:
+      - gap_our_lady_of_laus
+    communionAntiphon:
+      - biblicalReference: cf. Mt 1, 21
+        content: |-
+          Marie a mis au monde Jésus, dont le nom veut dire : le Seigneur sauve, car c’est lui qui sauve son peuple de ses péchés (T.P. alléluia).
+    prayerAfterCommunion:
+      - |-
+        Seigneur notre Dieu, tu nous as nourris à la table de ton Fils pour affermir notre relèvement : accorde-nous de célébrer sans fin ta miséricorde avec la Vierge Marie, et fais de nous des vivants, maintenant et pour l’éternité.
+        Par le Christ, notre Seigneur.

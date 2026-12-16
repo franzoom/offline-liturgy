@@ -1,0 +1,151 @@
+celebration:
+  title: Saint Marcellin
+  subtitle: évêque, patron secondaire du diocèse
+  description: |-
+    %Fête dans le diocèse. Solennité à Embrun.%
+
+    Venu d’Afrique du Nord selon la tradition, Marcellin annonce l’Évangile dans l’Embrunais avec Vincent et Domnin. Eusèbe de Verceil l’établit évêque d’Embrun en 354.
+  commons:
+    - pastors_founder
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Dans un amour sans repentir, le Seigneur a choisi saint Marcellin, pour faire briller la vérité dans son Église, et il lui a donné une gloire éternelle (T.P. alléluia).
+    collect:
+      - |-
+        Seigneur, tu nous apportes la vie, par la résurrection de ton Fils unique, et la joie, en cette fête de l’évêque saint Marcellin ; accorde-nous, par ses prières, la grâce de la résurrection en cherchant à vivre la foi qu’il a proclamée.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Ac 13, 46-49
+            headline: |-
+              « Nous nous tournons vers les païens »
+            content: |-
+              Dans la synagogue d’Antioche de Pisidie,
+              Paul et Barnabé déclarèrent aux Juifs avec assurance :
+              >« C’est à vous d’abord
+              >qu’il était nécessaire d’adresser la parole de Dieu.
+              >Puisque vous la rejetez
+              >et que vous-mêmes ne vous jugez pas dignes
+              >de la vie éternelle,
+              >eh bien ! nous nous tournons vers les nations païennes.
+              >C’est le commandement que le Seigneur nous a donné :
+              >J’ai fait de toi la lumière des nations
+              >pour que, grâce à toi,
+              >le salut parvienne jusqu’aux extrémités de la terre. »
+              En entendant cela, les païens étaient dans la joie
+              >et rendaient gloire à la parole du Seigneur ;
+              tous ceux qui étaient destinés à la vie éternelle
+              >devinrent croyants.
+              Ainsi la parole du Seigneur se répandait dans toute la région.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 95 (96), 1-2a, 2b-3, 7-8a, 9-10a
+            chorus:
+              - chorusRef: cf. Mt 28, 19
+                content: |-
+                  Allez par le monde entier,
+                  de tous les peuples faites des disciples.
+            content: |-
+              Chantez au Seigneur un chant nouveau,
+              chantez au Seigneur, terre entière,
+              chantez au Seigneur et bénissez son nom !
+
+              De jour en jour, proclamez son salut,
+              racontez à tous les peuples sa gloire,
+              à toutes les nations ses merveilles !
+
+              Rendez au Seigneur, familles des peuples,
+              rendez au Seigneur la gloire et la puissance,
+              rendez au Seigneur la gloire de son nom.
+
+              Adorez le Seigneur, éblouissant de sainteté :
+              tremblez devant lui, terre entière.
+              Allez dire aux nations : « Le Seigneur est roi ! »
+      - partType: READING_2
+        outsideSolemnity: firstReadingChoice
+        partContents:
+          - biblicalRef: 1 Th 1, 2-6.9b-10
+            headline: |-
+              « Vous vous êtes convertis à Dieu en vous détournant des idoles »
+            content: |-
+              Frères,
+              à tout moment, nous rendons grâce à Dieu
+              >au sujet de vous tous,
+              >en faisant mémoire de vous dans nos prières.
+              Sans cesse, nous nous souvenons
+              que votre foi est active,
+              que votre charité se donne de la peine,
+              que votre espérance tient bon
+              >en notre Seigneur Jésus Christ,
+              >en présence de Dieu notre Père.
+              Nous le savons, frères bien- aimés de Dieu,
+              >vous avez été choisis par lui.
+              En effet, notre annonce de l’Évangile
+              n’a pas été, chez vous, simple parole,
+              >mais puissance, action de l’Esprit Saint, pleine certitude :
+              vous savez comment nous nous sommes comportés
+              >chez vous pour votre bien.
+              Et vous-mêmes, en fait, vous nous avez imités,
+              >nous et le Seigneur,
+              >en accueillant la Parole au milieu de bien des épreuves,
+              >avec la joie de l’Esprit Saint.
+              Vous vous êtes convertis à Dieu
+              >en vous détournant des idoles,
+              afin de servir le Dieu vivant et véritable,
+              et afin d’attendre des cieux son Fils
+              >qu’il a ressuscité d’entre les morts,
+              >Jésus, qui nous délivre de la colère qui vient.
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Mc 16, 15-20
+            headline: |-
+              L’annonce de l’Évangile
+            acclamationAntiphon: |-
+              Au souffle de l’Esprit,
+              les Apôtres proclamèrent en toutes langues
+              les merveilles de Dieu.
+            acclamationAntiphonReference: cf. Ac 2, 11
+            content: |-
+              En ce temps-là,
+              Jésus ressuscité se manifesta aux onze Apôtres et leur dit :
+              « Allez dans le monde entier.
+              >Proclamez l’Évangile à toute la création.
+              Celui qui croira et sera baptisé
+              >sera sauvé ;
+              celui qui refusera de croire
+              >sera condamné.
+              Voici les signes qui accompagneront
+              >ceux qui deviendront croyants :
+              en mon nom, ils expulseront les démons ;
+              >ils parleront en langues nouvelles ;
+              ils prendront des serpents dans leurs mains
+              >et, s’ils boivent un poison mortel,
+              >il ne leur fera pas de mal ;
+              ils imposeront les mains aux malades,
+              >et les malades s’en trouveront bien. »
+              Le Seigneur Jésus,
+              >après leur avoir parlé,
+              fut enlevé au ciel
+              >et s’assit à la droite de Dieu.
+              Quant à eux,
+              >ils s’en allèrent proclamer partout l’Évangile.
+              Le Seigneur travaillait avec eux
+              >et confirmait la Parole
+              >par les signes qui l’accompagnaient.
+    offeringPrayer:
+      - |-
+        Par ce sacrifice, Seigneur, nous te rendons grâce pour le don inestimable de la foi et nous implorons ta miséricorde. Accorde-nous, à la prière de saint Marcellin, de nous appliquer à la doctrine qu’il a enseignée et de vivre dans la justice et la sainteté.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Jn 15, 15
+        content: |-
+          « Je ne vous appelle plus serviteurs, dit le Seigneur, car le serviteur ignore ce que veut faire son maître. Je vous appelle mes amis, car tout ce que j’ai appris de mon Père, je vous l’ai fait connaître » (T.P. alléluia).
+    prayerAfterCommunion:
+      - |-
+        Regarde, Seigneur, la famille diocésaine qu’a engendrée saint Marcellin par la Parole de vérité et qu’il a nourrie par le sacrement de l’autel. Que sa prière rende plus ferme notre foi, et nous fasse parvenir à la lumière éternelle.
+        Par le Christ, notre Seigneur.

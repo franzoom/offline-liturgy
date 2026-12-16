@@ -1,0 +1,31 @@
+celebration:
+  title: Saint Domnin
+  subtitle: évêque
+  description: |-
+    Compagnon de Marcellin et de Vincent dans l’évangélisation des Alpes, Domnin devint, selon la tradition, évêque de Digne. Vincent lui succéda.
+  commons:
+    - pastors_bishop
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Is 52, 7
+        content: |-
+          Comme il est beau de voir courir sur les montagnes, le messager qui annonce la paix, le messager de la Bonne Nouvelle, qui annonce le salut !
+    collect:
+      - |-
+        Dieu, qui fis de l’évêque saint Domnin un remarquable prédicateur de ta Parole, accorde-nous le secours de ta grâce pour suivre son enseignement et son exemple.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Par ta puissance, Seigneur, tu vas changer les dons offerts, change aussi nos cœurs et tourne-les vers toi par les prières de saint Domnin.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Mt 25, 21
+        content: |-
+          « C’est bien, bon et fidèle serviteur, dit le Seigneur, tu as été fidèle en de petites choses. Je t’établirai sur de plus grandes. Entre dans la joie de ton maître. »
+    prayerAfterCommunion:
+      - |-
+        Que tes mystères augmentent en nous, Seigneur, la foi qui opère par la charité ; nous qui sommes devenus tes fils par la prédication de saint Domnin, puissions-nous par ses prières devenir héritiers de ton royaume.
+        Par le Christ, notre Seigneur.

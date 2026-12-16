@@ -1,0 +1,31 @@
+celebration:
+  title: Saint Donat et saint May
+  subtitle: prêtre ermite et abbé
+  description: |-
+    Donat et May, originaires d’Orléans, sont amis dès l’enfance. Donat devient ermite dans la montagne de Lure ; May dirige l’abbaye de Bodon. Leur mémoire rappelle les premières communautés monastiques de la région.
+  commons:
+    - saints-male_religious
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Ps 15, 5
+        content: |-
+          Ceux dont le cœur est à Dieu chantent : « Tu es, Seigneur, mon héritage et ma part à la coupe ; la part que j’ai reçue est la plus belle. »
+    collect:
+      - |-
+        Tu as consacré, Seigneur, saint Donat et saint May à l’office de la prière, dans la solitude et l’austérité de la vie monastique ; tandis qu’ils intercèdent pour nous, fais que notre vie s’enracine profondément dans la contemplation de ton Fils.
+        Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Dieu de grande bonté, en saint Donat et en saint May, tu as détruit le vieil homme, pour créer un homme nouveau à ton image ; accorde-nous d’être renouvelés comme eux, afin que nous puissions te plaire en t’offrant ce sacrifice de pardon et de paix.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Ps 33, 9
+        content: |-
+          Goûtez et voyez comme est bon le Seigneur, Heureux qui trouve en lui son refuge.
+    prayerAfterCommunion:
+      - |-
+        Déjà fortifiés par cette communion, nous te supplions encore, Seigneur notre Dieu : puissions-nous, à l’exemple de saint Donat et de saint May, ne jamais rechercher que toi et vivre dans ce monde en hommes nouveaux.
+        Par le Christ, notre Seigneur.

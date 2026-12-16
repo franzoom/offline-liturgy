@@ -7,7 +7,21 @@ celebration:
 
 mass:
   - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Saint Guillaume a connu la prison pour le Christ. Délivré de ses liens, il est resté attaché au Seigneur.
     collect:
       - |-
         Dieu qui as appelé saint Guillaume Firmat à te servir dans la solitude, accorde-nous par son intercession qu’au milieu de l’agitation de ce monde, nous sachions rester libres pour te suivre.
         Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Avec bonté, Seigneur, écoute nos prières, et défais les liens de nos péchés : puissions-nous par un effet de ta grâce, être purifiés dans l’eucharistie que nous célébrons.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - content: |-
+          Le Seigneur nous dit : « Demeurez en moi comme moi en vous, celui qui demeure en moi et en qui je demeure, celui-là donne beaucoup de fruit ».
+    prayerAfterCommunion:
+      - |-
+        Fortifiés par le sang du Christ, nous te prions encore, Seigneur, que s’affermisse en nous la foi en la résurrection que saint Guillaume a enseignée dans sa prédication et toute sa vie.
+        Par le Christ, notre Seigneur.

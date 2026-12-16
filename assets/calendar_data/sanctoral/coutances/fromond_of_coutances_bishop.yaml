@@ -7,7 +7,23 @@ celebration:
 
 mass:
   - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          En choisissant saint Fromond comme évêque, le Seigneur a pris soin de son peuple : il lui a donné pour le conduire un berger selon son cœur.
     collect:
       - |-
         Lumière des fidèles et pasteur des âmes, Dieu qui as mis saint Fromond à la tête de ton peuple pour le nourrir de sa parole et le guider par son exemple, accorde-nous par son intercession de garder la foi qu’il sut transmettre et de suivre le chemin qu’il a tracé.
         Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Avec ces offrandes en nos mains, Seigneur, nous te prions, accorde-nous la même pureté de cœur que saint Fromond, pour nous offrir à toi, dans l’unique sacrifice du Christ.
+        Par le Christ, notre Seigneur.
+    prefaceList:
+      - coutances_holy_bishops
+    communionAntiphon:
+      - content: |-
+          Le Seigneur est mon berger, rien ne saurait me manquer.
+    prayerAfterCommunion:
+      - |-
+        Père tout-puissant et pasteur plein de bonté, veille sur tes enfants avec tendresse ; et à la prière de saint Fromond accueille un jour dans le royaume des cieux, ceux que tu as sauvés par le sang de ton Fils.
+        Lui qui vit et règne pour les siècles des siècles.

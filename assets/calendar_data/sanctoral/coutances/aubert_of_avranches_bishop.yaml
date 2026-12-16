@@ -7,7 +7,23 @@ celebration:
 
 mass:
   - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Rendons grâce au Seigneur pour l’évêque saint Aubert : il a chanté Dieu en présence des anges, aujourd’hui, il le contemple face à face.
     collect:
       - |-
         Dieu dispensateur de tous les dons, tu as fait de saint Aubert un témoin du monde invisible. Accorde-nous à son exemple, de vivre sous la protection des anges et d’avancer d’un pas ferme dans la voie du salut.
         Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Que tes anges, Seigneur, dont saint Aubert a développé le culte chez nous, portent sur ton autel céleste nos prières et nos dons.
+        Par le Christ, notre Seigneur.
+    prefaceList:
+      - coutances_holy_bishops
+    communionAntiphon:
+      - content: |-
+          Réjouissez-vous de ce que vos noms sont inscrits dans les cieux.
+    prayerAfterCommunion:
+      - |-
+        Nourris du pain des anges, Seigneur, nous te prions, accorde-nous à l’exemple de saint Aubert, de te servir en menant une vie sainte et de participer à la victoire du Christ sur les forces du mal.
+        Par le Christ, notre Seigneur.

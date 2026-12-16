@@ -7,7 +7,23 @@ celebration:
 
 mass:
   - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          À la suite de saint Lô, l’évêque saint Romphaire a guidé le peuple de Dieu, dans la droiture et la vérité, sans compromission avec les pouvoirs de ce monde.
     collect:
       - |-
         Tu as voulu, Seigneur, que saint Romphaire, soit pour ton Église, un vrai pasteur, à l’image de celui de l’Évangile ; alors que nous célébrons son entrée dans la gloire, fais que nous sachions te servir comme lui, avec courage.
         Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Accueille, Seigneur, les offrandes que ton peuple te présente en l’honneur de saint Romphaire, qu’elles nous obtiennent de ta bonté les secours que nous attendons.
+        Par le Christ, notre Seigneur.
+    prefaceList:
+      - coutances_holy_bishops
+    communionAntiphon:
+      - content: |-
+          « Je suis venu, dit le Seigneur, pour que les hommes aient la vie et qu’ils l’aient en abondance ».
+    prayerAfterCommunion:
+      - |-
+        Après avoir communié au corps et au sang de ton Fils, nous te supplions, Seigneur notre Dieu : fais qu’à jamais rachetés, nous possédions enfin ce que nous célébrons avec ferveur dans cette eucharistie.
+        Par le Christ, notre Seigneur.

@@ -7,7 +7,21 @@ celebration:
 
 mass:
   - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Le Seigneur a consacré saint Pair comme évêque dans son Église par l’onction de l’Esprit Saint ; avec saint Scubillion, son compagnon, il l’a envoyé porter la Bonne Nouvelle aux pauvres.
     collect:
       - |-
         Dieu de miséricorde, par la prédication de l’évêque saint Pair, tu as appelé nos aïeux à la foi. Accorde-nous à sa prière, et à celle de saint Scubillion, son compagnon, de marcher dans la vérité de l’Évangile, afin de parvenir jusqu’à la splendeur de ta gloire.
         Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Accepte, Seigneur, le sacrifice de ton peuple : nous l’offrons en l’honneur des saints Pair et Scubillion pour te rendre gloire ; qu’il nous obtienne le salut.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - content: |-
+          Le Fils de l’homme n’est pas venu pour être servi, mais pour servir et donner sa vie en rançon pour la multitude.
+    prayerAfterCommunion:
+      - |-
+        Nous avons reçu ton sacrement, Seigneur, en célébrant la fête des saints Pair et Scubillion ; fais que nous passions de ces rites visibles aux joies de l’éternité.
+        Par le Christ, notre Seigneur.

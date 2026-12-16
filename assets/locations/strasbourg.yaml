@@ -4,6 +4,8 @@ parent: france
 frenchName: archidiocèse de Strasbourg
 frenchLocative: dans l’archidiocèse de Strasbourg
 
+incomplete: true
+
 feasts:
   amarinus_of_clermont_abbot_and_martyr:
     month: 1
@@ -101,7 +103,7 @@ feasts:
     month: 10
     day: 16
     precedence: 12
-  john_paul_ii_pope:
+  wendelin_hermit:
     month: 10
     day: 20
     precedence: 12
@@ -130,6 +132,11 @@ feasts:
     day: 16
     precedence: 12
 move:
+  # Anticipated from July 21 because of Saint Arbogast.
+  apollinaris_of_ravenna_bishop:
+    month: 7
+    day: 20
+    precedence: 12
   # Moved from December 21 to April 27
   peter_canisius_priest:
     month: 4

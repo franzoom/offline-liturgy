@@ -1,0 +1,83 @@
+celebration:
+  title: Saint Gall
+  commons:
+    - saints-male_religious
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Gn 12, 1-4a
+            headline: « Va vers le pays que je te montrerai »
+            content: |-
+              En ces jours-là,
+              le Seigneur dit à Abram :
+              >« Quitte ton pays,
+              >ta parenté et la maison de ton père,
+              >et va vers le pays que je te montrerai.
+              Je ferai de toi une grande nation,
+              >je te bénirai,
+              >je rendrai grand ton nom,
+              >et tu deviendras une bénédiction.
+              Je bénirai ceux qui te béniront ;
+              >celui qui te maudira, je le réprouverai.
+              En toi seront bénies
+              >toutes les familles de la terre. »
+              >Abram s’en alla, comme le Seigneur le lui avait dit.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 113B (115), 3-4, 5-6, 7ab.8, 9-10
+            refAbbr: 113B, 3…
+            chorus:
+              - content: |-
+                  Le Seigneur fait de toi
+                  une bénédiction pour tes frères.
+            content: |-
+              Notre Dieu, il est au ciel ;
+              tout ce qu’il veut, il le fait.
+              Leurs idoles : or et argent,
+              ouvrages de mains humaines.
+
+              Elles ont une bouche et ne parlent pas,
+              des yeux et ne voient pas,
+              des oreilles et n’entendent pas,
+              des narines et ne sentent pas.
+
+              Leurs mains ne peuvent toucher,
+              leurs pieds ne peuvent marcher,
+              Qu’ils deviennent comme elles, tous ceux qui les font,
+              ceux qui mettent leur foi en elles.
+
+              Israël, mets ta foi dans le Seigneur :
+              le secours, le bouclier, c’est lui !
+              Famille d’Aaron, mets ta foi dans le Seigneur :
+              le secours, le bouclier, c’est lui !
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Mt 19, 27-29
+            headline: « Vous qui m’avez suivi, vous recevrez le centuple »
+            acclamationAntiphon: |-
+              Heureux les habitants de ta maison, Seigneur,
+              heureux les hommes dont tu es la force :
+              des chemins s’ouvrent dans leur cœur.
+            content: |-
+              En ce temps-là,
+              Pierre prit la parole et dit à Jésus :
+              « Voici que nous avons tout quitté pour te suivre :
+              quelle sera donc notre part ? »
+              Jésus leur déclara :
+              « Amen, je vous le dis :
+              lors du renouvellement du monde,
+              lorsque le Fils de l’homme siégera sur son trône de gloire,
+              vous qui m’avez suivi,
+              vous siégerez vous aussi sur douze trônes
+              pour juger les douze tribus d’Israël.
+              Et celui qui aura quitté, à cause de mon nom,
+              des maisons, des frères, des sœurs,
+              un père, une mère, des enfants,
+              ou une terre,
+              recevra le centuple,
+              et il aura en héritage la vie éternelle. »
+            acclamationAntiphonReference: cf. Ps 83, 5a.6

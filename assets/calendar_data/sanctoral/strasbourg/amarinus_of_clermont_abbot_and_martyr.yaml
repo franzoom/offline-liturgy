@@ -1,0 +1,32 @@
+celebration:
+  title: Saint Amarin
+  commons:
+    - saints-male_religious
+  color: red
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Is 52, 7
+        content: |-
+          Comme ils sont beaux sur les montagnes,
+          les pas du messager,
+          celui qui annonce la paix,
+          qui porte la bonne nouvelle,
+          qui annonce le salut !
+    collect:
+      - |-
+        Fais grandir en nos cœurs, Seigneur, l’amour de ton Évangile, et, par l’intercession de saint Amarin, le courageux messager de ta Parole, accorde-nous de rester fidèles à la foi qu’il a proclamée par sa parole et par sa vie.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Jette un regard bienveillant, Seigneur, sur les offrandes que nous te présentons : qu’elles soient sanctifiées par ton Esprit et nous obtiennent le courage de la foi qui a aidé saint Amarin à surmonter toutes ses épreuves.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Jn 15, 14
+        content: |-
+          « Vous êtes mes amis, dit le Seigneur, si vous faites ce que je vous commande. »
+    prayerAfterCommunion:
+      - |-
+        Par cette communion, Seigneur, garde ton peuple dans la joie de ta présence ; qu’à l’exemple de saint Amarin, il poursuive fidèlement sa route, heureux de servir ton Royaume.
+        Par le Christ, notre Seigneur.

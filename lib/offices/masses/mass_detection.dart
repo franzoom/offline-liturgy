@@ -36,7 +36,7 @@ Future<Map<String, CelebrationContext>> massDetection(
       masses = await massExtract(
           await celebrationFilePath(c.celebrationCode, c.dataLoader),
           c.dataLoader,
-          properPrecedence: c.precedence ?? 13);
+          precedence: c.precedence);
       isProperCelebration = true;
     }
 

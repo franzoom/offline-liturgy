@@ -67,7 +67,7 @@ Future<Mass> massExport(CelebrationContext context) async {
     properMasses = await massExtract(
         await celebrationFilePath(context.properCode, context.dataLoader),
         context.dataLoader,
-        properPrecedence: context.precedence ?? 13);
+        precedence: context.precedence);
   }
 
   // STEP 3: Handle commons — same precedence boundary as STEP 4 below, so

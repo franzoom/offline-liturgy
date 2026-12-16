@@ -1,6 +1,7 @@
 language: french
 geography: diocese
 parent: france
+incomplete: true
 frenchName: diocèse d’Angoulême
 frenchLocative: dans le diocèse d’Angoulême
 
@@ -13,10 +14,18 @@ feasts:
     month: 3
     day: 1
     precedence: 12
+  giraud_of_sales_deacon_and_monk:
+    month: 4
+    day: 20
+    precedence: 12
   pierre_aumaitre_priest_and_martyr:
     month: 4
     day: 30
     precedence: 11
+  gautier_of_lesterps_abbot:
+    month: 5
+    day: 11
+    precedence: 12
   germerius_of_toulouse_bishop:
     month: 5
     day: 16
@@ -44,6 +53,14 @@ feasts:
   blesseds_jacques_morelle_dupas_and_jean_baptiste_duverneuil_priests_and_martyrs:
     month: 8
     day: 18
+    precedence: 12
+  francois_joseph_and_pierre_louis_de_la_rochefoucauld_bishops_and_martyrs:
+    month: 9
+    day: 2
+    precedence: 11
+  astier_of_perigord_monk:
+    month: 10
+    day: 5
     precedence: 12
   aptonus_of_angouleme_bishop:
     month: 10

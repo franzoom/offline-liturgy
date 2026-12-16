@@ -3,3 +3,28 @@ celebration:
   commons:
   - saints-male
   color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Ps 20, 2-3
+        content: |-
+          Seigneur, le juste se réjouit de ta force.
+          Tu n’as pas rejeté le souhait de ses lèvres,
+          tu as répondu au souhait de son cœur.
+    collect:
+      - |-
+        Dieu éternel et tout-puissant, auteur admirable de toutes choses, tu nous donnes de vénérer la mémoire de ton humble serviteur Benoît ; accorde largement à ceux qui implorent son aide de savoir par charité aller à la rencontre de leurs frères.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Grâce à l’offrande qui t’est présentée, Seigneur, en la fête de saint Benoît, daigne accorder à tes fidèles les biens de l’unité et de la paix.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Mt 16, 24
+        content: |-
+          « Si quelqu’un veut marcher à ma suite, dit le Seigneur, qu’il renonce à lui-même, qu’il prenne sa croix, et qu’il me suive ».
+    prayerAfterCommunion:
+      - |-
+        Nous t’en prions, Seigneur notre Dieu : que cette communion à ton sacrement, reçue en la fête de saint Benoît, sanctifie nos esprits et nos cœurs et nous rende participants de la nature divine.
+        Par le Christ, notre Seigneur.

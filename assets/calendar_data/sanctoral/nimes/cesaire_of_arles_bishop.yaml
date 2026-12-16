@@ -4,3 +4,31 @@ celebration:
   commons:
   - pastors_bishop
   color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Dans la solitude, le jeûne et la prière,
+          saint Césaire a suivi le Christ.
+          Aussi le Seigneur l’a-t-il établi comme évêque
+          pour annoncer sa Parole, célébrer ses mystères
+          et guider son peuple vers la terre promise.
+    collect:
+      - |-
+        Tu as donné, Seigneur, à saint Césaire d’Arles une grande aptitude pour enseigner au peuple ta Parole ; daigne ouvrir nos cœurs au message qu’il nous a transmis avec fidélité et conviction.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        En célébrant, Seigneur, la mémoire de saint Césaire, nous te prions de disposer nos cœurs à te plaire : fais que ce sacrifice de réconciliation attire sur nous les dons de ta grâce.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Jn 10, 10
+        content: |-
+          Approchez du Seigneur : il est venu
+          pour que les hommes aient la vie,
+          la vie en abondance.
+    prayerAfterCommunion:
+      - |-
+        Seigneur notre Dieu, récompense de ceux qui croient en Toi, permets que cette communion ravive en nous l’ardeur de charité dont brûlait saint Césaire alors qu’il se dépensait pour ton Église.
+        Par le Christ, notre Seigneur.

@@ -10,4 +10,8 @@ Ne pas publier le fascicule source dans le dépôt. La confirmation liturgique n
 
 ## Périmètre de la proposition
 
-Calendrier et notices factuelles seulement. Le diocèse reste masqué (`incomplete: true`) ; les textes liturgiques du fascicule ne sont pas inclus.
+Le diocèse reste masqué (`incomplete: true`) en attendant le lectionnaire. Le fascicule source ne fait pas partie du dépôt.
+
+## Formulaires de la messe
+
+Vingt-deux formulaires ajoutent les trois oraisons et les deux antiennes du fascicule. Les conclusions indiquées en abrégé sont développées comme dans les autres propres du moteur. La dédicace garde le formulaire du Commun. Le lectionnaire reste à intégrer ; le diocèse demeure masqué.

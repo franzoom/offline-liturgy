@@ -5,3 +5,28 @@ celebration:
   commons:
   - pastors_bishop
   color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Jr 3, 15
+        content: |-
+          Ainsi parle le Seigneur Dieu :
+          « Je vous donnerai des pasteurs selon mon cœur ;
+          ils vous conduiront avec sagesse et intelligence »
+    collect:
+      - |-
+        Dieu éternel et tout-puissant, tu as appelé nos pères à accueillir l’Évangile de ton Fils par la prédication et l’exemple de saint Ferréol ; accorde-nous, à son intercession, de croître en sainteté et de connaître toujours mieux Jésus, le Christ, notre Seigneur.
+        Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Accueille, Seigneur, les offrandes que ton peuple te présente en l’honneur de saint Ferréol : qu’elles nous obtiennent de ta bonté les secours que nous attendons.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Jn 10, 10
+        content: |-
+          Je suis venu, dit le Seigneur, pour que les hommes aient la vie et qu’ils l’aient en abondance.
+    prayerAfterCommunion:
+      - |-
+        Tu as refait nos forces à cette table sainte, Dieu tout-puissant : donne-nous d’imiter les exemples de saint Ferréol en cherchant à te servir d’un cœur toujours fidèle, aimant tous les hommes avec une inlassable charité.
+        Par le Christ, notre Seigneur.

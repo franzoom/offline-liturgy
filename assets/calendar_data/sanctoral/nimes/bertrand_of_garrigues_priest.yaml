@@ -5,3 +5,30 @@ celebration:
   commons:
   - pastors
   color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Mal 2, 6
+        content: |-
+          Le bienheureux Bertrand avait sur les lèvres
+          la doctrine de vérité,
+          aucune infidélité dans la bouche ;
+          il marchait avec le Seigneur dans la paix et la droiture,
+          il détourna du mal de nombreux frères.
+    collect:
+      - |-
+        Dieu qui as associé à la tâche de saint Dominique le bienheureux Bertrand, son disciple et compagnon, donne-nous de savoir transmettre à nos frères ce que nous découvrons de Toi.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Tu acceptais, Seigneur, le sacrifice que le bienheureux Bertrand ne cessait de t’offrir pour le salut des pécheurs. Reçois cette même offrande que présente aujourd’hui ton Église en prière.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - content: |-
+          Le Seigneur envoya ses disciples pour annoncer dans les villes :
+          « Le Règne de Dieu est tout proche de vous ».
+    prayerAfterCommunion:
+      - |-
+        Par la grâce de cette eucharistie, Seigneur, affermis tes serviteurs dans la vérité de la foi : qu’ils en témoignent par leur parole et leur exemple à l’imitation du bienheureux Bertrand qui consacra toute sa vie à faire connaître ton Évangile.
+        Toi qui vis et règnes pour les siècles des siècles.

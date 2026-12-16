@@ -5,3 +5,27 @@ celebration:
   commons:
   - martyr
   color: red
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Célébrons dans la joie la fête de saint Baudile, le protecteur de Nîmes ; vraiment victorieux, il a combattu jusqu’à la mort pour être fidèle au Christ qui, dans son Royaume, le couronne de gloire.
+    collect:
+      - |-
+        Dieu éternel et tout-puissant, tu as scellé ton alliance avec l’Église de Nîmes dans le sang de saint Baudile ton martyr ; donne-nous l’Esprit de force pour qu’à notre tour nous soyons témoins de ton Évangile.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Accepte, Seigneur, les offrandes que nous te présentons en la fête de saint Baudile, qu’elles soient précieuses à tes yeux comme le fut le sang de ton martyr.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Ap 2, 10c-11b
+        content: |-
+          « Sois fidèle jusqu’à la mort
+          et je te donnerai la couronne de vie ;
+          la seconde mort ne pourra faire aucun mal au vainqueur ».
+    prayerAfterCommunion:
+      - |-
+        Après avoir célébré dans cette eucharistie le triomphe de ton martyr saint Baudile, nous te supplions Seigneur : fais que, soutenus par la force de l’Esprit Saint, nous puissions remporter la victoire et recevoir dans ton Royaume l’impérissable couronne de gloire.
+        Par le Christ, notre Seigneur.

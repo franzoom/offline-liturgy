@@ -5,3 +5,30 @@ celebration:
   commons:
   - saints-male_religious_abbot
   color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Ps 91, 13-14
+        content: |-
+          Le juste grandira comme un palmier
+          il s’étendra comme un cèdre du Liban :
+          transplanté dans le parvis du Seigneur,
+          il grandira dans la maison de notre Dieu.
+    collect:
+      - |-
+        Tu nous donnes, Seigneur, de célébrer dans la joie le bienheureux abbé saint Gilles ; accorde-nous de partager sa foi et l’élan de son espérance pour que nous puissions entrer, nous aussi, dans la plénitude de ton amour.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Accepte, Seigneur, comme un hommage de tes serviteurs, l’offrande que nous déposons sur ton autel en cette fête de saint Gilles ; permets qu’en nous détachant des biens de la terre, nous n’ayons d’autre richesse que Toi.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Ps 34, 9
+        content: |-
+          Goûtez et voyez comme est bon le Seigneur,
+          heureux qui trouve en lui son refuge.
+    prayerAfterCommunion:
+      - |-
+        Déjà fortifiés par cette communion, nous te supplions encore, Seigneur notre Dieu ; puissions-nous, à l’exemple de saint Gilles, ne jamais rechercher que Toi et vivre dans ce monde en hommes nouveaux.
+        Par le Christ, notre Seigneur.

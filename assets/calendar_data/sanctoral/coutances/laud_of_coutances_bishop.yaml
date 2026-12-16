@@ -1,0 +1,24 @@
+celebration:
+  title: Saint Lô
+  subtitle: évêque de Coutances, patron du diocèse
+  description: |-
+    %Fête dans le diocèse. Solennité à Coutances et à Saint-Lô.%
+
+    Saint Lô, évêque de Coutances, est le patron du diocèse.
+  commons:
+    - pastors_bishop
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    collect:
+      - |-
+        Accorde-nous, Dieu tout-puissant, de célébrer dignement la fête de l’évêque saint Lô ; puisque tu lui as donné de se dévouer, par la parole et par l’exemple, à ceux dont il avait reçu la charge, fais que nous ressentions toujours l’appui de sa prière auprès de toi.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    communionAntiphon:
+      - content: |-
+          Ensemble, approchez du Seigneur, resplendissez de sa lumière, et sur votre visage, il n’y aura plus d’ombre.
+    prayerAfterCommunion:
+      - |-
+        Permets, Dieu notre Père, que le sacrement reçu à ton autel rassemble ton peuple dans l’unité ; et qu’il nous donne de croire plus fermement à la Bonne Nouvelle que saint Lô nous a transmise.
+        Par le Christ, notre Seigneur.

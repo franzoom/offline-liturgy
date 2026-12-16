@@ -1,0 +1,158 @@
+language: french
+geography: diocese
+incomplete: true
+parent: france
+frenchName: diocèse de Coutances et Avranches
+frenchLocative: dans le diocèse de Coutances et Avranches
+
+feasts:
+  our_lady_off_pontmain:
+    month: 1
+    day: 17
+    precedence: 11
+  gaud_bishop:
+    month: 1
+    day: 30
+    precedence: 12
+  augustine_chapdelaine_priest_and_martyr:
+    month: 2
+    day: 28
+    precedence: 11
+  leo_of_carentan_bishop_and_martyr:
+    month: 3
+    day: 1
+    precedence: 12
+  placide_viel_virgin:
+    month: 3
+    day: 4
+    precedence: 12
+  marthe_le_bouteiller_religious:
+    month: 3
+    day: 18
+    precedence: 12
+  pair_and_scubillion:
+    month: 4
+    day: 16
+    precedence: 11
+  william_firmatus_abbot:
+    month: 4
+    day: 24
+    precedence: 12
+  achard_of_avranches_bishop:
+    month: 4
+    day: 29
+    precedence: 12
+  marcouf_abbot:
+    month: 5
+    day: 4
+    precedence: 11
+  germanus_of_the_sea_bishop_and_martyr:
+    month: 5
+    day: 6
+    precedence: 12
+  catherine_of_saint_augustin_virgin:
+    month: 5
+    day: 8
+    precedence: 12
+  ortaire_abbot:
+    month: 5
+    day: 21
+    precedence: 12
+  sever_of_avranches_bishop:
+    month: 7
+    day: 6
+    precedence: 12
+  anniversary_of_the_dedication_of_the_cathedral:
+    month: 7
+    day: 12
+    precedence: 8
+  helier_martyr:
+    month: 7
+    day: 16
+    precedence: 12
+  mary_magdalene_postel_virgin:
+    month: 7
+    day: 17
+    precedence: 11
+  clair_of_the_cotentin_priest_and_martyr:
+    month: 7
+    day: 18
+    precedence: 12
+  francois_lefranc_and_companions_martyrs:
+    month: 9
+    day: 2
+    precedence: 11
+  audomar_of_terouenne_bishop:
+    month: 9
+    day: 9
+    precedence: 12
+  aubert_of_avranches_bishop:
+    month: 9
+    day: 10
+    precedence: 11
+  floscel_martyr:
+    month: 9
+    day: 17
+    precedence: 12
+  senier_of_avranches_bishop:
+    month: 9
+    day: 18
+    precedence: 12
+  vital_of_savigny_abbot:
+    month: 9
+    day: 19
+    precedence: 11
+  laud_of_coutances_bishop:
+    month: 9
+    day: 22
+    precedence: 8
+  holy_bishops_of_coutances_and_avranches:
+    month: 10
+    day: 12
+    precedence: 11
+  dedication_of_mont_saint_michel:
+    month: 10
+    day: 16
+    precedence: 11
+  thomas_helye_priest:
+    month: 10
+    day: 19
+    precedence: 11
+  adeline_of_mortain_and_saints_of_savigny:
+    month: 10
+    day: 20
+    precedence: 12
+  magloire_of_dol_monk:
+    month: 10
+    day: 25
+    precedence: 12
+  fromond_of_coutances_bishop:
+    month: 10
+    day: 26
+    precedence: 11
+  all_saints_of_the_diocese:
+    month: 11
+    day: 8
+    precedence: 11
+  romphaire_of_coutances_bishop:
+    month: 11
+    day: 19
+    precedence: 11
+
+move:
+  louis_grignion_de_montfort_priest:
+    month: 4
+    day: 28
+    precedence: 12
+  thomas_becket_bishop:
+    month: 7
+    day: 7
+    precedence: 12
+  john_eudes_priest:
+    month: 8
+    day: 19
+    precedence: 11
+  john_de_brebeuf_isaac_jogues_priests_and_companions_martyrs:
+    month: 9
+    day: 25
+    precedence: 11

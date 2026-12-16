@@ -7,7 +7,23 @@ celebration:
 
 mass:
   - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Le Seigneur est allé chercher saint Senier dans la solitude de la vie contemplative, pour l’établir comme évêque, afin d’annoncer sa parole, célébrer ses mystères, et guider son peuple vers la terre promise. À lui, gloire éternelle !
     collect:
       - |-
         Pour que le saint évêque Senier soit le pasteur de ton peuple, tu lui as donné, Seigneur, un esprit d’amour et de vérité ; puisque nous célébrons sa fête aujourd’hui, accorde-nous de progresser en l’imitant, et de trouver un soutien dans sa prière.
         Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Dieu de grande bonté, en saint Senier tu as détruit le vieil homme pour créer un homme nouveau à ton image ; accorde-nous d’être renouvelés comme lui, afin que nous puissions te plaire en t’offrant ce sacrifice de pardon et de paix.
+        Par le Christ, notre Seigneur.
+    prefaceList:
+      - coutances_holy_bishops
+    communionAntiphon:
+      - content: |-
+          « Vraiment, dit le Seigneur, vous qui avez tout quitté pour me suivre, vous recevrez le centuple, et vous aurez en héritage la vie éternelle ».
+    prayerAfterCommunion:
+      - |-
+        Déjà fortifiés par cette communion, nous te supplions encore, Seigneur notre Dieu : puissions-nous à l’exemple de saint Senier, ne jamais rechercher que toi et vivre dans ce monde en hommes nouveaux.
+        Par le Christ, notre Seigneur.

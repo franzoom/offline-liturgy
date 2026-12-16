@@ -7,7 +7,23 @@ celebration:
 
 mass:
   - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Dans son Église le Seigneur a donné la Parole au bienheureux Achard, il l’a rempli de l’Esprit de sagesse et d’intelligence et lui ouvrant ses trésors, il lui a donné de faire beaucoup de bien.
     collect:
       - |-
         Seigneur Dieu, par l’intermédiaire du bienheureux Achard, fais briller en nos cœurs la vérité de l’Évangile, afin qu’en marchant en fils de lumière, nous parvenions à la splendeur de ta gloire.
         Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Accepte, Dieu tout-puissant, les prières et les offrandes de ton peuple, à l’exemple du bienheureux Achard, nous te les présentons d’un cœur joyeux : qu’elles te plaisent pour le sacrifice.
+        Par le Christ, notre Seigneur.
+    prefaceList:
+      - coutances_holy_bishops
+    communionAntiphon:
+      - content: |-
+          Voici la manne qui descend du ciel : qu’ils se réjouissent ceux qui ont faim, alléluia.
+    prayerAfterCommunion:
+      - |-
+        Rassasiés du Corps du Christ et fortifiés de son sang, nous te prions, Dieu de bonté ; par l’intercession du bienheureux Achard, admets-nous aux joies du banquet éternel.
+        Par le Christ, notre Seigneur.

@@ -11,10 +11,18 @@ celebration:
 
 mass:
   - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Fêtons aujourd’hui dans l’action de grâces l’évêque saint Lô. Il a confirmé dans la foi le peuple de Coutances, le Christ aujourd’hui le couronne de gloire.
     collect:
       - |-
         Accorde-nous, Dieu tout-puissant, de célébrer dignement la fête de l’évêque saint Lô ; puisque tu lui as donné de se dévouer, par la parole et par l’exemple, à ceux dont il avait reçu la charge, fais que nous ressentions toujours l’appui de sa prière auprès de toi.
         Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Sois favorable à notre prière, Dieu tout-puissant, que ces biens offerts par ton peuple pour fêter saint Lô deviennent en nos mains les biens du Ciel.
+    prefaceList:
+      - coutances_holy_bishops
     communionAntiphon:
       - content: |-
           Ensemble, approchez du Seigneur, resplendissez de sa lumière, et sur votre visage, il n’y aura plus d’ombre.

@@ -6,7 +6,23 @@ celebration:
 
 mass:
   - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          En fêtant aujourd’hui les saints évêques de Coutances et Avranches, nous rendons grâce au Seigneur qui a réalisé sa promesse : « Je vous donnerai des pasteurs selon mon cœur, ils vous conduiront avec sagesse et intelligence ».
     collect:
       - |-
         Seigneur, toi qui nous donnes la joie de fêter aujourd’hui tous nos saints évêques, nous implorons ta bonté : fais-nous suivre leur enseignement et obtenir par leur prière les joies de l’éternité.
         Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Avec cette offrande, Seigneur, accueille ton peuple dont nos saints évêques ont été les pères et les modèles. Fais que nous puissions hériter de leur foi et partager leur bonheur.
+        Par le Christ, notre Seigneur.
+    prefaceList:
+      - coutances_holy_bishops
+    communionAntiphon:
+      - content: |-
+          La vie éternelle, c’est de te connaître, toi, le seul vrai Dieu, et celui que tu as envoyé, Jésus Christ.
+    prayerAfterCommunion:
+      - |-
+        Regarde, Seigneur, ta famille, que les saints évêques ont appelée à la vie par la parole de vérité et qu’ils ont nourrie du sacrement du corps du Christ. Ta grâce nous a donné la foi par leur ministère, qu’elle nous rende par leur prière généreux dans ton amour.
+        Par le Christ, notre Seigneur.

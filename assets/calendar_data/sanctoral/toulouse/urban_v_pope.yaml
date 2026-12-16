@@ -11,6 +11,23 @@ oration:
   - |-
     Seigneur notre Dieu, tu as donné au bienheureux Urbain une force inébranlable pour défendre la foi catholique et la répandre au loin. Accorde-nous l’appui de sa protection, pour qu’en servant ton Église, dans les combats de cette vie, nous ayons part à sa gloire, dans l’éternité.
 
+readings:
+  patristicReading:
+    - title: EXTRAIT DU REGISTRE DES LETTRES DU PAPE SAINT GRÉGOIRE LE GRAND
+      subtitle: Comment un chef d’Église doit compatir et contempler
+      content: |-
+        Quand je considère que, malgré l’insuffisance de mes mérites et tout à fait à contre-cœur, j’ai été forcé de porter le poids de la charge pastorale, je sens les ombres d’une profonde tristesse m’envahir et mon cœur abattu ne voit plus que ces ténèbres – qui font justement qu’on ne voit plus rien. Pourquoi un évêque, choisi pour cela, se tient-il devant le Seigneur, sinon afin d’intercéder pour les péchés du peuple ? Quelle est donc ma hardiesse, de me présenter à lui avec l’intention d’intercéder pour les péchés d’autrui, quand je ne suis pas tranquille au sujet des miens ? […] Je redoute fort que ce peuple fidèle, dont on m’a confié la charge, ne périsse en raison de ce surcroît de fautes que, jusqu’à présent, le Seigneur supportait patiemment en moi. Et lorsque, tant bien que mal, j’étouffe cette crainte, que je me dispose, l’esprit apaisé, à m’acquitter avec zèle de mes devoirs d’évêque, c’est alors la vue de l’immensité de la tâche qui m’effraie.
+
+        Je pèse en effet des obligations qui exigent la plus grande vigilance : le chef doit être pur en ses pensées, avoir l’initiative dans l’action, savoir se taire avec discernement, ne parler qu’utilement ; se rendre proche de chacun par la compassion, s’adonner plus que tous à la contemplation, être assez humble pour s’associer aux gens dont la conduite est bonne, assez passionné de justice pour se dresser contre les défauts et les vices des pécheurs. Bien entendu, tandis que je m’examine attentivement et en détail sur tous ces points, l’étendue de chacun d’eux me donne un serrement de cœur.
+
+        Et lorsque je me remets à considérer ce que doit être le comportement d’un chef d’Église dans la compassion, et ce qu’il doit être dans la contemplation, je me rends compte qu’il doit être proche d’un chacun par la compassion et, plus que tous, adonné à la contemplation, de manière à faire passer en lui, à force de tendresse et de pitié, la faiblesse ou l’infirmité d’autrui, et à s’élever au-dessus de lui-même par la hauteur de la contemplation en désirant les biens invisibles ; car il ne faut pas que l’attrait des cimes lui fasse négliger les misères du prochain, ni qu’en prenant part à celles-ci, il cesse d’aspirer aux cimes […]. C’est ainsi que Moïse entre dans la Tente et en sort fréquemment : dedans, il connaît le ravissement de la contemplation ; dehors, il se laisse harceler par les tracas de l’humaine misère ; à l’intérieur, il contemple les mystères de Dieu ; à l’extérieur, il porte les fardeaux d’une race charnelle. Revenant toujours à la Tente pour y chercher la solution de ses problèmes, il consulte le Seigneur devant l’Arche d’Alliance et, par là, sans nul doute, sert d’exemple aux chefs d’Église : quand ces derniers se trouvent dehors, dans l’incertitude touchant une décision à prendre, qu’ils rentrent donc en eux-mêmes, comme dans une tente, et, comme devant l’Arche d’Alliance, qu’ils consultent le Seigneur en interrogeant au besoin, dans leur for intérieur, telle page du texte sacré sur le sujet qui faisait problème. C’est ainsi que la Vérité en personne, qui s’est montrée à nous revêtue de notre humanité, s’attarde à prier sur la montagne, accomplit des miracles dans les villes et offre de la sorte un chemin tout tracé aux bons chefs soucieux de l’imiter : bien qu’ils s’efforcent déjà, par la contemplation, d’atteindre les sommets, ils n’en doivent pas moins se mêler aux faibles, aux infirmes, et, par le partage, compatir à leurs besoins. Car la charité s’élève merveilleusement haut, quand elle sait pour le prochain se traîner miséricordieusement bas, et plus sa générosité la fait descendre, jusqu’aux bas-fonds, plus elle a de forces pour repartir à l’assaut des cimes.
+      responsory: |-
+        R/ Je sais un homme, était-ce en son corps, était-ce hors de son corps, Dieu le sait, qui fut enlevé au paradis.
+        * Et il entendit des paroles ineffables.
+
+        V/ Voici qu’était dressée sur terre une échelle dont le sommet touchait le ciel, et les anges de Dieu montaient et descendaient.
+        * Et il entendit des paroles ineffables.
+
 mass:
   - massType: DAY_MASS
     entranceAntiphon:
@@ -36,6 +53,9 @@ mass:
         >en la fête du bienheureux Urbain :
         qu’elles nous apportent la guérison et la gloire.
         Par le Christ, notre Seigneur.
+    prefaceList:
+      - saints_1
+      - saints_2
     communionAntiphon:
       - content: |-
           Seigneur, tu sais tout : tu sais que je t’aime vraiment.

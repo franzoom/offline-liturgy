@@ -1,8 +1,8 @@
 celebration:
-  title: Bienheureux Raymond et ses compagnons
+  title: Bienheureux Raymond Escriban et ses compagnons
   subtitle: martyrs
   description: |-
-    Raymond Costeran, ancien troubadour que l’évêque de Toulouse a fait chanoine et archidiacre de Lezat, devient dominicain. Parcourant le pays avec l’inquisiteur Guillaume Arnaud, pour combattre l’hérésie cathare, il tombe dans un guet-apens avec ses compagnons et est assassiné à Avignonet, dans la nuit du 28 au 29 mai 1242.
+    Raymond, dit Escriban (qu’il ne faut pas confondre avec son homonyme le troubadour), chanoine de la cathédrale de Toulouse et archidiacre de Lézat, avec les Dominicains Guillaume Arnaud et Garsias d’Aure (celui-ci originaire du Comminges), les Franciscains Raimond Carbonnier et Etienne de Saint-Thibéry et enfin quatre autres personnes, formaient le tribunal chargé de l’Inquisition dans la région du Languedoc. À Avignonet, dans la nuit du 28 au 29 mai 1242, ils tombèrent dans un guet-apens et furent sauvagement massacrés par les partisans des Cathares.
   commons:
     - martyrs
   color: red
@@ -10,6 +10,23 @@ celebration:
 oration:
   - |-
     Seigneur notre Dieu, c’est pour ton amour et pour la défense de la foi, que le bienheureux Raymond et ses compagnons sont tombés sous les coups qui les ont frappés ; obtiens-nous par leur intercession, de rester fermes dans la foi et de t’aimer sans cesse de tout cœur.
+
+readings:
+  patristicReading:
+    - title: Extrait de l’Exhortation au martyre par Origène, prêtre
+      subtitle: Ne craignez pas les injures des hommes
+      # Nn. 3–4, PG 11, 565–568.
+      content: |-
+        Malheureux homme que je suis ! Qui me délivrera de ce corps voué à la mort ? (Rm 7, 24). Qui donc, parmi les habitants de cette tente qui gémissent sous le poids accablant de ce corps destiné à la corruption, ne rendra pas grâce à Dieu en disant d’abord : Qui me délivrera de ce corps voué à la mort ? Puis, se voyant, grâce à la fréquentation du Maître, délivré de ce corps de mort, ne s’écriera-t-il pas dans un saint mouvement : Grâce soit rendue à Dieu par le Christ Jésus, notre Seigneur (Rm 7, 25) ? Si quelqu’un juge presque inaccessible un tel état d’esprit, c’est qu’il n’a pas eu soif du Dieu fort, du Dieu vivant (Ps 41, 3) ; c’est qu’il n’a pas soupiré après Dieu comme la biche soupire après les sources (ibid., 2) ; c’est qu’il n’a pas dit : Quand viendrai-je devant la face de Dieu ? C’est qu’il ne s’est pas arrêté aux pensées qui occupaient le Prophète quand on lui demandait : Où est ton Dieu ? (ibid., 4) et que, chaque jour, il épanchait en lui son âme, lui reprochant d’être encore abattue et troublée par un effet de sa faiblesse ; le Prophète disait alors : Je traverserai le lieu où se trouve la Tente merveilleuse ; j’irai jusqu’à la Maison de Dieu, parmi les chants de louange et d’allégresse et les cris d’une foule en fête (ibid., 5).
+
+        Je souhaite donc que pendant toute la durée du présent combat, vous vous souveniez de la riche récompense réservée dans les cieux à ceux qui sont persécutés et outragés à cause de la justice et du Fils de l’homme (Mt 5, 12 ; Lc 6, 22) ; que vous vous réjouissiez, que vous exultiez, que vous bondissiez de joie, comme jadis les Apôtres, qui jubilaient d’avoir été jugés dignes de subir des outrages pour le nom de Jésus (Ac 5, 41). Et s’il vous arrive d’éprouver en votre âme quelque angoisse, que l’Esprit du Christ, qui est présent en vous, dise à cette âme, qui voudrait, autant qu’il est en elle, le couvrir de confusion : Pourquoi es-tu si triste, ô mon âme, et pourquoi me troubles-tu ? Espère en Dieu, car il restera l’objet de ma louange (Ps 41, 6). Plaise à Dieu que notre âme ne soit nullement troublée ; que même devant les tribunaux, devant les épées nues prêtes à nous égorger, elle soit gardée par la paix de Dieu qui surpasse toute intelligence (Ph 4, 7), et qu’elle reste calme, en pensant que ceux qui quittent ce corps s’en vont habiter auprès du Seigneur (cf. 2 Co 5, 8) de l’univers. Si nous ne sommes pas capables de conserver toujours ce calme intérieur, qu’au moins le trouble de notre âme ne s’extériorise pas, qu’il n’apparaisse pas aux yeux des païens, en sorte que nous ayons une excuse plausible devant Dieu et que nous puissions lui dire : Mon Dieu, c’est en moi-même que mon âme s’est troublée (cf. Ps 41, 7). La raison nous invite à nous rappeler encore cette parole du livre d’Isaïe : Ne craignez pas les insultes des hommes et ne vous laissez pas abattre par leurs sarcasmes (Is 51, 7). Alors que Dieu préside manifestement au mouvement du ciel et de ce qu’il renferme, et à toutes ces merveilles accomplies dont l’Artiste divin remplit la terre et les mers — la naissance, l’organisation, la nourriture, la croissance des animaux et des plantes de toute espèce — il serait insensé de fermer les yeux et, au lieu de fixer notre attention sur Dieu, de la tourner vers la crainte que nous inspireraient des hommes destinés à une mort prochaine et à de justes châtiments.
+      # Ps 73, 22.2.
+      responsory: |-
+        R/ Lève-toi, Dieu, défend ta cause : entends les outrages que te fait chaque jour l’insensé.
+        * Souviens-toi de ton peuple que tu as acquis dès l’origine. (Alléluia).
+
+        V/ C’est toi, Seigneur, dont témoignent les martyrs : au ciel, cortège revêtu de robes blanches ils chantent tes louanges.
+        * Souviens-toi de ton peuple que tu as acquis dès l’origine. (Alléluia).
 
 mass:
   - massType: DAY_MASS

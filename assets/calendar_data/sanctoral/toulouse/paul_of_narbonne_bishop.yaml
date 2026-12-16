@@ -11,6 +11,33 @@ oration:
   - |-
     C’est par ta grâce, Seigneur, que l’évêque saint Paul nous a fait naître à la vie du Christ, par l’annonce de l’Évangile. Puisque son ministère a fait de nous des serviteurs de la vraie foi, que ses prières et ses mérites nous obtiennent d’avoir part à la vie du ciel.
 
+readings:
+  patristicReading:
+    - title: Extrait du traité de saint Hilaire, évêque de Poitiers, sur le psaume 126
+      subtitle: C’est Dieu qui bâtit et garde sa cité
+      # Nn. 7–10, PL 9, 696–697.
+      content: |-
+        Si le Seigneur ne bâtit lui-même la maison, en vain peinent ceux qui la bâtissent (Ps 126, 1). Vous êtes le temple de Dieu, et l’Esprit de Dieu habite en vous (1 Co 3, 16).
+
+        Voilà quelle est la maison, quel est le temple de Dieu, remplis des enseignements de Dieu et des vertus divines ; temple que la sainteté du cœur rend capable d’être habité par Dieu et au sujet duquel le même prophète rend ce témoignage : Ton temple est saint, admirable d’équité (cf. Ps 64, 5-6). La sainteté, l’équité, la maîtrise de soi font de l’homme un temple pour Dieu.
+
+        Cette maison doit donc être bâtie par Dieu. Simple ouvrage des hommes, elle ne dure pas ; fondée sur une idéologie séculière, elle ne tient pas : les soucis d’un vain labeur, d’une vaine sollicitude ne pourront pas nous en assurer la garde. Il faut la construire autrement, la garder autrement ; on ne va pas l’asseoir à même le sol, ni sur le sable qui est mouvant et se dérobe : elle doit avoir pour fondations les Prophètes et les Apôtres (cf. Ep 2, 20).
+
+        Elle a besoin de pierres vivantes pour grandir, d’une pierre angulaire pour se maintenir, d’une charpente aux poutres bien liées entre elles pour atteindre à la stature de l’homme parfait et aux dimensions du Corps du Christ ; elle doit être enfin ornée de la grâce et de la beauté des ornements spirituels.
+
+        Si elle est ainsi édifiée par Dieu, c’est-à-dire selon les directives de son enseignement, elle ne s’écroulera pas. Cette maison croîtra de manière à former plusieurs demeures, grâce à l’effort constructif et divers de tous les fidèles, de chacun de nous, en vue d’embellir et d’agrandir cette bienheureuse cité de Dieu.
+
+        De cette cité, le Seigneur est depuis longtemps le gardien vigilant. Il l’est quand il protège Abraham tout au long de ses voyages, quand il sauve Isaac de l’immolation qu’il avait demandée ; quand de Jacob réduit à servir il fait un homme riche ; quand de Joseph, vendu comme esclave, il fait un gouverneur de l’Égypte ; quand il enhardit Moïse face au Pharaon ; quand il choisit Josué pour en faire un chef d’armée ; quand il délivre David de toutes sortes de périls ; quand il gratifie Salomon du don de Sagesse ; quand il assiste les Prophètes, qu’il enlève Élie, qu’il fait choix d’Élisée, qu’il nourrit Daniel, qu’il rafraîchit les trois Enfants dans la fournaise prenant l’aspect d’un quatrième personnage ; quand, voulant naître d’une vierge, il en informe Joseph par la voix d’un ange ; quand il rassure Marie, qu’il envoie Jean devant lui, qu’il choisit les Apôtres, qu’il prie son Père en ces termes : Père saint, garde-les ; tant que j’étais avec eux, je les gardais en ton nom (Jn 17, 11-12) ; quand enfin après sa Passion, comme une étape spéciale de cette garde dont nous sommes éternellement l’objet, il promet d’être notre veilleur de nuit : Voici que je suis avec vous tous les jours jusqu’à la fin des temps (Mt 28, 20).
+
+        Telle est la garde éternelle de cette bienheureuse et sainte Cité, qui est une par la réunion d’une multitude, et qui, en chacun de nous aussi, est une cité pour Dieu. Cette cité doit donc être bâtie par le Seigneur, afin que, par une croissance progressive, elle parvienne à son complet achèvement. Une construction commencée ne saurait atteindre encore la perfection ; mais c’est en continuant de construire qu’on réalise pleinement cette perfection.
+      # Cf. 1 Th 2, 13 ; Ep 1, 13.
+      responsory: |-
+        R/ Quand vous avez reçu la parole de Dieu,
+        * Vous l’avez accueillie non pas comme une parole d’homme, mais comme ce qu’elle est réellement : la parole de Dieu.
+
+        V/ Vous avez écouté la parole de vérité, la bonne nouvelle de votre salut.
+        * Vous l’avez accueillie.
+
 mass:
   - massType: DAY_MASS
     entranceAntiphon:
@@ -39,6 +66,9 @@ mass:
         >où nous serons nourris de tes sacrements,
         >source de bonheur éternel.
         Par le Christ, notre Seigneur.
+    prefaceList:
+      - saints_1
+      - saints_2
     communionAntiphon:
       - content: |-
           Je suis avec vous tous les jours, dit le Seigneur, jusqu’à la fin des temps.

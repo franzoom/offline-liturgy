@@ -5,3 +5,33 @@ celebration:
   commons:
     - pastors_bishop
   color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Ensemble, réjouissons-nous dans le Seigneur,
+          célébrons ce jour de fête en l’honneur de saint Arbogast.
+          Que les anges se réjouissent avec nous et glorifient le Fils de Dieu !
+    collect:
+      - |-
+        Seigneur, maître du temps et de l’histoire, tu œuvres avec fidélité dans la vie de ton peuple ; écoute la prière que nous t’adressons en fêtant l’évêque saint Arbogast : rassemble par ta parole et tes sacrements ceux et celles qui forment ton Église en Alsace, et donne-leur de vivre dans la paix et l’unité.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Nous te présentons, Seigneur, ces dons préparés pour l’unique et parfait sacrifice ; qu’ils expriment et renforcent l’unité de ton peuple, dont saint Arbogast a été le bon et fidèle serviteur.
+        Par le Christ, notre Seigneur.
+    prefaceList:
+      - arbogast_of_strasbourg_bishop
+    communionAntiphon:
+      - biblicalReference: Ph 1, 6
+        content: |-
+          Celui qui a commencé en vous un si beau travail
+          le continuera jusqu’à son achèvement
+          au jour où viendra le Christ Jésus.
+    prayerAfterCommunion:
+      - |-
+        Après avoir communié au Corps et au Sang du Christ, nous te supplions, Seigneur, notre Dieu, fais qu’à la suite de l’évêque saint Arbogast, tes fidèles et leurs pasteurs s’efforcent d’annoncer l’Évangile avec conviction et en soient les témoins par une vie rayonnante de foi et de charité.
+        Par le Christ, notre Seigneur.
+    solemnBlessingList:
+      - arbogast_of_strasbourg_bishop

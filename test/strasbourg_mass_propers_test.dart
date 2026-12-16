@@ -8,6 +8,7 @@ void main() {
 
   for (final (month, day, slug, collect) in [
     (1, 27, 'amarinus_of_clermont_abbot_and_martyr', 'Fais grandir'),
+    (7, 21, 'arbogast_of_strasbourg_bishop', 'maître du temps'),
     (9, 7, 'anniversary_of_the_dedication_of_the_cathedral', 'Chaque année'),
     (12, 13, 'odilia_of_alsace_abbess', 'la source de toute lumière'),
   ]) {
@@ -23,6 +24,11 @@ void main() {
       expect(mass.offeringPrayer?.first, isNotEmpty);
       expect(mass.communionAntiphon?.first.content, isNotEmpty);
       expect(mass.prayerAfterCommunion?.first, isNotEmpty);
+      if (slug == 'arbogast_of_strasbourg_bishop') {
+        expect(mass.prefaceList?.first.data?.content, contains('ténèbres'));
+        expect(mass.solemnBlessingList?.first.hymnData?.content,
+            contains('Dieu vous protège et vous garde'));
+      }
       expect(mass.readingParts?.map((e) => e.partType),
           containsAllInOrder(['READING_1', 'PSALM', 'GOSPEL']));
     });

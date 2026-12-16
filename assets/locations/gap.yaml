@@ -3,6 +3,7 @@ geography: diocese
 parent: france
 frenchName: diocèse de Gap–Embrun
 frenchLocative: dans le diocèse de Gap–Embrun
+incomplete: true # textes propres non publiés
 
 feasts:
   peladius_of_embrun_bishop:
@@ -28,7 +29,7 @@ feasts:
   marcellinus_of_embrun_bishop:
     month: 4
     day: 20
-    precedence: 11
+    precedence: 8
   our_lady_of_laus:
     month: 5
     day: 1

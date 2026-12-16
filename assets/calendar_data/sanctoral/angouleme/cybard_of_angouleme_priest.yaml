@@ -195,3 +195,115 @@ firstVespers:
   oration:
     - |-
       Seigneur, nous célébrons aujourd’hui la solennité de saint Cybard ; Il a mené dans la solitude une vie de prière et de pénitence ; Que son intercession et son exemple nous aident à nous détacher de nos péchés, et à vivre selon ton Évangile.
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Gn 12, 1
+        content: |-
+          Quitte ton pays, ta parenté et la maison de ton père, et va vers le pays que je te montrerai.
+    collect:
+      - |-
+        %Pour la mémoire%
+        Seigneur, nous célébrons aujourd’hui la mémoire de saint Cybard ; il a mené dans la solitude une vie de prière et de pénitence ; que son intercession et son exemple nous aident à nous détacher de nos péchés, et à vivre selon ton évangile.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+      - |-
+        %Pour la solennité locale%
+        Seigneur, nous célébrons aujourd’hui la solennité de saint Cybard ; il a mené dans la solitude une vie de prière et de pénitence ; que son intercession et son exemple nous aident à nous détacher de nos péchés, et à vivre selon ton évangile.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    readingsOnlyAtSolemnity: true
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Sg 6, 12-19
+            headline: Saint Cybard s’est retiré du monde pour acquérir la sagesse de Dieu.
+            content: |-
+              La Sagesse est resplendissante, elle ne se flétrit pas. Elle se laisse aisément contempler par ceux qui l’aiment, elle se laisse trouver par ceux qui la cherchent.
+
+              Elle devance leurs désirs en se faisant connaître la première.
+
+              Celui qui la cherche dès l’aurore ne se fatiguera pas : il la trouvera assise à sa porte.
+
+              Penser à elle est la perfection du discernement, et celui qui veille à cause d’elle sera bientôt délivré du souci.
+
+              Elle va et vient à la recherche de ceux qui sont dignes d’elle ; au détour des sentiers, elle leur apparaît avec un visage souriant ; dans chacune de leurs pensées, elle vient à leur rencontre.
+
+              Le commencement de la Sagesse, c’est le désir vrai d’être instruit ; le souci de l’instruction, c’est l’amour ; l’amour, c’est de garder ses lois ; observer les lois, c’est l’assurance de l’incorruptibilité, et l’incorruptibilité rend proche de Dieu.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 54 (55), 2-3.7-8.17-18.23
+            chorus:
+              - chorusRef: 54, 23ab
+                content: |-
+                  Décharge ton fardeau sur le Seigneur ;
+                  il prendra soin de toi.
+            content: |-
+              Mon Dieu, écoute ma prière,
+              n’écarte pas ma demande.
+              Exauce-moi, je t’en prie, réponds-moi ;
+              inquiet, je me plains.
+
+              Alors, j’ai dit : « Qui me donnera des ailes de colombe ?
+              Je volerais en lieu sûr ;
+              loin, très loin, je m’enfuirais
+              pour chercher asile au désert. »
+
+              Pour moi, je crie vers Dieu ;
+              le Seigneur me sauvera.
+              Le soir et le matin et à midi,
+              je me plains, je suis inquiet.
+
+              Décharge ton fardeau sur le Seigneur :
+              il prendra soin de toi.
+              Jamais il ne permettra
+              que le juste s’écroule.
+      - partType: READING_2
+        partContents:
+          - biblicalRef: Rm 8, 18-27
+            headline: Saint Cybard a embrassé une vie de pénitence pour réaliser plus intensément sa condition de fils de Dieu.
+            content: |-
+              Frères, j’estime, en effet, qu’il n’y a pas de commune mesure entre les souffrances du temps présent et la gloire qui va être révélée pour nous.
+
+              En effet, la création attend avec impatience la révélation des fils de Dieu.
+
+              Car la création a été soumise au pouvoir du néant, non pas de son plein gré, mais à cause de celui qui l’a livrée à ce pouvoir. Pourtant, elle a gardé l’espérance d’être, elle aussi, libérée de l’esclavage de la dégradation, pour connaître la liberté de la gloire donnée aux enfants de Dieu.
+
+              Nous le savons bien, la création tout entière gémit, elle passe par les douleurs d’un enfantement qui dure encore.
+
+              Et elle n’est pas seule. Nous aussi, en nous-mêmes, nous gémissons ; nous avons commencé à recevoir l’Esprit Saint, mais nous attendons notre adoption et la rédemption de notre corps.
+
+              Car nous avons été sauvés, mais c’est en espérance ; voir ce qu’on espère, ce n’est plus espérer : ce que l’on voit, comment peut-on l’espérer encore ?
+
+              Mais nous, qui espérons ce que nous ne voyons pas, nous l’attendons avec persévérance.
+
+              Bien plus, l’Esprit Saint vient au secours de notre faiblesse, car nous ne savons pas prier comme il faut. L’Esprit lui-même intercède pour nous par des gémissements inexprimables.
+
+              Et Dieu, qui scrute les cœurs, connaît les intentions de l’Esprit puisque c’est selon Dieu que l’Esprit intercède pour les fidèles.
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Mt 19, 27-29
+            acclamationAntiphon: |-
+              Heureux qui craint le Seigneur, qui aime entièrement sa volonté !
+              Sa lignée sera puissante sur la terre ; la race des justes est bénie.
+            acclamationAntiphonReference: Ps 111 (112), 1-2
+            content: |-
+              En ce temps-là, Pierre prit la parole et dit à Jésus : « Voici que nous avons tout quitté pour te suivre : quelle sera donc notre part ? »
+
+              Jésus leur déclara : « Amen, je vous le dis : lors du renouvellement du monde, lorsque le Fils de l’homme siégera sur son trône de gloire, vous qui m’avez suivi, vous siégerez vous aussi sur douze trônes pour juger les douze tribus d’Israël.
+
+              Et celui qui aura quitté, à cause de mon nom, des maisons, des frères, des sœurs, un père, une mère, des enfants, ou une terre, recevra le centuple, et il aura en héritage la vie éternelle. »
+    offeringPrayer:
+      - |-
+        En ce jour anniversaire de la mort de ton serviteur saint Cybard, regarde avec bonté, Seigneur, le sacrifice que nous t’offrons, et conduis-nous au bonheur de l’éternité.
+        Par le Christ, notre Seigneur.
+    prefaceList:
+      - saints_1
+      - saints_2
+    communionAntiphon:
+      - biblicalReference: cf. Ps 90 (91), 1
+        content: |-
+          Qui se tient sous l’abri du Très-Haut, repose à l’ombre du Puissant.
+    prayerAfterCommunion:
+      - |-
+        Puisque nous venons de participer à la table du ciel, nous te supplions, Dieu tout-puissant, par l’intercession de saint Cybard dont nous célébrons la solennité (mémoire), accorde-nous de progresser sans fin dans ton amour.
+        Par le Christ, notre Seigneur.

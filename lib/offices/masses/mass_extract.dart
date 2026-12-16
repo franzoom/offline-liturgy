@@ -8,22 +8,25 @@ import '../../tools/yaml_map_loader.dart';
 ///
 /// Returns a [Masses] instance parsed from the `mass` key of the file.
 /// Returns an empty [Masses] if the file is missing or unparseable.
+/// The effective [precedence] limits which proper readings are available.
 Future<Masses> massExtract(
   String relativePath,
   DataLoader dataLoader, {
-  int? properPrecedence,
+  int? precedence,
 }) async {
   final data = await loadYamlMap(relativePath, dataLoader);
   if (data == null) return Masses();
 
   try {
     final masses = Masses.fromJson(data);
-    if (properPrecedence != null) {
-      for (final mass in masses.masses ?? const <Mass>[]) {
-        final parts = mass.readingParts;
-        if (parts != null) {
-          mass.readingParts = properPartsAtRank(parts, properPrecedence);
-        }
+    for (final mass in masses.masses ?? const <Mass>[]) {
+      final parts = mass.readingParts;
+      if (parts != null) {
+        mass.readingParts = properPartsAtRank(
+          parts,
+          precedence,
+          readingsOnlyAtSolemnity: mass.readingsOnlyAtSolemnity,
+        );
       }
     }
     return masses;

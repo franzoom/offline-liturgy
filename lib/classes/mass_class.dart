@@ -180,15 +180,16 @@ class MassReadingPart {
 }
 
 /// Filter a proper lectionary at the celebration's effective rank. A proper
-/// may appoint a second reading at a solemnity but permit it instead of the
-/// first reading outside the solemnity. Ordinary entries remain unchanged.
+/// may reserve all its readings for a solemnity, or restrict only a second
+/// reading. Unknown rank is treated as ferial.
 List<MassReadingPart> properPartsAtRank(
   List<MassReadingPart> parts,
-  int precedence,
-) {
-  if (precedence <= 4 || !parts.any((p) => p.outsideSolemnity != null)) {
-    return parts;
-  }
+  int? precedence, {
+  bool readingsOnlyAtSolemnity = false,
+}) {
+  if ((precedence ?? 13) <= 4) return parts;
+  if (readingsOnlyAtSolemnity) return [];
+  if (!parts.any((p) => p.outsideSolemnity != null)) return parts;
   final choices = [
     for (final part in parts)
       if (part.outsideSolemnity == OutsideSolemnity.firstReadingChoice)
@@ -301,6 +302,9 @@ class Mass {
   String? note;
   List<MassAntiphon>? entranceAntiphon;
   List<String>? collect;
+
+  /// True when the whole proper lectionary is reserved for a solemnity.
+  final bool readingsOnlyAtSolemnity;
   List<MassReadingPart>? readingParts;
   List<String>? offeringPrayer;
   // Alternative prefaces for this Mass, referenced by code and resolved like
@@ -325,6 +329,7 @@ class Mass {
     this.note,
     this.entranceAntiphon,
     this.collect,
+    this.readingsOnlyAtSolemnity = false,
     this.readingParts,
     this.offeringPrayer,
     this.prefaceList,
@@ -346,6 +351,7 @@ class Mass {
           .map((e) => MassAntiphon.fromJson(e))
           .toList(),
       collect: asYamlList(json['collect'])?.map((e) => e.toString()).toList(),
+      readingsOnlyAtSolemnity: json['readingsOnlyAtSolemnity'] == true,
       readingParts: asYamlList(json['readingParts'])
           ?.whereType<Map<String, dynamic>>()
           .map((e) => MassReadingPart.fromJson(e))

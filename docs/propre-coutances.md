@@ -8,4 +8,8 @@ Saint Lô est une fête diocésaine (solennité à Coutances et à Saint-Lô), e
 
 ## État de cette première proposition
 
-Le diocèse reste masqué dans le sélecteur. Le balayage de 2026 a contrôlé 3 307 offices et repéré dix lectures patristiques non fournies : Gaud, Achard, Sever, Omer, Aubert, Senier, Lô, les saints évêques de Coutances et Avranches, Fromond et Romphaire. Elles ne sont ni fabriquées ni remplacées par une attribution non vérifiée. Le fascicule de 1981 portant une mention de droits réservés, ses formulaires de messe ne sont pas reproduits.
+Le diocèse reste masqué dans le sélecteur. Le balayage de 2026 a contrôlé 3 307 offices et repéré dix lectures patristiques non fournies : Gaud, Achard, Sever, Omer, Aubert, Senier, Lô, les saints évêques de Coutances et Avranches, Fromond et Romphaire. Elles ne sont ni fabriquées ni remplacées par une attribution non vérifiée.
+
+## Messe
+
+Les 31 collectes attestées dans le corps du missel de 1981 (pp. 9–49) sont dans la couche messe. Les conclusions abrégées « Par Jésus Christ » sont développées selon la formule du missel ; Notre-Dame de Pontmain garde sa conclusion imprimée. La collecte d’Auguste Chapdelaine garde le titre de l’édition de 1981, tandis que le calendrier tient compte de sa canonisation. Pour la dédicace du Mont-Saint-Michel, seule la collecte du corps diocésain est reprise, à l’exclusion de l’annexe strictement locale. Les antiennes et prières imprimées de Notre-Dame de Pontmain et de la dédicace de la cathédrale sont reprises, ainsi que l’antienne de communion et la postcommunion de saint Lô. Le lectionnaire et les autres éléments ne sont pas recopiés dans ce lot ; aucun rang local n’est étendu. Les célébrations reprises du sanctoral romain sans fichier diocésain gardent leur formulaire existant.

@@ -9,3 +9,24 @@ celebration:
     - dedicace_outside
     - dedicace_inside
   color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Levons les yeux vers la Cité Sainte, la demeure de Dieu parmi les hommes, le Christ l’illumine de sa gloire. Ses portes sont ouvertes à tous. Vers elle, s’achemine le peuple des rachetés.
+    collect:
+      - |-
+        Au jour où notre Église cathédrale te fut consacrée, sous le vocable de la sainte Vierge Marie, écoute, Seigneur, la prière de tes fidèles : donne-nous par son intercession de constituer un peuple saint dont le culte te rende gloire.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Tandis que nous rappelons devant toi, Seigneur, le jour où tu as fait de notre Église cathédrale le lieu de ta gloire et de ta sainteté, nous te prions de nous transformer nous-mêmes en offrandes qui te soient agréables.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - content: |-
+          Nous sommes des pierres vivantes, qui servent à construire le Temple spirituel, le peuple sacerdotal qui appartient à Dieu.
+    prayerAfterCommunion:
+      - |-
+        Tu as voulu, Seigneur, que ton Église de la terre soit pour nous l’annonce de la Jérusalem céleste ; accorde-nous, par cette communion, d’être ici-bas le temple de ta grâce et d’entrer un jour près de la Vierge Marie, dans la demeure de ta gloire.
+        Par le Christ, notre Seigneur.

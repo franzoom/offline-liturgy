@@ -8,7 +8,7 @@ Les quinze célébrations correspondent au calendrier des p. 33–34 ; saint Mar
 
 ## Repérage du lectionnaire
 
-Les références ci-dessous indiquent les formulaires qui disposent de lectures propres dans le fascicule. Les textes eux-mêmes ne sont pas inclus dans ce lot.
+Les références ci-dessous indiquent les formulaires qui disposent de lectures propres dans le fascicule.
 
 | Célébration | Première lecture | Psaume ou cantique | Autre lecture | Évangile |
 |---|---|---|---|---|
@@ -21,4 +21,12 @@ Les références ci-dessous indiquent les formulaires qui disposent de lectures 
 
 Dans les quatre formulaires avec une autre lecture, celle-ci est proclamée comme deuxième lecture uniquement à la solennité locale. Ailleurs, les deux références sont des options de première lecture.
 
-Le diocèse reste masqué dans le sélecteur (marqueur `incomplete: true`) tant que le propre n’est pas disponible. Cette édition ne fournit pas les textes propres à la Liturgie des Heures.
+Le diocèse reste masqué dans le sélecteur (marqueur `incomplete: true`) tant que l’ensemble du propre n’est pas disponible. Cette édition ne fournit pas les textes propres à la Liturgie des Heures.
+
+## Formulaires et textes
+
+Les quinze célébrations disposent des éléments du fascicule (p. 37–98). La dédicace garde les formulaires existants du commun : celui à l’intérieur de l’église consacrée à la cathédrale, l’autre ailleurs. Pour les mémoires, la lecture de la férie reste le choix par défaut. À Notre-Dame du Laus, la préface imprimée dans le propre est proposée avec le formulaire ; le cantique de Judith conserve ses trois strophes.
+
+Les conclusions abrégées des oraisons sont développées. L’antienne de communion du 3 février corrige une coquille d’impression (« veut fait » → « fait », Jn 15, 15). Aucune entrée n’est ajoutée pour les titulaires propres aux seules paroisses. Les lectures de la messe votive du Laus (p. 99 et suivantes) ne sont pas ajoutées au calendrier fixe.
+
+Les tests du moteur couvrent le maintien du masquage, la conservation de la férie pour les mémoires, les quatre bascules fête/solennité, une collecte avec sa conclusion et la résolution de la préface du Laus.

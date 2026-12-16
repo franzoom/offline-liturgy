@@ -1,0 +1,32 @@
+celebration:
+  title: Saint Léonce
+  subtitle: évêque
+  description: Léonce, frère de saint Castor, naquit à Nîmes et fut évêque de Fréjus.
+  commons:
+  - pastors_bishop
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Si 45, 30
+        content: |-
+          Le Seigneur a conclu avec saint Léonce une alliance de paix.
+          Il en a fait un chef
+          qui possède à jamais la dignité du sacerdoce.
+    collect:
+      - |-
+        Accorde-nous, Seigneur, à la prière de saint Léonce, pasteur de ton Église, de connaître ta joie et d’éprouver le secours de celui dont nous célébrons les mérites.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        En célébrant, Seigneur, la mémoire des saints, nous offrons ce sacrifice à ta louange ; c’est en lui que nous mettons notre espoir : qu’il nous délivre du mal aujourd’hui et demain.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Jn 10, 11
+        content: |-
+          Le bon pasteur donne sa vie pour ses brebis.
+    prayerAfterCommunion:
+      - |-
+        Que cette communion, Seigneur notre Dieu, ravive en nous l’ardeur de charité et nous brûle de ce feu qui dévorait saint Léonce alors qu’il se dépensait pour ton Église.
+        Par le Christ, notre Seigneur.

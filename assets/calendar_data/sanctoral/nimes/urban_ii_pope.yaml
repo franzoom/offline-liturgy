@@ -1,0 +1,36 @@
+celebration:
+  title: Bienheureux Urbain II
+  subtitle: pape
+  description: Il consacra la cathédrale de Nîmes.
+  commons:
+  - pastors_pope
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Armé du signe de la croix,
+          le pape Urbain II entraîna les fidèles
+          à délivrer le tombeau du Christ.
+          Levons aujourd’hui les yeux vers la cité sainte,
+          la Jérusalem céleste,
+          où nous attend la gloire du Ressuscité.
+    collect:
+      - |-
+        Tandis que nous célébrons, Seigneur, le bienheureux Urbain II qui dépensa ses forces pour réformer l’Église et libérer les lieux saints, accorde-nous d’assumer, avec la même vigueur, nos responsabilités dans le monde d’aujourd’hui pour que vienne ton Royaume.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        En faisant mémoire du bienheureux Urbain II, nous te présentons, Seigneur, nos offrandes : dispose nos cœurs à entrer toujours davantage dans le mystère de la croix que nous célébrons en cette eucharistie.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - content: |-
+          Ne cherchez plus dans son tombeau
+          celui qui est vivant,
+          Le Christ est vainqueur de la mort,
+          par la puissance de sa croix, il nous donne la vie.
+    prayerAfterCommunion:
+      - |-
+        Tandis que brille à nos yeux, Seigneur, la puissance de la croix, accorde-nous, par cette communion, de reprendre courage pour marcher résolument, comme le bienheureux Urbain II, sur le chemin qui mène jusqu’à Toi.
+        Par le Christ, notre Seigneur.

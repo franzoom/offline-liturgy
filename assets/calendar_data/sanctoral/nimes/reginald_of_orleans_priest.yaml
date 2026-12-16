@@ -1,0 +1,36 @@
+celebration:
+  title: Bienheureux Réginald
+  subtitle: prêtre
+  description: Mémoire obligatoire à Saint-Gilles.
+  commons:
+  - pastors
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Ps 36, 3-4
+        content: |-
+          Fais confiance au Seigneur et agis bien ;
+          habite la terre et reste fidèle.
+          Mets ta joie dans le Seigneur :
+          il comblera les désirs de ton cœur.
+    collect:
+      - |-
+        Seigneur Dieu, tu as attiré le bienheureux Réginald, soutenu par la Mère de miséricorde, sur les voies de la pauvreté évangélique et tu lui as donné d’y entraîner ses frères ; accorde-nous, à sa prière, de nous hâter joyeusement, dans la fidélité à ta Parole, sur les chemins de tes commandements.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Dieu de grande bonté, dans le bienheureux Réginald, tu as détruit le vieil homme pour créer un homme nouveau à ton image : accorde-nous d’être renouvelés comme lui afin que nous puissions te plaire en t’offrant ce sacrifice de pardon et de paix.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Mt 19, 27-29
+        content: |-
+          « Vraiment, dit le Seigneur,
+          vous qui avez tout quitté pour me suivre,
+          vous recevrez le centuple,
+          et vous aurez en héritage la vie éternelle. »
+    prayerAfterCommunion:
+      - |-
+        Par la puissance de cette communion, Seigneur, conduis-nous toujours dans la voie de ton amour comme tu fis pour le bienheureux Réginald ; l’œuvre de salut que tu as entreprise en nous, poursuis-la jusqu’au jour du Christ.
+        Par le Christ, notre Seigneur.

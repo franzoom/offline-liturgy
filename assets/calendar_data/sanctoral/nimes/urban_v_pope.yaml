@@ -1,0 +1,35 @@
+celebration:
+  title: Bienheureux Urbain V
+  subtitle: pape
+  description: Le 6 novembre est l’anniversaire de son ordination épiscopale.
+  commons:
+  - pastors_pope
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Ez 34, 11.23-24
+        content: |-
+          « Je prendrai soin de mon troupeau, dit le Seigneur ;
+          je lui donnerai moi-même un berger pour le conduire.
+          Et moi, le Seigneur, je serai leur Dieu ».
+    collect:
+      - |-
+        Seigneur notre Dieu, tu as donné au bienheureux Urbain V une force inébranlable pour fortifier et répandre la foi de ton Église : accorde-nous par son intercession de rester fidèles à ta parole et d’y conformer toujours mieux notre vie.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Grâce à l’offrande qui t’est présentée, Seigneur, en la fête du bienheureux Urbain V, daigne accorder à tes fidèles les biens de l’unité et de la paix.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Jn 21, 15-17
+        content: |-
+          Jésus dit à Pierre : « Simon, fils de Jean,
+          est-ce que tu m’aimes vraiment ? »
+          Pierre lui répondit : « Seigneur, tu sais tout :
+          tu sais que je t’aime vraiment ».
+    prayerAfterCommunion:
+      - |-
+        Par cette communion, Seigneur notre Dieu, entretiens en nous la vraie foi que nous avons reçue de la prédication des apôtres et que le bienheureux Urbain V a gardée avec amour.
+        Par le Christ, notre Seigneur.

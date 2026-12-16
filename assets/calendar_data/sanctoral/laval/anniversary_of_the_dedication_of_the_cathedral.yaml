@@ -1,0 +1,30 @@
+celebration:
+  title: Dédicace de la cathédrale de Laval
+  description: Fête dans le diocèse. Solennité à la cathédrale.
+  commons:
+  - dedicace_outside
+  - dedicace_inside
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Ap 21, 3
+        content: |-
+          « Voici la demeure de Dieu avec les hommes ; il demeurera avec eux, et ils seront son peuple : Dieu lui-même sera avec eux ».
+    collect:
+      - |-
+        Chaque année, tu fais revivre pour nous, Seigneur, le jour où notre église-cathédrale a été consacrée. Donne à ceux qui s’assemblent en ton Nom, de savoir t’adorer, t’aimer et te servir afin de parvenir sous ta conduite aux biens du ciel que tu as promis.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Accueille, Seigneur, le sacrifice que nous t’offrons. Et donne à ceux qui te supplient dans ton Église d’être fortifiés par tes sacrements et de voir leurs prières exaucées.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: 1 P 2, 5
+        content: |-
+          « Nous sommes des pierres vivantes, qui servent à construire le Temple spirituel, le peuple sacerdotal qui appartient à Dieu ».
+    prayerAfterCommunion:
+      - |-
+        Tu as voulu, Seigneur, que ton Église de la terre soit pour nous l’annonce de la Jérusalem céleste. Accorde-nous par cette communion, d’être ici-bas le temple de ta grâce et d’entrer un jour dans la demeure de ta gloire.
+        Par le Christ, notre Seigneur.

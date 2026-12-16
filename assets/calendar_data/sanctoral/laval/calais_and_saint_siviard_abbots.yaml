@@ -4,3 +4,26 @@ celebration:
   commons:
   - saints-male
   color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Ps 23, 5-6
+        content: |-
+          Saint Calais et saint Siviard ont reçu la bénédiction du Seigneur, ils ont trouvé grâce devant Dieu leur Sauveur, car ils appartiennent à la race de ceux qui cherchent Dieu.
+    collect:
+      - |-
+        Au milieu des changements de ce monde, accorde-nous, Seigneur, un amour passionné pour les réalités d’en-haut, toi qui nous as donné, dans les saints Calais et Siviard, des modèles de perfection évangélique.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        En ce jour où nous fêtons saint Calais et saint Siviard, Dieu tout-puissant, nous te supplions et nous déposons nos offrandes sur ton autel. Qu’elles servent à la louange de ta gloire et nous donnent les richesses de ta grâce.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Lc 11, 28
+        content: |-
+          « Heureux ceux qui entendent la Parole de Dieu et qui la gardent », dit le Seigneur Jésus.
+    prayerAfterCommunion:
+      - |-
+        Par la puissance de cette communion, Seigneur, conduis-nous toujours dans la voie de ton amour, comme tu fis pour saint Calais et saint Siviard ; L’œuvre de salut que tu as entreprise en nous, poursuis-la jusqu’au jour du Christ.
+        Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.

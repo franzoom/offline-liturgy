@@ -4,3 +4,141 @@ celebration:
   commons:
   - virgin-mary
   color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Ap 12, 1
+        content: |-
+          Un signe grandiose apparut dans le ciel ; une femme, ayant le soleil pour manteau, la lune sous les pieds et, sur la tête, une couronne de douze étoiles.
+    collect:
+      - |-
+        Dans ta bonté paternelle, Seigneur, tu soutiens l’espérance de tes enfants ; rends-nous persévérants dans la prière, afin que nous vivions le regard tourné vers Celui que la Vierge nous présente comme le fondement de notre foi et de notre espérance, Jésus Christ, ton Fils, notre Seigneur et notre Dieu.
+        Lui qui règne.
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Is 9, 1-6
+            headline: « Un enfant nous est né »
+            content: |-
+              Le peuple qui marchait dans les ténèbres
+              >a vu se lever une grande lumière ;
+              et sur les habitants du pays de l’ombre,
+              >une lumière a resplendi.
+              Tu as prodigué la joie,
+              tu as fait grandir l’allégresse :
+              ils se réjouissent devant toi,
+              comme on se réjouit de la moisson,
+              comme on exulte au partage du butin.
+              Car le joug qui pesait sur lui,
+              la barre qui meurtrissait son épaule,
+              >le bâton du tyran,
+              tu les as brisés comme au jour de Madiane.
+              Et les bottes qui frappaient le sol,
+              et les manteaux couverts de sang,
+              >les voilà tous brûlés :
+              le feu les a dévorés.
+              Oui, un enfant nous est né,
+              un fils nous a été donné !
+              Sur son épaule est le signe du pouvoir ;
+              son nom est proclamé :
+              >« Conseiller-merveilleux, Dieu-Fort,
+              >Père-à-jamais, Prince-de-la-Paix. »
+              Et le pouvoir s’étendra,
+              et la paix sera sans fin
+              pour le trône de David et pour son règne
+              qu’il établira, qu’il affermira
+              >sur le droit et la justice
+              dès maintenant et pour toujours.
+              Il fera cela, l’amour jaloux du Seigneur de l’univers !
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Lc 1, 46b-47, 48-49, 50-51, 52-53, 54-55
+            label: Cantique de Marie
+            refAbbr: Lc 1, 49
+            chorus:
+              - chorusRef: Lc 1, 49
+                content: |-
+                  Le Puissant fit pour moi des merveilles ;
+                  Saint est son nom !
+              - chorusRef: null
+                content: |-
+                  ou : Heureuse Vierge Marie,
+                  qui portas en toi le Fils du Père éternel !
+            content: |-
+              Mon âme exalte le Seigneur,
+              exulte mon esprit en Dieu, mon Sauveur !
+
+              Il s’est penché sur son humble servante ;
+              désormais tous les âges me diront bienheureuse.
+              Le Puissant fit pour moi des merveilles ;
+              Saint est son nom !
+
+              Sa miséricorde s’étend d’âge en âge
+              sur ceux qui le craignent.
+              Déployant la force de son bras,
+              il disperse les superbes.
+
+              Il renverse les puissants de leurs trônes,
+              il élève les humbles.
+              Il comble de biens les affamés,
+              renvoie les riches les mains vides.
+
+              Il relève Israël son serviteur,
+              il se souvient de son amour,
+              de la promesse faite à nos pères,
+              en faveur d’Abraham et sa descendance à jamais.
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Jn 2, 1-11
+            headline: « La mère de Jésus était là »
+            content: |-
+              En ce temps-là,
+              il y eut un mariage à Cana de Galilée.
+              La mère de Jésus était là.
+              Jésus aussi avait été invité au mariage
+              avec ses disciples.
+              Or, on manqua de vin.
+              La mère de Jésus lui dit :
+              « Ils n’ont pas de vin. »
+              Jésus lui répond :
+              « Femme, que me veux-tu ?
+              Mon heure n’est pas encore venue. »
+              Sa mère dit à ceux qui servaient :
+              « Tout ce qu’il vous dira, faites-le. »
+              Or, il y avait là six jarres de pierre
+              pour les purifications rituelles des Juifs ;
+              chacune contenait deux à trois mesures
+              (c’est-à-dire environ cent litres).
+              Jésus dit à ceux qui servaient :
+              « Remplissez d’eau les jarres. »
+              Et ils les remplirent jusqu’au bord.
+              Il leur dit :
+              « Maintenant, puisez,
+              et portez-en au maître du repas. »
+              Ils lui en portèrent.
+              Et celui-ci goûta l’eau changée en vin.
+              Il ne savait pas d’où venait ce vin,
+              mais ceux qui servaient le savaient bien,
+              eux qui avaient puisé l’eau.
+              Alors le maître du repas appelle le marié
+              et lui dit :
+              « Tout le monde sert le bon vin en premier
+              et, lorsque les gens ont bien bu, on apporte le moins bon.
+              Mais toi, tu as gardé le bon vin jusqu’à maintenant. »
+              Tel fut le commencement des signes que Jésus accomplit.
+              C’était à Cana de Galilée.
+              Il manifesta sa gloire,
+              et ses disciples crurent en lui.
+    offeringPrayer:
+      - |-
+        Accepte, Seigneur, l’offrande de ton peuple en prière, par l’intercession de la Vierge Marie. Qu’elle nous obtienne le pardon et la paix.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Lc 1, 48
+        content: |-
+          Toutes les générations me diront bienheureuse, car le Seigneur a regardé son humble servante.
+    prayerAfterCommunion:
+      - |-
+        À la table de famille, où tu invites tes enfants, Seigneur, tu nous as partagé le Pain de la Vie ; fais qu’il demeure pour nous le ferment de l’unité et la source de la paix.
+        Par le Christ, notre Seigneur.

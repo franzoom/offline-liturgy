@@ -4,3 +4,25 @@ celebration:
   commons:
   - martyrs
   color: red
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - content: |-
+          Soyons dans l’action de grâce pour la splendeur du témoignage rendu aujourd’hui par tant de martyrs. Ils sont allés à la mort comme à une fête.
+    collect:
+      - |-
+        En appelant, Seigneur, tes prêtres Thomas et Louis au témoignage suprême du martyre, tu as manifesté que tu n’aimes rien tant que la liberté de ton Église ; Par leur intercession, accorde à tous les baptisés de témoigner de toi sans entraves devant les hommes.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Seigneur, nous t’offrons ce sacrifice pour fêter la mémoire des bienheureux martyrs Thomas et Louis, que les épreuves ne purent arracher à l’unité de ton Église.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Rm 8, 38-39
+        content: |-
+          « Ni la mort, ni la vie, ni aucune créature, rien ne pourra nous séparer de l’amour du Christ ».
+    prayerAfterCommunion:
+      - |-
+        Tu as fait briller en tes martyrs, Thomas et Louis, Seigneur, la splendeur du mystère de la Croix. Maintenant que nous sommes fortifiés par ce sacrifice, accorde-nous de rester toujours unis au Christ, et de travailler dans l’Église au salut de tous les hommes.
+        Par le Christ, notre Seigneur.

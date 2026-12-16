@@ -4,3 +4,26 @@ celebration:
   commons:
   - saints-female_religious
   color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Mt 25, 34.40
+        content: |-
+          À ceux qui l’ont servi dans leurs frères, le Seigneur dit : « Venez les bénis de mon Père. J’étais malade et vous m’avez visité … Vraiment, je vous le dis, chaque fois que vous l’avez fait à l’un de ces petits qui sont mes frères, c’est à moi que vous l’avez fait ».
+    collect:
+      - |-
+        Seigneur, toi qui es l’auteur de toute perfection, tu as mis en lumière la vie exemplaire de la bienheureuse Marguerite d’Alençon dans sa situation de mère de famille, puis de religieuse ; par son intercession, accorde-nous de répondre fidèlement à notre vocation et de rendre témoignage par la clarté de notre vie.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Regarde, Seigneur, le sacrifice de ton peuple : il te l’offre avec ferveur en l’honneur de la bienheureuse Marguerite ; Qu’il en reçoive des grâces de salut.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Jn 13, 35
+        content: |-
+          « Ce qui montrera à tous les hommes que vous êtes mes disciples, dit le Seigneur, c’est l’amour que vous aurez les uns pour les autres ».
+    prayerAfterCommunion:
+      - |-
+        Que cette Eucharistie, Dieu tout-puissant, nous apporte lumière et ferveur, en ce jour où nous honorons la bienheureuse Marguerite. Que nos cœurs brûlent toujours du désir de la sainteté, et que notre vie se passe à faire le bien.
+        Par le Christ, notre Seigneur.

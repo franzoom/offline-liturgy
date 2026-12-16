@@ -5,3 +5,26 @@ celebration:
   commons:
   - pastors_bishop
   color: white
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Is 62, 6
+        content: |-
+          Célébrons dans la joie l’évêque saint Tugdual, protecteur de la cité. Sur ses remparts, Dieu l’a placé comme veilleur : de jour et de nuit il veille et il tient en éveil la mémoire du Seigneur.
+    collect:
+      - |-
+        Accorde-nous, Dieu tout-puissant, de célébrer dignement l’évêque saint Tugdual, dont l’Église de Laval vénère les Reliques. Puisque tu lui as donné de se dévouer par la parole et par l’exemple à ceux dont il avait reçu la charge, fais que nous ressentions toujours l’appui de sa prière auprès de toi.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Regarde avec bonté, Seigneur, l’offrande que nous apportons à ton autel au jour où nous fêtons saint Tugdual. En nous procurant ton pardon, qu’elle serve ta gloire.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Is 26, 1-4
+        content: |-
+          Nous avons une ville forte. Le Seigneur a mis pour sauvegarde muraille et avant-mur. Prenez appui sur le Seigneur à jamais, sur lui, le Roc éternel.
+    prayerAfterCommunion:
+      - |-
+        En ce jour où nous fêtons saint Tugdual, nous te prions, Seigneur. Maintenant que l’Eucharistie nous a fortifiés, permets que le don gratuit de ton amour fasse notre bonheur pour l’éternité.
+        Par le Christ, notre Seigneur.

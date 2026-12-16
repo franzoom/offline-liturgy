@@ -4,3 +4,26 @@ celebration:
   commons:
   - martyr
   color: red
+
+mass:
+  - massType: DAY_MASS
+    entranceAntiphon:
+      - biblicalReference: Ps 36, 39
+        content: |-
+          Les justes ont appelé : Dieu les a entendus ; de toutes leurs angoisses, il les a délivrés.
+    collect:
+      - |-
+        Seigneur Dieu, tu as donné au bienheureux Charles dans l’extrême détresse de la déportation, la grâce de la fidélité et du pardon ; accorde-nous, à son exemple, de demeurer toujours attachés à ton Église et ardents à nous réconcilier avec nos frères.
+        Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Puisse le sacrifice que nous te présentons, Seigneur, en mémoire du triomphe du bienheureux Charles allumer en nos cœurs le feu de ton amour et nous obtenir les biens que tu promets à ceux qui restent fidèles.
+        Par le Christ, notre Seigneur.
+    communionAntiphon:
+      - biblicalReference: Rm 8, 38-39
+        content: |-
+          « Ni la mort, ni la vie, ni aucune créature ne pourra nous séparer de l’amour du Christ ».
+    prayerAfterCommunion:
+      - |-
+        Déjà renouvelés par tes mystères très saints, nous te supplions, Seigneur : puissions-nous imiter le courage du Bienheureux Charles afin de connaître un jour le bonheur du ciel que tu réserves à ceux qui souffrent pour toi.
+        Par le Christ, notre Seigneur.

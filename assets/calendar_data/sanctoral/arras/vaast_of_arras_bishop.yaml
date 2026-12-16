@@ -1,0 +1,60 @@
+celebration:
+  title: Saint Vaast
+  subtitle: évêque, patron principal du diocèse
+  commons:
+  - pastors_founder
+  color: white
+  description: Saint Vaast prépara Clovis au baptême. Saint Rémi le consacra évêque et l’envoya évangéliser les Églises d’Arras et de Cambrai. Il mourut le 6 février 539. Solennité à Arras et là où saint Vaast est patron du lieu.
+
+oration:
+- Par la vie ardente de l’évêque saint Vaast, tu as daigné, Seigneur, nous appeler à te connaître ; tandis que nous célébrons sa fête, fais-nous la grâce de ressentir sa protection.
+firstVespers:
+  psalmody:
+  - antiphon:
+    - Le Seigneur a accordé à saint Vaast sa grâce pour enseigner et convertir les Francs.
+  - antiphon:
+    - 'Saint Vaast conduisait à la source de vie le roi impatient d’être baptisé : Rémi le purifiait dans la fontaine du salut.'
+  - antiphon:
+    - La divine providence a envoyé à la ville d’Arras le bienheureux Vaast pour y annoncer la parole de vie.
+  evangelicAntiphon:
+    common:
+    - C’est lui, le bienheureux Vaast, que sa grande réputation fit appeler auprès du roi Clovis, pour lui enseigner la parole de Dieu au cours de son voyage.
+morning:
+  psalmody:
+  - antiphon:
+    - Le Seigneur a accordé à saint Vaast sa grâce pour enseigner et convertir les Francs.
+  - antiphon:
+    - 'Saint Vaast conduisait à la source de vie le roi impatient d’être baptisé : Rémi le purifiait dans la fontaine du salut.'
+  - antiphon:
+    - La divine providence a envoyé à la ville d’Arras le bienheureux Vaast pour y annoncer la parole de vie.
+  evangelicAntiphon:
+    common:
+    - Homme de Dieu et prédicateur insigne, saint Vaast a guéri deux malades aux portes mêmes de la ville d’Arras.
+vespers:
+  psalmody:
+  - antiphon:
+    - Le Seigneur a accordé à saint Vaast sa grâce pour enseigner et convertir les Francs.
+  - antiphon:
+    - 'Saint Vaast conduisait à la source de vie le roi impatient d’être baptisé : Rémi le purifiait dans la fontaine du salut.'
+  - antiphon:
+    - La divine providence a envoyé à la ville d’Arras le bienheureux Vaast pour y annoncer la parole de vie.
+  evangelicAntiphon:
+    common:
+    - Ô bienheureux Vaast, saint évêque, ta mort fut annoncée par une nuée lumineuse.
+
+mass:
+  - massType: DAY_MASS
+    collect:
+      - |-
+        Par la vie ardente de l’évêque saint Vaast, tu as daigné, Seigneur, nous appeler à te connaître ; tandis que nous célébrons sa fête, fais-nous la grâce de ressentir sa protection.
+        Par Jésus Christ, ton Fils, notre Seigneur,
+        >qui vit et règne avec toi dans l’unité du Saint-Esprit,
+        >Dieu, pour les siècles des siècles.
+    offeringPrayer:
+      - |-
+        Reçois avec bonté, Seigneur, les offrandes que nous te présentons, et daigne allumer en nous cet esprit apostolique dont tu as fait brûler le cœur de saint Vaast notre père.
+        Par le Christ, notre Seigneur.
+    prayerAfterCommunion:
+      - |-
+        Regarde, Seigneur, ta famille que la prédication de saint Vaast a engendrée et que le sacrement du corps du Christ a nourrie ; et nous qui avons reçu la foi par son ministère, daigne nous remplir d’amour par ses prières.
+        Par le Christ, notre Seigneur.

@@ -39,6 +39,12 @@ Calendar getCalendar(
 
   calendar.calendarData.addAll(cal1.calendarData);
   calendar.calendarData.addAll(cal2.calendarData);
+  final dates = [...cal1.calendarData.keys, ...cal2.calendarData.keys];
+  if (usesFrenchCalendar(location, data.locationData)) {
+    calendar.frenchAelfDays.addAll(dates);
+  } else {
+    calendar.frenchAelfDays.removeAll(dates);
+  }
 
   // Downgrade obligatory memorials to optional during privileged times
   calendar.downgradeMemorialsDuringPrivilegedTimes();

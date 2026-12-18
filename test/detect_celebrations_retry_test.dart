@@ -3,7 +3,6 @@
 
 import 'package:test/test.dart';
 import 'package:offline_liturgy/offline_liturgy.dart';
-import 'package:offline_liturgy/offices/office_detection.dart';
 
 /// Fails on its first read, then reads the package assets.
 class _FailingOnceLoader extends FileSystemDataLoader {

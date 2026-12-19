@@ -1,0 +1,48 @@
+# Builds the static Lauds/Vespers site (tool/static_site) and deploys it to
+# GitHub Pages. Runs every night so the published window keeps moving.
+# Repository settings → Pages → Source must be set to "GitHub Actions".
+name: Static site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+      - run: dart pub get
+      - name: Build site (one week back, four months ahead)
+        run: |
+          dart run tool/static_site/build_site.dart \
+            --location lyon \
+            --from "$(date -u -d '-7 days' +%F)" \
+            --days 130 \
+            --out build/site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

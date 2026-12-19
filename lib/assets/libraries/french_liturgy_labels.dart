@@ -98,7 +98,7 @@ const Map<String, String> liturgyLabels = {
   "officeIntroductionLent":
       "V/ Dieu, viens à mon aide.\nR/ Seigneur, à notre secours.\n\nGloire au Père, et au Fils, et au Saint-Esprit,\nau Dieu qui est, qui était et qui vient,\npour les siècles des siècles.\nAmen.",
   "invitatoryIntroduction":
-      "R/ Seigneur, ouvre mes lèvres.\nV/ Et ma bouche publiera ta louange.",
+      "V/ Seigneur, ouvre mes lèvres.\nR/ Et ma bouche publiera ta louange.",
   "officeBenediction":
       "[rubric]Si l’office est présidé par un prêtre ou un diacre :[/rubric]\nV/ Le Seigneur soit avec vous.\nR/ Et avec votre esprit.\n\nQue Dieu tout-puissant vous bénisse,\nle Père, et le Fils, et le Saint-Esprit. Amen.\n\nV/ Bénissons le Seigneur.\nR/ Nous rendons grâce à Dieu.\n\n[rubric]Si l’office n’est pas présidé par un prêtre ou un diacre, et dans la récitation privée :[/rubric]\nQue le Seigneur nous bénisse,\nqu’il nous garde de tout mal\net nous conduise à la vie éternelle.\nAmen.\n\n[rubric]ou bien :[/rubric]\nQue le Dieu de l’espérance vous remplisse\nde toute joie et de toute paix\ndans la foi. Amen",
   "shortBlessing": "V/ Bénissons le Seigneur.\nR/ Nous rendons grâce à Dieu.",
@@ -159,7 +159,7 @@ const Map<String, String> readingsTypeLabels = {
   'READING_5': 'Cinquième lecture',
   'READING_6': 'Sixième lecture',
   'READING_7': 'Septième lecture',
-  'EPISTLE': "Épitre",
+  'EPISTLE': "Épître",
   'PSALM': 'Psaume',
   'CANTICLE': 'Cantique',
   'ALLELUIA': 'Acclamation de l’Évangile',

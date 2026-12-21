@@ -8,12 +8,16 @@ final RegExp _conclusionMarker = RegExp(r'\s*\{conclusion:([a-z-]+)\}');
 
 /// Replaces the `{conclusion:<code>}` marker of an oration with the
 /// conclusion [length] of that code (see [orationConclusions]), put where the
-/// marker stood. An oration without a marker is returned unchanged; a marker
-/// with an unknown code is dropped, so it never reaches the reader.
+/// marker stood: after a space, or on a line of its own when the oration is
+/// laid out in lines (verses). An oration without a marker is returned
+/// unchanged; a marker with an unknown code is dropped, so it never reaches
+/// the reader.
 String resolveOrationConclusion(String oration, OrationLength length) =>
     oration.replaceAllMapped(_conclusionMarker, (match) {
       final text = orationConclusions[match.group(1)]?[length.name];
-      return text == null ? '' : ' $text';
+      if (text == null) return '';
+      final inLines = oration.substring(0, match.start).contains('\n');
+      return '${inLines ? '\n' : ' '}$text';
     });
 
 /// [resolveOrationConclusion] over a list of orations; null stays null.

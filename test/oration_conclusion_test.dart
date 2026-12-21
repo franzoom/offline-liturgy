@@ -26,6 +26,15 @@ void main() {
         'Prière. Toi qui vis et règnes pour les siècles des siècles.\n[rubric]\nAmen');
   });
 
+  test('an oration laid out in lines gets its conclusion on a line of its own',
+      () {
+    expect(
+        resolveOrationConclusion(
+            'Dieu qui es bon,\n>accorde-nous la paix. {conclusion:christ}',
+            OrationLength.short),
+        'Dieu qui es bon,\n>accorde-nous la paix.\nPar Jésus, le Christ, notre Seigneur.');
+  });
+
   test('an oration without marker is unchanged, an unknown code is dropped',
       () {
     expect(

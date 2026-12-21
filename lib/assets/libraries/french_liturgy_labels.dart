@@ -183,3 +183,29 @@ const Map<String, String> massTypeLabels = {
   'PROCESSION_WITH_PALMS': 'Procession des Rameaux',
   'MASS_OF_THE_PASSION': 'Messe de la Passion'
 };
+
+/// Conclusions of the orations of the Divine Office, keyed by the code written
+/// in the data as a `{conclusion:<code>}` marker (see
+/// lib/tools/oration_conclusion.dart), then by `long` (Lauds and Vespers) or
+/// `short` (Office of Readings and the little hours, Compline included).
+/// - `christ`: the usual conclusion;
+/// - `son-mentioned`: the prayer is addressed to the Father but mentions the
+///   Son at its end;
+/// - `son`: the prayer is addressed to the Son.
+const Map<String, Map<String, String>> orationConclusions = {
+  'christ': {
+    'long':
+        'Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.',
+    'short': 'Par Jésus, le Christ, notre Seigneur.',
+  },
+  'son-mentioned': {
+    'long':
+        'Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.',
+    'short': 'Lui qui vit et règne pour les siècles des siècles.',
+  },
+  'son': {
+    'long':
+        'Toi qui vis et règnes avec le Père dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.',
+    'short': 'Toi qui vis et règnes pour les siècles des siècles.',
+  },
+};

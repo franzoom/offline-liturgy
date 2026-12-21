@@ -1,3 +1,4 @@
+import '../../tools/oration_conclusion.dart';
 import 'dart:developer';
 
 import '../../classes/morning_class.dart';
@@ -41,6 +42,9 @@ Future<Morning> morningExport(CelebrationContext celebrationContext) async {
   // 6. Texts, evangelic antiphons of the year, paschal alléluia, Benedictus
   await completeHourPrayer(morningOffice, celebrationContext,
       canticleSvgCode: 'NT_2', invitatory: morningOffice.invitatory);
+
+  morningOffice.oration =
+      resolveOrationConclusions(morningOffice.oration, OrationLength.long);
 
   return morningOffice;
 }

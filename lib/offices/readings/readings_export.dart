@@ -1,3 +1,4 @@
+import '../../tools/oration_conclusion.dart';
 import 'dart:developer';
 
 import '../../classes/readings_class.dart';
@@ -83,6 +84,9 @@ Future<Readings> readingsExport(CelebrationContext context) async {
 
   // Apply paschal alléluia to psalm antiphons
   applyPaschalToPsalmody(readingsOffice.psalmody, lt);
+
+  readingsOffice.oration =
+      resolveOrationConclusions(readingsOffice.oration, OrationLength.short);
 
   return readingsOffice;
 }

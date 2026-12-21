@@ -1,3 +1,4 @@
+import '../../tools/oration_conclusion.dart';
 import '../../classes/vespers_class.dart';
 import '../../classes/office_elements_class.dart';
 import './ferial_vespers_resolution.dart';
@@ -37,6 +38,9 @@ Future<Vespers> vespersExport(CelebrationContext celebrationContext) async {
   // Sunday of Advent already takes the new liturgical year.
   await completeHourPrayer(vespersOffice, celebrationContext,
       canticleSvgCode: 'NT_1');
+
+  vespersOffice.oration =
+      resolveOrationConclusions(vespersOffice.oration, OrationLength.long);
 
   return vespersOffice;
 }

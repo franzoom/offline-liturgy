@@ -331,3 +331,9 @@ dart analyze              # static analysis
 dart format lib/ test/    # format source
 dart run test/calendar_output.dart  # generate a sample calendar (Lyon, 2026) → test/calendar_output.txt
 ```
+
+---
+
+## License
+
+The source code is released under the [MIT License](../LICENSE). The liturgical texts in `assets/` (AELF translations, Missal, Liturgy of the Hours, diocesan propers, hymns) remain the property of their rights holders and are not covered by this license — see [NOTICE](../NOTICE).

@@ -9,3 +9,7 @@ pubspec.lock
 .idea
 .zip
 *.txt
+!tool/static_site/web/fonts/*.txt
+
+# Static site prototype output
+build/

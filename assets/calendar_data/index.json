@@ -406,13 +406,21 @@
     "dir": "sanctoral",
     "title": "Saint Ausone"
   },
-  "angouleme/bertrand_of_saint_genesius_bishop_and_martyr": {
+  "angouleme/bertrand_of_saint_genesius_bishop": {
     "color": "white",
     "commons": [
       "pastors_bishop"
     ],
     "dir": "sanctoral",
     "title": "Bienheureux Bertrand de Saint-Geniès"
+  },
+  "angouleme/blesseds_jacques_morelle_dupas_and_jean_baptiste_duverneuil_priests_and_martyrs": {
+    "color": "red",
+    "commons": [
+      "martyrs"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Jacques Morelle Dupas et Jean-Baptiste Duverneuil"
   },
   "angouleme/cybard_of_angouleme_priest": {
     "color": "white",
@@ -1575,7 +1583,7 @@
       "pastors"
     ],
     "dir": "sanctoral",
-    "title": "Saint Louis-Marie Grignon de Montfort"
+    "title": "Saint Louis-Marie Grignion de Montfort"
   },
   "coutances/magloire_of_dol_monk": {
     "color": "white",
@@ -2629,11 +2637,11 @@
     "title": "Deuxième Dimanche du Carême"
   },
   "lent_3_0": {
-    "color": "pink",
     "dir": "ferial_days",
     "title": "Troisième Dimanche du Carême"
   },
   "lent_4_0": {
+    "color": "pink",
     "dir": "ferial_days",
     "title": "Quatrième Dimanche du Carême"
   },
@@ -3008,7 +3016,7 @@
       "martyrs"
     ],
     "dir": "sanctoral",
-    "title": "Saints Épisode et Alexandre"
+    "title": "Saints Épipode et Alexandre"
   },
   "lyon/eucherius_of_lyon_bishop": {
     "color": "white",
@@ -3156,7 +3164,7 @@
       "saints-female"
     ],
     "dir": "sanctoral",
-    "title": "Bienheureux Pauline-Marie Jaricot"
+    "title": "Bienheureuse Pauline-Marie Jaricot"
   },
   "lyon/peter_chanel_priest": {
     "color": "red",
@@ -3198,7 +3206,7 @@
       "virgins"
     ],
     "dir": "sanctoral",
-    "title": "Saint Thérèse Couderc"
+    "title": "Sainte Thérèse Couderc"
   },
   "lyon/viator_of_lyon": {
     "color": "white",
@@ -5693,7 +5701,7 @@
     "title": "Saintes Perpétue et Félicité"
   },
   "roman/peter_canisius_priest": {
-    "color": "red",
+    "color": "white",
     "commons": [
       "pastors",
       "pastors_doctors"
@@ -6342,6 +6350,14 @@
     "dir": "sanctoral",
     "title": "Saint Adelphe"
   },
+  "strasbourg/alphonse_marie_eppinger_religious": {
+    "color": "white",
+    "commons": [
+      "saints-female_religious"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureuse Alphonse-Marie Eppinger"
+  },
   "strasbourg/amandus_of_strasbourg_bishop": {
     "color": "white",
     "commons": [
@@ -6353,6 +6369,7 @@
   "strasbourg/amarinus_of_clermont_abbot_and_martyr": {
     "color": "red",
     "commons": [
+      "martyr",
       "saints-male_religious"
     ],
     "dir": "sanctoral",
@@ -6374,7 +6391,7 @@
     "dir": "sanctoral",
     "title": "Saint Arbogast"
   },
-  "strasbourg/aurelia_martyr": {
+  "strasbourg/aurelia_of_strasbourg_virgin": {
     "color": "white",
     "commons": [
       "virgins"
@@ -6552,8 +6569,8 @@
     "dir": "sanctoral",
     "title": "Saint Ulrich"
   },
-  "strasbourg/urban_i_pope_and_martyr": {
-    "color": "red",
+  "strasbourg/urban_i_pope": {
+    "color": "white",
     "commons": [
       "pastors_pope"
     ],
@@ -6888,7 +6905,7 @@
       "virgins"
     ],
     "dir": "sanctoral",
-    "title": "Bienheureuse Marguerite Bourgeoys"
+    "title": "Sainte Marguerite Bourgeoys"
   },
   "troyes/marie_of_the_incarnation_acarie_religious": {
     "color": "white",

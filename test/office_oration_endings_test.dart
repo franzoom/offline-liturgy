@@ -1,3 +1,5 @@
+import 'package:offline_liturgy/assets/libraries/french_liturgy_labels.dart'
+    show orationConclusions;
 import 'package:offline_liturgy/offline_liturgy.dart';
 import 'package:offline_liturgy/offices/vespers/vespers_extract.dart';
 import 'package:offline_liturgy/tools/oration_conclusion.dart';
@@ -8,7 +10,7 @@ void main() {
   late LiturgyData data;
   setUpAll(() async => data = await LiturgyData.load());
 
-  test('Advent Friday keeps its short ending only at the minor hours',
+  test('Advent Friday: long ending at Lauds and Vespers, short elsewhere',
       () async {
     final date = DateTime(2026, 12, 11);
     final calendar = getCalendar(Calendar(), date, 'france', data);
@@ -23,26 +25,30 @@ void main() {
     final middle = await middleOfDayExport(
         ferial(await middleOfDayDetection(calendar, date, loader)));
 
-    final major = morning.oration!.single;
-    expect(major, startsWith('Tiens ton peuple éveillé'));
-    expect(major, endsWith('sa rencontre.'));
-    expect(readings.oration, [major]);
-    expect(vespers.oration, [major]);
+    final ending = orationConclusions['son-mentioned']!;
+    final prayer =
+        morning.oration!.single.replaceFirst(' ${ending['long']}', '');
+    expect(prayer, startsWith('Tiens ton peuple éveillé'));
+    expect(prayer, endsWith('pour nous porter à sa rencontre.'));
+    expect(morning.oration, ['$prayer ${ending['long']}']);
+    expect(vespers.oration, ['$prayer ${ending['long']}']);
+    expect(readings.oration, ['$prayer ${ending['short']}']);
     for (final hour in [middle.tierce, middle.sexte, middle.none]) {
-      expect(hour?.oration ?? middle.oration,
-          ['$major Lui qui vit et règne pour les siècles des siècles.']);
+      expect(hour?.oration != null ? [hour!.oration] : middle.oration,
+          ['$prayer ${ending['short']}']);
     }
   });
 
-  test('first Tuesday Lauds no longer addresses the Son in the ending',
-      () async {
+  test('first Tuesday Lauds does not address the Son in the ending', () async {
     final date = DateTime(2026, 1, 13);
     final calendar = getCalendar(Calendar(), date, 'france', data);
     final offices = await morningDetection(calendar, date, loader);
     final lauds = await morningExport(
         offices.values.singleWhere((c) => c.celebrationCode == 'ot_1_2'));
     expect(lauds.oration!.single, contains('ton Fils Jésus'));
-    expect(lauds.oration!.single, endsWith('ton Royaume.'));
+    expect(lauds.oration!.single,
+        contains('marcherons vers ton Royaume. Par Jésus Christ'));
+    expect(lauds.oration!.single, isNot(contains('Toi qui')));
   });
 
   test(

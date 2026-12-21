@@ -16,7 +16,7 @@ C'est terminé quand :
 - le package choisit la bonne variante quand l'option est activée, et le cycle annuel sinon ;
 - aelf-flutter propose un réglage « Office des lectures sur deux ans », désactivé par défaut ;
 - les vérifications passent sans erreur :
-  - `python3 scripts/validate_yaml.py` ;
+  - `dart test test/yaml_validation_test.dart` ;
   - `dart analyze` (package) ;
   - `dart run test/calendar_output.dart` ;
   - `flutter analyze` (aelf-flutter) ;

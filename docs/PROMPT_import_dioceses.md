@@ -9,7 +9,7 @@ C'est terminé quand :
 - tous les fichiers HTML `*_paris.html`, `*_lille.html` et `*_frejus-toulon.html` de
   liturgie-plus ont été convertis, ou bien listés dans le rapport avec la raison ;
 - les fichiers `assets/locations/{paris,lille,frejus}.yaml` reflètent le calendrier de liturgie-plus ;
-- `python3 scripts/validate_yaml.py` passe sans erreur ;
+- `dart test test/yaml_validation_test.dart` passe sans erreur ;
 - `python3 scripts/make_index.py` a été relancé et `index.json` contient les nouveaux codes ;
 - `dart run test/calendar_output.dart` s'exécute sans exception.
 
@@ -109,7 +109,7 @@ Pour chaque jour diocésain de liturgie-plus :
 ## Étape 5 : vérification
 
 ```bash
-python3 scripts/validate_yaml.py
+dart test test/yaml_validation_test.dart
 python3 scripts/make_index.py
 dart run test/calendar_output.dart
 ```

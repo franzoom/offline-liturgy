@@ -50,12 +50,8 @@ final Map<String, String> _knownAelfErrors = {
   for (final antiphon in ['antienne_1', 'antienne_2', 'antienne_3'])
     '2026-12-20|Sexte|$antiphon':
         "De toi, Bethléem, sortira le berger d'Israël.",
-  // Semaine avant Noël : AELF intervertit l'antienne 3 des Laudes du
-  // vendredi ("Ciel, répands ta rosée") et l'antienne 2 de celles du samedi
-  // ("Je regarde vers mon Dieu").
-  for (final date in ['2024-12-20', '2025-12-19', '2026-12-18'])
-    '$date|Laudes|antienne_3': 'Ciel, répands ta rosée, nuée, fais pleuvoir '
-        'le Juste ; terre, enfante un Sauveur !',
+  // Semaine avant Noël : AELF met à l'antienne 2 des Laudes du samedi
+  // "Ciel, répands ta rosée" au lieu de "Je regarde vers mon Dieu".
   for (final date in ['2024-12-21', '2025-12-20', '2026-12-19'])
     '$date|Laudes|antienne_2':
         "Je regarde vers mon Dieu, j'attends mon Sauveur !",

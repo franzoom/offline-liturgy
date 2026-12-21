@@ -24,11 +24,28 @@ class SiteContext {
     required this.first,
     required this.last,
     required this.locationName,
+    this.assetRoot = '../',
+    this.homeHref = '../index.html',
+    this.dayHref,
+    this.officeHref,
+    this.locationHref,
   });
   final DateTime date;
   final DateTime first;
   final DateTime last;
   final String locationName;
+
+  /// Prefix of `style.css` and the fonts.
+  final String assetRoot;
+  final String homeHref;
+
+  /// Link to another day / another office of the same day. When null, the
+  /// static site's relative file layout is used.
+  final String Function(DateTime day, OfficeKind office)? dayHref;
+  final String Function(OfficeKind office)? officeHref;
+
+  /// Link to the place chooser; no link when null.
+  final String? locationHref;
 }
 
 class DaySummary {
@@ -174,20 +191,24 @@ String officePage(
   final date = site.date;
   final prev = date.shift(-1);
   final next = date.shift(1);
-  String dayLink(DateTime d, String text, String cls) =>
-      d.isBefore(site.first) || d.isAfter(site.last)
-          ? '<span class="$cls disabled">$text</span>'
-          : '<a class="$cls" href="../${isoDate(d)}/${office.file}">$text</a>';
+  String dayLink(DateTime d, String text, String cls) => d
+              .isBefore(site.first) ||
+          d.isAfter(site.last)
+      ? '<span class="$cls disabled">$text</span>'
+      : '<a class="$cls" href="${site.dayHref?.call(d, office) ?? '../${isoDate(d)}/${office.file}'}">$text</a>';
   final tabs = [
     for (final o in OfficeKind.values)
       o == office
           ? '<span class="tab current">${o.label}</span>'
-          : '<a class="tab" href="${o.file}">${o.label}</a>'
+          : '<a class="tab" href="${site.officeHref?.call(o) ?? o.file}">${o.label}</a>'
   ].join();
+  final place = site.locationHref == null
+      ? ''
+      : '<a class="tab" href="${site.locationHref}">Lieu</a>';
   final header = '''
-<a class="home" href="../index.html">Liturgie des Heures</a>
+<a class="home" href="${site.homeHref}">Liturgie des Heures</a>
 <nav class="date">${dayLink(prev, '‹', 'arrow')}<span>${frenchDate(date)}</span>${dayLink(next, '›', 'arrow')}</nav>
-<nav class="tabs">$tabs</nav>''';
+<nav class="tabs">$tabs$place</nav>''';
 
   final time = liturgicalTimeLabels[ctx.liturgicalTime];
   final week = ctx.breviaryWeek;
@@ -217,7 +238,7 @@ $choices''';
   return _shell(
     title:
         '${office.label} – ${plainText(celebrationHeading(ctx))} – ${frenchDate(date)}',
-    root: '../',
+    root: site.assetRoot,
     header: header,
     body: '$intro\n<article class="office">\n$body</article>',
   );
@@ -251,3 +272,13 @@ String indexPage(List<DaySummary> days, String locationName) {
         'else{a.remove();}})();</script>',
   );
 }
+
+/// A bare page in the site's shell (header + body), for pages that are neither
+/// an office nor the static site's index.
+String simplePage({
+  required String title,
+  required String root,
+  required String header,
+  required String body,
+}) =>
+    _shell(title: title, root: root, header: header, body: body);

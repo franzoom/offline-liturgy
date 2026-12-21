@@ -13,6 +13,10 @@ class HourPrayer {
   List<String>? oration;
   List<String>? canticleSvgData;
 
+  /// A rubric printed after the hour (e.g. "Compline is omitted if one takes
+  /// part in the night office"); a text, tags included.
+  String? note;
+
   HourPrayer({
     this.hymn,
     this.psalmody,
@@ -23,6 +27,7 @@ class HourPrayer {
     this.intercession,
     this.oration,
     this.canticleSvgData,
+    this.note,
   });
 
   /// Reads the hour's section of a YAML file.
@@ -41,7 +46,8 @@ class HourPrayer {
             ? Intercession.fromJson(
                 data['intercession'] as Map<String, dynamic>)
             : null,
-        oration = asTextList(data['oration']);
+        oration = asTextList(data['oration']),
+        note = data['note']?.toString();
 
   /// Overlays this hour with data from another instance.
   /// With [keepBaseHymns] (memorials and feasts), the overlay's hymns come
@@ -58,6 +64,7 @@ class HourPrayer {
         mergeEvangelicAntiphons(evangelicAntiphon, overlay.evangelicAntiphon);
     if (overlay.intercession != null) intercession = overlay.intercession;
     if (overlay.oration != null) oration = overlay.oration;
+    if (overlay.note != null) note = overlay.note;
   }
 
   /// Selective overlay for a memorial's Common: no celebration nor

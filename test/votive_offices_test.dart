@@ -4,6 +4,8 @@
 
 import 'package:test/test.dart';
 import 'package:offline_liturgy/offline_liturgy.dart';
+import 'package:offline_liturgy/assets/libraries/french_liturgy_labels.dart'
+    show orationConclusions;
 import 'package:offline_liturgy/tools/constants.dart' show dayName;
 
 void main() {
@@ -64,7 +66,9 @@ void main() {
           expect(readings.psalmody, isNotEmpty);
           expect(readings.biblicalReading, isNotEmpty);
           expect(readings.patristicReading, isNotEmpty);
-          expect(readings.oration, lauds.oration, reason: "the Common's");
+          expect(withoutConclusions(readings.oration),
+              withoutConclusions(lauds.oration),
+              reason: "the Common's");
           expect(readings.teDeum != null, office == VotiveOffice.dedication);
 
           final middleOfDay =
@@ -192,6 +196,23 @@ void main() {
         genevieve(await readingsDetection(calendar, date, dataLoader)));
     final lauds = await morningExport(
         genevieve(await morningDetection(calendar, date, dataLoader)));
-    expect(readings.oration, lauds.oration);
+    expect(withoutConclusions(readings.oration),
+        withoutConclusions(lauds.oration));
   });
 }
+
+/// The orations without their conclusion: Lauds takes the long one, the Office
+/// of Readings the short one, so only the prayers themselves are comparable.
+List<String>? withoutConclusions(List<String>? orations) =>
+    orations?.map((text) {
+      for (final forms in orationConclusions.values) {
+        for (final conclusion in forms.values) {
+          if (text.endsWith(conclusion)) {
+            return text
+                .substring(0, text.length - conclusion.length)
+                .trimRight();
+          }
+        }
+      }
+      return text;
+    }).toList();

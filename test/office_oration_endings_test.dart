@@ -1,5 +1,6 @@
 import 'package:offline_liturgy/offline_liturgy.dart';
 import 'package:offline_liturgy/offices/vespers/vespers_extract.dart';
+import 'package:offline_liturgy/tools/oration_conclusion.dart';
 import 'package:test/test.dart';
 
 void main() {
@@ -44,13 +45,23 @@ void main() {
     expect(lauds.oration!.single, endsWith('ton Royaume.'));
   });
 
-  test('Christmas first Vespers keeps its rubric after the prayer', () async {
+  test(
+      'Christmas first Vespers: the rubric is a note, the prayer ends on the Son',
+      () async {
     final vespers = await vespersExtract(
       'calendar_data/sanctoral/roman/nativity.yaml',
       loader,
       section: 'firstVespers',
     );
-    expect(vespers.oration!.single, contains('viendra nous juger.\n[rubric]'));
-    expect(vespers.oration!.single, isNot(contains('Lui qui vit et règne')));
+    expect(vespers.oration!.single, contains('viendra nous juger.'));
+    expect(vespers.oration!.single, isNot(contains('[rubric]')));
+    expect(vespers.note, contains('On omet Complies'));
+
+    final exported =
+        resolveOrationConclusions(vespers.oration, OrationLength.long)!.single;
+    expect(
+        exported,
+        endsWith(
+            'viendra nous juger. Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.'));
   });
 }

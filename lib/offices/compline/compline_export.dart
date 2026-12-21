@@ -1,3 +1,4 @@
+import '../../tools/oration_conclusion.dart';
 import '../../classes/compline_class.dart';
 import '../../tools/data_loader.dart';
 import '../../tools/resolve_office_content.dart';
@@ -40,6 +41,9 @@ Future<Compline> complineExport(ComplineDefinition choice) async {
   applyPaschalToPsalmody(compline.psalmody, choice.liturgicalTime);
   compline.evangelicAntiphon = applyPaschalToAntiphonMap(
       compline.evangelicAntiphon, choice.liturgicalTime);
+
+  compline.oration =
+      resolveOrationConclusions(compline.oration, OrationLength.short);
 
   return compline;
 }

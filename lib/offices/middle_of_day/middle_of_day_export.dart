@@ -1,3 +1,4 @@
+import '../../tools/oration_conclusion.dart';
 import '../../assets/libraries/middle_of_day_antiphons.dart';
 import '../../assets/libraries/gradual_psalms.dart';
 import '../../classes/middle_of_day_class.dart';
@@ -202,6 +203,20 @@ Future<MiddleOfDay> middleOfDayExport(
   ]) {
     if (hour?.responsory != null) {
       hour!.responsory = paschalAntiphon(hour.responsory!, liturgicalTime);
+    }
+  }
+
+  // 9. ORATION CONCLUSIONS: the little hours take the short ones
+  middleOfDayOffice.oration =
+      resolveOrationConclusions(middleOfDayOffice.oration, OrationLength.short);
+  for (final hour in [
+    middleOfDayOffice.tierce,
+    middleOfDayOffice.sexte,
+    middleOfDayOffice.none,
+  ]) {
+    if (hour?.oration != null) {
+      hour!.oration =
+          resolveOrationConclusion(hour.oration!, OrationLength.short);
     }
   }
 

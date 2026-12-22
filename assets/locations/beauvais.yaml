@@ -1,0 +1,71 @@
+language: french
+geography: diocese
+parent: france
+frenchName: diocèse de Beauvais, Noyon et Senlis
+frenchLocative: dans le diocèse de Beauvais, Noyon et Senlis
+incomplete: true # calendrier seul (source : romcal), textes propres à compléter
+
+feasts:
+  lucian_of_beauvais_bishop_and_companions_martyrs:
+    month: 1
+    day: 8
+    precedence: 8
+  all_holy_bishops_of_the_diocese:
+    month: 1
+    day: 15
+    precedence: 12
+  julie_billiart_virgin:
+    month: 4
+    day: 8
+    precedence: 11
+  # solennité à Noyon
+  godeberta_of_noyon_virgin:
+    month: 4
+    day: 11
+    precedence: 11
+  regulus_of_senlis_bishop:
+    month: 4
+    day: 23
+    precedence: 11
+  medard_of_noyon_bishop:
+    month: 6
+    day: 8
+    precedence: 11
+  # solennité à Beauvais
+  angadrisma_of_beauvais_abbess:
+    month: 6
+    day: 27
+    precedence: 11
+  carmelites_of_compiegne_virgins_and_martyrs:
+    month: 7
+    day: 17
+    precedence: 11
+  evroult_of_saint_lucien_abbot:
+    month: 7
+    day: 27
+    precedence: 11
+  francois_joseph_de_la_rochefoucauld_bishop_and_companions_martyrs:
+    month: 9
+    day: 2
+    precedence: 11
+  germer_of_fly_abbot_and_holy_abbots_of_fly:
+    month: 9
+    day: 24
+    precedence: 11
+  firmin_of_amiens_bishop_martyr:
+    month: 9
+    day: 25
+    precedence: 12
+  all_saints_of_the_diocese:
+    month: 11
+    day: 8
+    precedence: 11
+  # saint Yves de Chartres
+  ivo_of_auteuil_bishop:
+    month: 11
+    day: 19
+    precedence: 12
+  eligius_of_noyon_bishop:
+    month: 12
+    day: 1
+    precedence: 11

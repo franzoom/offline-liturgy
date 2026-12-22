@@ -1,0 +1,62 @@
+language: french
+geography: diocese
+parent: france
+frenchName: diocèse de Rodez
+frenchLocative: dans le diocèse de Rodez
+incomplete: true # calendrier seul (source : romcal), textes propres à compléter
+
+feasts:
+  tarcisse_of_rodez_virgin:
+    month: 1
+    day: 15
+    precedence: 12
+  # mémoire obligatoire (facultative en France)
+  bernadette_soubirous_virgin:
+    month: 2
+    day: 18
+    precedence: 11
+  george_of_vabres_monk:
+    month: 2
+    day: 19
+    precedence: 12
+  # solennité à Saint-Affrique ; facultative ailleurs par défaut (repli technique de romcal)
+  africain_of_comminges_bishop:
+    month: 4
+    day: 30
+    precedence: 12
+  our_lady_of_ceignac:
+    month: 5
+    day: 8
+    precedence: 12
+  anniversary_of_the_dedication_of_the_cathedral:
+    month: 6
+    day: 20
+    precedence: 8
+  roch_of_montpellier:
+    month: 8
+    day: 16
+    precedence: 12
+  claude_caix_charles_carnus_jean_lacan_jean_antoine_segonds_pierre_jean_garrigues_priests_and_companions_martyrs:
+    month: 9
+    day: 2
+    precedence: 12
+  emilie_de_rodat_virgin:
+    month: 9
+    day: 19
+    precedence: 8
+  faith_of_agen_virgin_and_martyr:
+    month: 10
+    day: 6
+    precedence: 8
+  gausbertus_and_saint_bernard_abbots:
+    month: 10
+    day: 11
+    precedence: 12
+  amans_of_rodez_bishop:
+    month: 11
+    day: 4
+    precedence: 8
+  dalmas_of_rodez_and_quintien_of_rodez_bishops:
+    month: 11
+    day: 13
+    precedence: 11

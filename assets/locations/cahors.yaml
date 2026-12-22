@@ -1,0 +1,74 @@
+language: french
+geography: diocese
+parent: france
+frenchName: diocèse de Cahors
+frenchLocative: dans le diocèse de Cahors
+incomplete: true # calendrier seul (source : romcal), textes propres à compléter
+
+feasts:
+  alain_de_solminihac_bishop:
+    month: 1
+    day: 3
+    precedence: 11
+  # mémoire obligatoire (facultative en France)
+  bernadette_soubirous_virgin:
+    month: 2
+    day: 18
+    precedence: 11
+  bertrand_of_aquileia_bishop:
+    month: 6
+    day: 6
+    precedence: 12
+  florent_of_cahors_alithe_of_cahors_urcisse_of_cahors_bishops_and_all_holy_bishops_of_the_diocese_of_cahors:
+    month: 7
+    day: 4
+    precedence: 11
+  annette_pelras_virgin_and_companions_martyrs:
+    month: 7
+    day: 17
+    precedence: 12
+  ours_of_cahors_abbot:
+    month: 7
+    day: 28
+    precedence: 12
+  antoine_auriel_constant_priest_and_companions_martyrs:
+    month: 8
+    day: 18
+    precedence: 11
+  claude_caix_charles_carnus_jean_lacan_jean_antoine_segonds_pierre_jean_garrigues_priests_and_companions_martyrs:
+    month: 9
+    day: 2
+    precedence: 12
+  anniversary_of_the_dedication_of_the_cathedral:
+    month: 9
+    day: 10
+    precedence: 8
+  jean_gabriel_perboyre_priest_and_martyr:
+    month: 9
+    day: 11
+    precedence: 12
+  flora_of_beaulieu_virgin:
+    month: 10
+    day: 5
+    precedence: 12
+  christopher_of_romandiola_priest:
+    month: 10
+    day: 31
+    precedence: 12
+  namphaise_of_cahors_hermit:
+    month: 11
+    day: 13
+    precedence: 12
+  didier_of_cahors_bishop:
+    month: 11
+    day: 15
+    precedence: 12
+  saturnin_of_toulouse_bishop_and_martyr:
+    month: 11
+    day: 29
+    precedence: 12
+  gerald_of_braga_bishop:
+    month: 12
+    day: 5
+    precedence: 12
+  # stephen_the_first_martyr : patron principal, déjà fête le 26 décembre

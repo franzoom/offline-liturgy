@@ -1,0 +1,58 @@
+language: french
+geography: diocese
+parent: france
+frenchName: diocèse de Tarbes et Lourdes
+frenchLocative: dans le diocèse de Tarbes et Lourdes
+incomplete: true # calendrier seul (source : romcal), textes propres à compléter
+
+feasts:
+  # fête dans le diocèse, solennité au sanctuaire de Lourdes
+  our_lady_of_lourdes:
+    month: 2
+    day: 11
+    precedence: 8
+  bernadette_soubirous_virgin:
+    month: 2
+    day: 18
+    precedence: 8
+  orens_of_auch_bishop:
+    month: 5
+    day: 1
+    precedence: 12
+  justin_of_bigorre_priest:
+    month: 5
+    day: 6
+    precedence: 12
+  michel_garicoits_priest:
+    month: 5
+    day: 15
+    precedence: 12
+  misselin_of_tarbes_priest:
+    month: 5
+    day: 24
+    precedence: 12
+  sever_of_rustan_priest:
+    month: 8
+    day: 2
+    precedence: 12
+  roch_of_montpellier:
+    month: 8
+    day: 16
+    precedence: 12
+  exuperius_of_toulouse_bishop:
+    month: 9
+    day: 28
+    precedence: 12
+  savin_of_lavedan_hermit:
+    month: 10
+    day: 9
+    precedence: 11
+  bertrand_of_comminges_bishop:
+    month: 10
+    day: 16
+    precedence: 12
+  anniversary_of_the_dedication_of_the_cathedral:
+    month: 11
+    day: 20
+    precedence: 8
+  # nativity_of_the_blessed_virgin_mary : patronne principale, déjà fête (préséance 7)

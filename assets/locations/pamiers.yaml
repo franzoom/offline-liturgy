@@ -1,0 +1,92 @@
+language: french
+geography: diocese
+parent: france
+frenchName: diocèse de Pamiers
+frenchLocative: dans le diocèse de Pamiers
+incomplete: true # calendrier seul (source : romcal), textes propres à compléter
+
+feasts:
+  anniversary_of_the_dedication_of_the_cathedral:
+    month: 1
+    day: 9
+    precedence: 8
+  volusian_of_tours_bishop:
+    month: 1
+    day: 18
+    precedence: 12
+  # mémoire obligatoire à Lézat et Escosse ; facultative ailleurs par défaut (repli technique de romcal)
+  arnere_of_lezat_abbot:
+    month: 2
+    day: 16
+    precedence: 12
+  # mémoire obligatoire (facultative en France)
+  bernadette_soubirous_virgin:
+    month: 2
+    day: 18
+    precedence: 11
+  # solennité à Saint-Girons ; facultative ailleurs par défaut (repli technique de romcal)
+  girons_martyr:
+    month: 5
+    day: 4
+    precedence: 12
+  # mémoire obligatoire à Ax-les-Thermes ; facultative ailleurs par défaut (repli technique de romcal)
+  udault_of_ax_priest:
+    month: 5
+    day: 11
+    precedence: 12
+  germaine_cousin_virgin:
+    month: 6
+    day: 15
+    precedence: 11
+  john_francis_regis_priest:
+    month: 6
+    day: 16
+    precedence: 12
+  raymond_of_barbastro_bishop:
+    month: 6
+    day: 20
+    precedence: 12
+  louis_of_toulouse_bishop:
+    month: 8
+    day: 19
+    precedence: 12
+  valier_of_couserans_and_lizier_of_couserans_bishops:
+    month: 8
+    day: 26
+    precedence: 11
+  jean_marie_du_lau_bishop_jean_francois_bonnel_de_pradal_francois_urbain_salins_de_niart_priests_and_companions_martyrs:
+    month: 9
+    day: 1
+    precedence: 12
+  # solennité à la cathédrale
+  antonin_of_pamiers_martyr:
+    month: 9
+    day: 2
+    precedence: 8
+  # solennité à Saint-Ybars ; facultative ailleurs par défaut (repli technique de romcal)
+  cibar_of_saint_ybars_monk:
+    month: 9
+    day: 16
+    precedence: 12
+  # solennité à Mirepoix ; facultative ailleurs par défaut (repli technique de romcal)
+  maurice_of_agaunum_and_companions_martyrs:
+    month: 9
+    day: 22
+    precedence: 12
+  ysarn_of_saint_victor_abbot:
+    month: 9
+    day: 24
+    precedence: 12
+  anastasius_the_venetian_monk:
+    month: 10
+    day: 16
+    precedence: 12
+  gaudericus_of_vilavella:
+    month: 10
+    day: 16
+    precedence: 12
+  saturnin_of_toulouse_bishop_and_martyr:
+    month: 11
+    day: 29
+    precedence: 11
+  # sebastian_of_milan_martyr : solennité dans la ville de Pamiers, déjà mémoire facultative du calendrier général

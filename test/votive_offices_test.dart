@@ -201,8 +201,8 @@ void main() {
   });
 }
 
-/// The orations without their conclusion: Lauds takes the long one, the Office
-/// of Readings the short one, so only the prayers themselves are comparable.
+/// The orations without their conclusion, to compare the prayers themselves
+/// independently of the conclusion.
 List<String>? withoutConclusions(List<String>? orations) =>
     orations?.map((text) {
       for (final forms in orationConclusions.values) {

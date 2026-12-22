@@ -186,8 +186,8 @@ const Map<String, String> massTypeLabels = {
 
 /// Conclusions of the orations of the Divine Office, keyed by the code written
 /// in the data as a `{conclusion:<code>}` marker (see
-/// lib/tools/oration_conclusion.dart), then by `long` (Lauds and Vespers) or
-/// `short` (Office of Readings and the little hours, Compline included).
+/// lib/tools/oration_conclusion.dart), then by `long` (Readings, Lauds and
+/// Vespers) or `short` (the little hours and Compline).
 /// - `christ`: the usual conclusion;
 /// - `son-mentioned`: the prayer is addressed to the Father but mentions the
 ///   Son at its end;

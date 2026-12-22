@@ -22,8 +22,8 @@ void main() {
   });
 
   test(
-      'the oration markers of a ferial day takes the long ending at Lauds and '
-      'Vespers, the short one in the Office of Readings', () async {
+      'the oration markers of a ferial day take the long ending at Readings, '
+      'Lauds and Vespers', () async {
     final loader = FileSystemDataLoader();
     final data = await LiturgyData.load();
     final date = DateTime(2026, 12, 18);
@@ -43,7 +43,7 @@ void main() {
     expect(morning.oration!.single,
         endsWith(orationConclusions['son-mentioned']!['long']!));
     expect(readings.oration!.single,
-        endsWith(orationConclusions['son-mentioned']!['short']!));
+        endsWith(orationConclusions['son-mentioned']!['long']!));
     for (final text in [
       ...morning.oration!,
       ...vespers.oration!,

@@ -10,7 +10,7 @@ void main() {
   late LiturgyData data;
   setUpAll(() async => data = await LiturgyData.load());
 
-  test('Advent Friday: long ending at Lauds and Vespers, short elsewhere',
+  test('Advent Friday: long at Readings, Lauds and Vespers, short at midday',
       () async {
     final date = DateTime(2026, 12, 11);
     final calendar = getCalendar(Calendar(), date, 'france', data);
@@ -32,7 +32,7 @@ void main() {
     expect(prayer, endsWith('pour nous porter à sa rencontre.'));
     expect(morning.oration, ['$prayer ${ending['long']}']);
     expect(vespers.oration, ['$prayer ${ending['long']}']);
-    expect(readings.oration, ['$prayer ${ending['short']}']);
+    expect(readings.oration, ['$prayer ${ending['long']}']);
     for (final hour in [middle.tierce, middle.sexte, middle.none]) {
       expect(hour?.oration != null ? [hour!.oration] : middle.oration,
           ['$prayer ${ending['short']}']);

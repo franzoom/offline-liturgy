@@ -23,7 +23,8 @@ Skipped: texts already containing '>', Passion readings (speaker marks
 hand), long unsplit paragraphs, and texts the classifier cannot decide
 (AMBIGUOUS). Idempotent: re-running only touches texts without '>'.
 
-Only the `content: |-` blocks are rewritten; the rest of the YAML file keeps
+Only the `content: |-` and `shortContent: |-` (short form) blocks are
+rewritten; the rest of the YAML file keeps
 its exact formatting, whatever its indentation style.
 
 Usage (from the repo root):
@@ -36,6 +37,7 @@ import sys
 import yaml
 
 PARTS = {'READING_1', 'READING_2', 'GOSPEL'}
+TEXT_KEYS = ('content', 'shortContent')
 SENT_END = re.compile(r'[.?!…][»”%)\s\u00a0\u202f]*$')
 INTRO = re.compile(r'^((En|À) (ce|ces|cette) (temps|jours?|nuit|époque)-là|(Mes )?[Ff]rères|(Mes )?[Bb]ien[- ]aimée?s?),\s*$')
 SPEAKER = re.compile(r'%[A-Z]\.?%')
@@ -253,7 +255,7 @@ def blocks(src_lines):
         if m:
             part = m.group(1)
             continue
-        m = re.match(r'^(\s*)content: \|-?\s*$', l)
+        m = re.match(r'^(\s*)(?:content|shortContent): \|-?\s*$', l)
         if m and part in PARTS:
             key_indent = len(m.group(1))
             j = i + 1
@@ -274,9 +276,13 @@ def process(path, write, show):
             if rp.get('partType') not in PARTS:
                 continue
             for pc in rp.get('partContents') or []:
-                c = pc.get('content')
-                if isinstance(c, str) and '\n' in c:
-                    expected.append((rp['partType'], pc.get('biblicalRef'), c))
+                # file order = key order: content and shortContent (short form)
+                for key, c in pc.items():
+                    if key in TEXT_KEYS and isinstance(c, str) and '\n' in c:
+                        ref = pc.get('biblicalRef')
+                        if key == 'shortContent':
+                            ref = f'{ref} (forme brève)'
+                        expected.append((rp['partType'], ref, c))
     found = list(blocks(src_lines))
     results = []
     edits = []

@@ -276,22 +276,28 @@ def process(path, write, show):
             if rp.get('partType') not in PARTS:
                 continue
             for pc in rp.get('partContents') or []:
-                # file order = key order: content and shortContent (short form)
                 for key, c in pc.items():
-                    if key in TEXT_KEYS and isinstance(c, str) and '\n' in c:
+                    if key in TEXT_KEYS and isinstance(c, str):
                         ref = pc.get('biblicalRef')
                         if key == 'shortContent':
                             ref = f'{ref} (forme brève)'
                         expected.append((rp['partType'], ref, c))
-    found = list(blocks(src_lines))
     results = []
     edits = []
-    for (pt, ref, content), (bpt, i, j, ki) in zip(expected, found):
+    used = set()
+    # each `content: |-` block is matched to a reading text by its value, so a
+    # text written as a plain scalar or a misplaced block cannot shift the rest
+    for bpt, i, j, ki in blocks(src_lines):
         body = src_lines[i + 1:j]
         indent = min(lead(l) for l in body if l.strip())
         decoded = '\n'.join(l[indent:] for l in body)
-        if decoded != content:
-            results.append((pt, ref, 'MISMATCH', None, set()))
+        k = next((n for n, e in enumerate(expected) if n not in used and e[2] == decoded), None)
+        if k is None:
+            results.append((bpt, f'ligne {i + 1}', 'MISMATCH', None, set()))
+            continue
+        used.add(k)
+        pt, ref, content = expected[k]
+        if '\n' not in content:
             continue
         new, case, stats, flags = transform(content)
         results.append((pt, ref, case, stats, flags))
@@ -303,9 +309,10 @@ def process(path, write, show):
                     print(f'  {a_vis[:70]:<70} | {b}')
         if new is not None and new != content:
             edits.append((i, j, [' ' * indent + l if l else l for l in new.split('\n')]))
-    if len(expected) != len(found):
-        results.append(('?', '?', f'COUNT {len(expected)}≠{len(found)}', None, set()))
-    if write and edits and len(expected) == len(found):
+    for n, (pt, ref, content) in enumerate(expected):
+        if n not in used and '\n' in content:
+            results.append((pt, ref, 'NOT-FOUND', None, set()))
+    if write and edits:
         for i, j, new_body in sorted(edits, reverse=True):
             src_lines[i + 1:j] = new_body
         out = '\n'.join(src_lines)
@@ -325,7 +332,7 @@ if __name__ == '__main__':
     for f in files:
         for pt, ref, case, stats, flags in process(f, write, show):
             tally[case] += 1
-            if case in ('AMBIGUOUS', 'MISMATCH') or case.startswith('COUNT') or flags:
+            if case in ('AMBIGUOUS', 'MISMATCH', 'NOT-FOUND') or flags:
                 report.append((f, pt, ref, case, stats, sorted(flags)))
     print('\n#', dict(tally))
     for r in report:

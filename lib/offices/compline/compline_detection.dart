@@ -178,7 +178,7 @@ Future<Map<String, ComplineDefinition>> complineDetection(
     final description = celebrationType == 'solemnity'
         ? _frenchifyComplineTitle('Complies de ${c.celebrationGlobalName}')
         : [
-            'Complies du ${dayOfWeekLabels[todayName]}',
+            'Complies du ${dayOfWeekLabels[todayName]!.toLowerCase()}',
             if (liturgicalTimeLabelsDative[liturgicalTime] != null)
               liturgicalTimeLabelsDative[liturgicalTime]!,
           ].join(' ');

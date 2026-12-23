@@ -133,7 +133,8 @@ Future<Map<String, ComplineDefinition>> votiveComplineDetection(
 
   if (office == VotiveOffice.departed) {
     final weekday = dayName[date.weekday];
-    final description = 'Complies du ${dayOfWeekLabels[weekday]}';
+    final description =
+        'Complies du ${dayOfWeekLabels[weekday]!.toLowerCase()}';
     return {description: compline(description, 'normal', weekday)};
   }
   final day = 'Complies – $title';

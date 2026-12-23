@@ -8,8 +8,21 @@ import 'package:yaml/yaml.dart';
 void main() {
   test('public captions retain standard French forms', () {
     expect(massTypeLabels['DAWN_MASS'], 'Messe de l’aurore');
+    expect(liturgicalTimeLabels['ot'], 'Temps ordinaire');
+    expect(liturgicalTimeLabels['paschaltime'], 'Temps pascal');
+    expect(liturgicalTimeLabels['holyweek'], 'Semaine sainte');
+    expect(liturgicalTimeLabelsDative['advent'], 'du temps de l’Avent');
+    expect(liturgicalTimeLabelsDative['ot'], 'du temps ordinaire');
+    expect(liturgicalTimeLabelsDative['paschaltime'], 'du temps pascal');
+    expect(liturgicalTimeLabelsDative['christmas'], 'du temps de Noël');
+    expect(liturgicalTimeLabelsDative['holyweek'], 'de la Semaine sainte');
+    expect(celebrationTypeLabels['firstVespers'], 'Premières vêpres');
+    expect(celebrationTypeLabels['secondVespers'], 'Secondes vêpres');
+    expect(liturgyLabels['select-compline'], 'Choisir les complies :');
+    // A standalone day label retains its initial, unlike a phrase.
+    expect(dayOfWeekLabels['thursday'], 'Jeudi');
     expect(liturgicalTimeLabels['paschaloctave'], 'Octave pascale');
-    expect(liturgicalTimeLabelsDative['paschaloctave'], 'de l’Octave pascale');
+    expect(liturgicalTimeLabelsDative['paschaloctave'], 'de l’octave pascale');
   });
 
   test('both office introductions distinguish versicle from response', () {

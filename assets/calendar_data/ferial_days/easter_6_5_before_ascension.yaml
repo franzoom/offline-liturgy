@@ -1,5 +1,5 @@
 celebration:
-  title: Vendredi avant l’Ascension de la sixième semaine du temps pascal
+  title: Vendredi de la sixième semaine du temps pascal (avant l’Ascension)
 invitatory:
   antiphon:
   - Le Seigneur est vraiment ressuscité, alléluia !
@@ -11,15 +11,18 @@ oration:
 
 readings:
   psalmody:
-  - psalm: PSALM_105_1
+  - psalm: PSALM_37_1
     antiphon:
-    - Toutes les promesses de Dieu s’accomplissent en Jésus Christ, alléluia.
-  - psalm: PSALM_105_2
+    - Ensevelis dans la mort avec le Christ, vivons avec lui d’une vie nouvelle, alléluia.
+  - psalm: PSALM_37_2
     antiphon:
-    - Toutes les promesses de Dieu s’accomplissent en Jésus Christ, alléluia.
-  - psalm: PSALM_105_3
+    - Ensevelis dans la mort avec le Christ, vivons avec lui d’une vie nouvelle, alléluia.
+  - psalm: PSALM_37_3
     antiphon:
-    - Toutes les promesses de Dieu s’accomplissent en Jésus Christ, alléluia.
+    - Ensevelis dans la mort avec le Christ, vivons avec lui d’une vie nouvelle, alléluia.
+  verse: |-
+    V/ En ta résurrection, ô Christ, alléluia,
+    le ciel et la terre se réjouissent, alléluia.
   biblicalReading:
   - title: LECTURE DE LA 1^re LETTRE DE SAINT JEAN
     subtitle: Aimer, à l’exemple du Fils de Dieu
@@ -86,15 +89,16 @@ readings:
       qui donc les attend près d’un feu ?
 morning:
   psalmody:
-  - psalm: PSALM_91
+  - psalm: PSALM_50
     antiphon:
-    - Par tes actions, Seigneur, tu nous as comblés de joie, alléluia.
-  - psalm: OT_2
+    - Prends confiance, mon fils, tes péchés te sont remis, alléluia.
+  - psalm: OT_43
     antiphon:
-    - C’est moi qui fais mourir et vivre, c’est moi qui frappe et qui guéris, alléluia.
-  - psalm: PSALM_8
+    - Ta gloire, ô Christ, emplit la terre ; de tes mains jaillit la lumière, alléluia.
+  - psalm: PSALM_147
     antiphon:
-    - Tu couronnes ton Christ de puissance et d’honneur, alléluia.
+    - |-
+      Jérusalem, célèbre ton Dieu : il te donne la paix, alléluia.
   reading:
     biblicalReference: Rm 14, 7-9
     content: |-
@@ -107,7 +111,7 @@ morning:
     Gloire au Père et au Fils et au Saint-Esprit. R/
   evangelicAntiphon:
     common:
-    - Encore un peu, vous ne me verrez plus. Encore un peu et vous me reverrez, car je vais vers le Père. Alléluia.
+    - Mon Père vous donnera tout ce que vous demanderez en invoquant mon nom. Alléluia.
   intercession:
     content: |-
       Seigneur Jésus, élevé à la droite du Père,
@@ -126,9 +130,9 @@ morning:
 
 middleOfDay:
   psalmody:
-  - psalm: PSALM_118_11
-  - psalm: PSALM_60
-  - psalm: PSALM_63
+  - psalm: PSALM_118_10
+  - psalm: PSALM_58
+  - psalm: PSALM_59
   tierce:
     antiphon: Alléluia, alléluia, alléluia.
     reading:
@@ -157,15 +161,15 @@ middleOfDay:
 
 vespers:
   psalmody:
-  - psalm: PSALM_112
+  - psalm: PSALM_114
     antiphon:
-    - Seigneur exalté dans les cieux, de la poussière tu relèves le faible, alléluia.
-  - psalm: PSALM_115
+    - Le Seigneur m’a délivré des angoisses de la mort, alléluia.
+  - psalm: PSALM_120
     antiphon:
-    - Seigneur, tu as brisé mes chaînes, je t’offrirai le sacrifice de louange, alléluia.
-  - psalm: NT_5
+    - Comme la prunelle de ses yeux, le Seigneur garde son peuple, alléluia.
+  - psalm: NT_11
     antiphon:
-    - Par les souffrances de sa passion, le Fils de Dieu apprit l’obéissance. Pour tous ceux qui lui obéissent, il est la source du salut, alléluia.
+    - Le Seigneur est ma force et mon chant, il me rend libre, alléluia.
   reading:
     biblicalReference: 1P 2, 9-10
     content: |-
@@ -179,7 +183,7 @@ vespers:
   evangelicAntiphon:
     common:
     - |-
-      Votre affliction se changera en joie. Et votre joie, nul ne pourra vous l’ôter. Alléluia.
+      Je ne vous laisserai pas orphelins : je m’en vais et je viens à vous, votre cœur se réjouira. Alléluia.
   intercession:
     content: |-
       Bénissons le Christ, sur qui l’Esprit Saint est descendu comme une colombe :

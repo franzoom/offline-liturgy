@@ -1,5 +1,5 @@
 celebration:
-  title: Samedi avant l’Ascension de la sixième semaine du temps pascal
+  title: Samedi de la sixième semaine du temps pascal (avant l’Ascension)
   subtitle: null
 invitatory:
   antiphon:
@@ -12,18 +12,18 @@ oration:
 
 readings:
   psalmody:
-    - psalm: PSALM_144_1
-      antiphon:
-        - Tout pouvoir m’a été donné au ciel et sur la terre. Alléluia.
-    - psalm: PSALM_144_2
-      antiphon:
-        - Tout pouvoir m’a été donné au ciel et sur la terre. Alléluia.
-    - psalm: PSALM_144_3
-      antiphon:
-        - Tout pouvoir m’a été donné au ciel et sur la terre. Alléluia.
+  - psalm: PSALM_105_1
+    antiphon:
+    - Toutes les promesses de Dieu s’accomplissent en Jésus Christ, alléluia.
+  - psalm: PSALM_105_2
+    antiphon:
+    - Toutes les promesses de Dieu s’accomplissent en Jésus Christ, alléluia.
+  - psalm: PSALM_105_3
+    antiphon:
+    - Toutes les promesses de Dieu s’accomplissent en Jésus Christ, alléluia.
   verse: |-
-    V/ Ma chair a refleuri, alléluia,
-    de tour cœur, je rends grâce, alléluia.
+    V/ Dieu nous a fait renaître, alléluia.
+    pour une vivante espérance, alléluia.
   biblicalReading:
     - title: LECTURE DE LA 1^re LETTRE DE SAINT JEAN
       subtitle: L’Esprit suscite en nous foi et amour
@@ -71,15 +71,15 @@ readings:
         il crie : « Abba Père »
 morning:
   psalmody:
-    - psalm: PSALM_92
-      antiphon:
-        - Le Seigneur est roi, alléluia, vêtu de majesté, alléluia.
-    - psalm: OT_41
-      antiphon:
-        - Hommes nouveaux baptisés dans le Christ, à vous la gloire des enfants de Dieu, alléluia.
-    - psalm: PSALM_148
-      antiphon:
-        - Louange au nom du Seigneur, alléluia, dans le ciel et sur la terre, alléluia.
+  - psalm: PSALM_91
+    antiphon:
+    - Par tes actions, Seigneur, tu nous as comblés de joie, alléluia.
+  - psalm: OT_2
+    antiphon:
+    - C’est moi qui fais mourir et vivre, c’est moi qui frappe et qui guéris, alléluia.
+  - psalm: PSALM_8
+    antiphon:
+    - Tu couronnes ton Christ de puissance et d’honneur, alléluia.
   reading:
     biblicalReference: Ac 10, 40-43
     content: |-
@@ -90,8 +90,8 @@ morning:
     V/ Il est apparu à Simon. *
     Gloire au Père et au Fils et au Saint-Esprit. R/
   evangelicAntiphon:
-    common: 
-      - Encore un peu, vous ne me verrez plus. Encore un peu et vous me reverrez, car je vais vers le Père. Alléluia.
+    common:
+    - Sur la terre, je t’ai glorifié, ô mon Père, j’ai rempli la mission que tu m’avais confiée. Alléluia.
   intercession:
     content: |-
       Implorons le Seigneur de vérité, le dispensateur de tous les dons :
@@ -118,9 +118,9 @@ morning:
 
 middleOfDay:
   psalmody:
-    - psalm: PSALM_117_1
-    - psalm: PSALM_117_2
-    - psalm: PSALM_117_3
+  - psalm: PSALM_118_11
+  - psalm: PSALM_60
+  - psalm: PSALM_63
   tierce:
     antiphon: Alléluia, alléluia, alléluia.
     reading:

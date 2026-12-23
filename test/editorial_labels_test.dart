@@ -61,7 +61,7 @@ void main() {
     expect(titleByCode['advent_1_0'], 'Premier dimanche de l’Avent');
     expect(titleByCode['ot_2_0'], 'Deuxième dimanche du temps ordinaire');
     expect(titleByCode['easter_6_4_before_ascension'],
-        'Jeudi avant l’Ascension de la sixième semaine du temps pascal');
+        'Jeudi de la sixième semaine du temps pascal (avant l’Ascension)');
     expect(titleByCode['lent_6_4'], 'Jeudi saint');
     // These are correctly capitalized celebration names, not generic labels.
     expect(titleByCode['christmas_1_0'], 'Dimanche de la Sainte Famille');

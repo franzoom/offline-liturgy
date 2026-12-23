@@ -1,5 +1,5 @@
 celebration:
-  title: Jeudi avant l’Ascension de la sixième semaine du temps pascal
+  title: Jeudi de la sixième semaine du temps pascal (avant l’Ascension)
 invitatory:
   antiphon:
   - Le Seigneur est vraiment ressuscité, alléluia !
@@ -10,15 +10,18 @@ oration:
 
 readings:
   psalmody:
-  - psalm: PSALM_37_1
+  - psalm: PSALM_43_1
     antiphon:
-    - Ensevelis dans la mort avec le Christ, vivons avec lui d’une vie nouvelle, alléluia.
-  - psalm: PSALM_37_2
+    - Nous prêchons, nous, un Seigneur crucifié, puissance et sagesse de Dieu, alléluia.
+  - psalm: PSALM_43_2
     antiphon:
-    - Ensevelis dans la mort avec le Christ, vivons avec lui d’une vie nouvelle, alléluia.
-  - psalm: PSALM_37_3
+    - Nous prêchons, nous, un Seigneur crucifié, puissance et sagesse de Dieu, alléluia.
+  - psalm: PSALM_43_3
     antiphon:
-    - Ensevelis dans la mort avec le Christ, vivons avec lui d’une vie nouvelle, alléluia.
+    - Nous prêchons, nous, un Seigneur crucifié, puissance et sagesse de Dieu, alléluia.
+  verse: |-
+    V/ Dieu qui a ressuscité le Seigneur, alléluia.
+    nous ressuscitera aussi par sa puissance, alléluia.
   biblicalReading:
   - title: LECTURE DE LA 1^re LETTRE DE SAINT JEAN
     subtitle: Nous sommes fils de Dieu
@@ -65,16 +68,15 @@ readings:
       source jaillissant en vie éternelle.
 morning:
   psalmody:
-  - psalm: PSALM_50
+  - psalm: PSALM_79
     antiphon:
-    - Prends confiance, mon fils, tes péchés te sont remis, alléluia.
-  - psalm: OT_43
+    - Je suis la vigne, et vous, les sarments. Alléluia !
+  - psalm: OT_19
     antiphon:
-    - Ta gloire, ô Christ, emplit la terre ; de tes mains jaillit la lumière, alléluia.
-  - psalm: PSALM_147
+    - Dans la joie, puisez la vie à la source du Sauveur, alléluia.
+  - psalm: PSALM_80
     antiphon:
-    - |-
-      Jérusalem, célèbre ton Dieu : il te donne la paix, alléluia.
+    - Dieu les nourrit de la fleur du froment, alléluia ; il les rassasie du miel du rocher, alléluia.
   reading:
     biblicalReference: Ac 5, 30-32
     content: |-
@@ -106,9 +108,10 @@ morning:
 
 middleOfDay:
   psalmody:
-  - psalm: PSALM_118_10
-  - psalm: PSALM_58
-  - psalm: PSALM_59
+  - psalm: PSALM_118_9
+  - psalm: PSALM_55
+  - psalm: PSALM_56
+
   tierce:
     antiphon: Alléluia, alléluia, alléluia.
     reading:
@@ -138,15 +141,15 @@ middleOfDay:
 
 vespers:
   psalmody:
-  - psalm: PSALM_114
+  - psalm: PSALM_71_1
     antiphon:
-    - Le Seigneur m’a délivré des angoisses de la mort, alléluia.
-  - psalm: PSALM_120
+    - Dieu l’a fait juge des vivants et des morts, alléluia.
+  - psalm: PSALM_71_2
     antiphon:
-    - Comme la prunelle de ses yeux, le Seigneur garde son peuple, alléluia.
-  - psalm: NT_11
+    - En lui seront bénis tous les peuples ; ils le diront bienheureux, alléluia.
+  - psalm: NT_10
     antiphon:
-    - Le Seigneur est ma force et mon chant, il me rend libre, alléluia.
+    - Le Christ, hier et aujourd’hui, le même, éternellement, alléluia !
   reading:
     biblicalReference: He 5, 8-10
     content: |-

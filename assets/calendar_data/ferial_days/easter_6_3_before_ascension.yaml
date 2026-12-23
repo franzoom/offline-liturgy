@@ -19,6 +19,9 @@ readings:
   - psalm: PSALM_51
     antiphon:
     - Les justes resplendiront comme le soleil dans le Royaume de leur Père, alléluia.
+  verse: |-
+    V/ Dieu a ressuscité le Christ d’entre les morts, alléluia.
+    en lui, notre foi et notre espoir, alléluia.
   biblicalReading:
   - title: LECTURE DE LA 1^re LETTRE DE SAINT JEAN
     subtitle: L’Anti-Christ
@@ -145,16 +148,15 @@ middleOfDay:
       le soir approche, alléluia.
 vespers:
   psalmody:
-  - psalm: PSALM_26_1
+  - psalm: PSALM_61
     antiphon:
-    - Par la puissance de Dieu, tu es chef et sauveur de ton peuple, alléluia.
-  - psalm: PSALM_26_2
+    - Pas de trouble en votre cœur, mettez en moi votre confiance. Alléluia.
+  - psalm: PSALM_66
     antiphon:
-    - |-
-      Je le crois : je verrai la bonté du Seigneur sur la terre des vivants, alléluia.
+    - Dieu, que les peuples t’acclament, qu’ils reçoivent avec joie ton salut, alléluia.
   - psalm: NT_6
     antiphon:
-    - Tout vient de lui, tout est pour lui, tout est en lui ! Gloire à Dieu dans les siècles !
+    - R/ Gloire à toi, premier-né d’entre les morts !
   reading:
     biblicalReference: He 7, 24-27
     content: |-
@@ -166,7 +168,7 @@ vespers:
     V/ Par l’offrande de toi-même, R/
   evangelicAntiphon:
     common:
-    - Votre affliction se changera en joie. Et votre joie, nul ne pourra vous l’ôter. Alléluia.
+    - Si vous demeurez en moi, si ma parole demeure en vous, tout ce que vous demanderez vous sera donné. Alléluia.
   intercession:
     content: |-
       R/ Reste avec nous, Seigneur Jésus.

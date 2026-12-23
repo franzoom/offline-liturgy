@@ -1,7 +1,7 @@
 /// Celebration Types
 const Map<String, String> celebrationTypeLabels = {
-  'firstVespers': 'Premières Vêpres',
-  'secondVespers': 'Secondes Vêpres',
+  'firstVespers': 'Premières vêpres',
+  'secondVespers': 'Secondes vêpres',
 };
 
 /// Liturgical Times
@@ -13,24 +13,24 @@ const Map<String, String> celebrationTypeLabels = {
 /// a ferial-code/file-naming prefix, e.g. `easter_3_4.yaml`).
 const liturgicalTimeLabels = {
   'advent': 'Temps de l’Avent',
-  'ot': 'Temps Ordinaire',
-  'paschaltime': 'Temps Pascal',
+  'ot': 'Temps ordinaire',
+  'paschaltime': 'Temps pascal',
   'lent': 'Carême',
   'christmas': 'Temps de Noël',
-  'holyweek': 'Semaine Sainte',
+  'holyweek': 'Semaine sainte',
   'paschaloctave': 'Octave pascale',
   'christmasoctave': 'Octave de Noël',
 };
 
 const liturgicalTimeLabelsDative = {
-  'advent': 'du Temps de l’Avent',
-  'ot': 'du Temps Ordinaire',
-  'paschaltime': 'du Temps Pascal',
+  'advent': 'du temps de l’Avent',
+  'ot': 'du temps ordinaire',
+  'paschaltime': 'du temps pascal',
   'lent': 'du Carême',
-  'christmas': 'du Temps de Noël',
-  'holyweek': 'de la Semaine Sainte',
-  'paschaloctave': 'de l’Octave pascale',
-  'christmasoctave': 'de l’Octave de Noël',
+  'christmas': 'du temps de Noël',
+  'holyweek': 'de la Semaine sainte',
+  'paschaloctave': 'de l’octave pascale',
+  'christmasoctave': 'de l’octave de Noël',
 };
 
 /// Jours de la semaine
@@ -88,7 +88,7 @@ const Map<String, String> liturgyLabels = {
   'no-patristic-reading': 'Aucune lecture patristique',
   'no-te-deum': 'Te Deum non disponible',
   'no-marial-hymn': 'Aucune hymne mariale disponible',
-  'select-compline': 'Choisir les Complies :',
+  'select-compline': 'Choisir les complies :',
   'error-office': 'Erreur de chargement de l’office',
   'error': 'Erreur',
   'retry': 'recommencer',

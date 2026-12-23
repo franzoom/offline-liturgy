@@ -1,6 +1,6 @@
 // complineDetection() built its CelebrationContexts without ever setting
 // celebrationTitle — only officeDescription (the long display text, e.g.
-// "Complies – Vendredi Saint"). A consumer that reads celebrationTitle to
+// "Complies – Vendredi saint"). A consumer that reads celebrationTitle to
 // name the day's celebration (see aelf-flutter's drawer header) always saw
 // it empty, on every solemnity and on the Triduum days alike — not just on
 // Holy Thursday/Good Friday/Holy Saturday, though that's where it shows
@@ -21,9 +21,9 @@ void main() {
   group('complineDetection sets celebrationTitle', () {
     test('on each of the three Triduum days', () async {
       final titles = <String, String>{
-        'Holy Thursday': 'Jeudi Saint',
-        'Good Friday': 'Vendredi Saint',
-        'Holy Saturday': 'Samedi Saint',
+        'Holy Thursday': 'Jeudi saint',
+        'Good Friday': 'Vendredi saint',
+        'Holy Saturday': 'Samedi saint',
       };
       final dates = <String, DateTime>{
         'Holy Thursday': DateTime(2027, 3, 25),

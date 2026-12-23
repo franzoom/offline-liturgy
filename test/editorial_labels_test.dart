@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:offline_liturgy/assets/libraries/french_liturgy_labels.dart';
 import 'package:offline_liturgy/offline_liturgy.dart';
@@ -8,8 +9,74 @@ import 'package:yaml/yaml.dart';
 void main() {
   test('public captions retain standard French forms', () {
     expect(massTypeLabels['DAWN_MASS'], 'Messe de l’aurore');
+    expect(liturgicalTimeLabels['ot'], 'Temps ordinaire');
+    expect(liturgicalTimeLabels['paschaltime'], 'Temps pascal');
+    expect(liturgicalTimeLabels['holyweek'], 'Semaine sainte');
+    expect(liturgicalTimeLabelsDative['advent'], 'du temps de l’Avent');
+    expect(liturgicalTimeLabelsDative['ot'], 'du temps ordinaire');
+    expect(liturgicalTimeLabelsDative['paschaltime'], 'du temps pascal');
+    expect(liturgicalTimeLabelsDative['christmas'], 'du temps de Noël');
+    expect(liturgicalTimeLabelsDative['holyweek'], 'de la Semaine sainte');
+    expect(celebrationTypeLabels['firstVespers'], 'Premières vêpres');
+    expect(celebrationTypeLabels['secondVespers'], 'Secondes vêpres');
+    expect(liturgyLabels['select-compline'], 'Choisir les complies :');
+    // A standalone day label retains its initial, unlike a phrase.
+    expect(dayOfWeekLabels['thursday'], 'Jeudi');
     expect(liturgicalTimeLabels['paschaloctave'], 'Octave pascale');
-    expect(liturgicalTimeLabelsDative['paschaloctave'], 'de l’Octave pascale');
+    expect(liturgicalTimeLabelsDative['paschaloctave'], 'de l’octave pascale');
+  });
+
+  test('ferial titles use French capitals, and indexed titles match YAML',
+      () async {
+    final loader = FileSystemDataLoader();
+    final index = jsonDecode(await loader.loadJson('calendar_data/index.json'))
+        as Map<String, dynamic>;
+    final dir = Directory('assets/calendar_data/ferial_days');
+    final titleByCode = <String, String>{};
+    for (final file in dir.listSync().whereType<File>()) {
+      if (!file.path.endsWith('.yaml')) continue;
+      final doc = loadYaml(file.readAsStringSync());
+      final celebration = doc is YamlMap ? doc['celebration'] : null;
+      // Some ferial files are content-only supplements, not celebrations.
+      if (celebration is! YamlMap || celebration['title'] is! String) continue;
+      final code = file.uri.pathSegments.last.replaceAll('.yaml', '');
+      final title = celebration['title'] as String;
+      titleByCode[code] = title;
+      expect(
+          title,
+          isNot(matches(RegExp(
+              r' Dimanche |Temps [Oo]rdinaire|[Tt]emps Pascal|^(Lundi|Mardi|Mercredi|Jeudi|Vendredi|Samedi) Saint$'))),
+          reason: code);
+      if (index.containsKey(code)) {
+        expect(index[code]['title'], title, reason: 'indexed title: $code');
+      }
+    }
+    expect(titleByCode, isNotEmpty);
+    for (final entry in index.entries) {
+      if (entry.value['dir'] == 'ferial_days') {
+        expect(titleByCode[entry.key], entry.value['title'],
+            reason: 'indexed ferial title: ${entry.key}');
+      }
+    }
+    expect(titleByCode['advent_1_0'], 'Premier dimanche de l’Avent');
+    expect(titleByCode['ot_2_0'], 'Deuxième dimanche du temps ordinaire');
+    expect(titleByCode['easter_6_4_before_ascension'],
+        'Jeudi avant l’Ascension de la sixième semaine du temps pascal');
+    expect(titleByCode['lent_6_4'], 'Jeudi saint');
+    // These are correctly capitalized celebration names, not generic labels.
+    expect(titleByCode['christmas_1_0'], 'Dimanche de la Sainte Famille');
+    expect(titleByCode['lent_6_0'],
+        'Dimanche des Rameaux et de la Passion du Seigneur');
+  });
+
+  test('the eight ordinary-time preface titles have lowercase qualifiers',
+      () async {
+    final loader = FileSystemDataLoader();
+    for (var n = 1; n <= 8; n++) {
+      final doc = loadYaml(await loader
+          .loadYaml('mass_missal/prefaces/sundays_in_ordinary_time_$n.yaml'));
+      expect(doc['title'], contains('des dimanches du temps ordinaire'));
+    }
   });
 
   test('both office introductions distinguish versicle from response', () {

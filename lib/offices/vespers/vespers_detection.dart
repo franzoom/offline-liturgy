@@ -114,8 +114,12 @@ List<CelebrationContext> _firstVespersCandidates(
             precedence < highestTodayPrecedence);
   }
 
+  // Only what tomorrow actually celebrates: an Ordinary Time Sunday replaced
+  // by a solemnity (the Assumption, All Saints, the Holy Trinity) has no
+  // First Vespers.
   return tomorrow
       .where((c) =>
+          c.isCelebrable &&
           isFirstVespersAllowed(c) &&
           ((tomorrowDate.isSunday && _precedenceOf(c) <= 6) ||
               (!ferialDayCheck(c.celebrationCode) &&
@@ -274,6 +278,24 @@ Future<Map<String, CelebrationContext>> vespersDetection(
       officeDescription:
           '${c.celebrationGlobalName} (${celebrationTypeLabels['firstVespers']})',
     );
+  }
+
+  // A feast or memorial whose Second Vespers give way to the First Vespers
+  // of a solemnity of the General Calendar, or of a day ranking above it
+  // (prec. <= 3), is never celebrated (UNLY 61): it is left out rather than
+  // listed as not celebrable. The ferial day stays, consumers already pass
+  // over it; so does a celebration made a local solemnity (prec. 4), still
+  // listed beside a proper solemnity's First Vespers.
+  final bool solemnityEve = possibleVespers.values.any((c) =>
+      c.celebrationType == 'vespers1' &&
+      c.isCelebrable &&
+      _precedenceOf(c) <= 3);
+  if (solemnityEve) {
+    possibleVespers.removeWhere((_, c) =>
+        c.isSecondVespers &&
+        !c.isCelebrable &&
+        c.celebrationCode != c.ferialCode &&
+        _precedenceOf(c) > _solemnityLevelPrecedence);
   }
 
   // 5. Sort: celebrable options first, then by rank (Table of Liturgical

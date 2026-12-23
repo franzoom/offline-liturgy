@@ -1,7 +1,7 @@
 import '../assets/libraries/french_liturgy_labels.dart';
 
-/// Which family of conclusion an hour takes: Lauds and Vespers the long one,
-/// the Office of Readings, the little hours and Compline the short one.
+/// Which family of conclusion an hour takes: Lauds, Vespers and the Office of
+/// Readings the long one, the little hours and Compline the short one.
 enum OrationLength { long, short }
 
 final RegExp _conclusionMarker = RegExp(r'\s*\{conclusion:([a-z-]+)\}');

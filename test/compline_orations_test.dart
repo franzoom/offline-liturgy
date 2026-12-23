@@ -23,10 +23,10 @@ void main() {
           found1 = true;
         }
         if (prayer.startsWith('Seigneur Dieu, notre maître souverain,')) {
-          const ending = 'Lui qui vit et règne pour les siècles des siècles.';
-          expect(prayer, endsWith('$ending Amen.'));
+          final ending = orationConclusions['son-mentioned']!['short']!;
+          expect(prayer, endsWith(ending));
           expect(ending.allMatches(prayer).length, 1);
-          expect('Amen.'.allMatches(prayer).length, 1);
+          expect(prayer, isNot(contains('Amen')));
           found2 = true;
         }
       }

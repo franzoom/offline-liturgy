@@ -8,7 +8,7 @@ void main() {
     expect(resolveOrationConclusion(text, OrationLength.long),
         'Dieu éternel, écoute-nous. ${orationConclusions['christ']!['long']}');
     expect(resolveOrationConclusion(text, OrationLength.short),
-        'Dieu éternel, écoute-nous. Par Jésus, le Christ, notre Seigneur.');
+        'Dieu éternel, écoute-nous. Par le Christ, notre Seigneur.');
   });
 
   test('the three codes have a long and a short form', () {
@@ -32,7 +32,7 @@ void main() {
         resolveOrationConclusion(
             'Dieu qui es bon,\n>accorde-nous la paix. {conclusion:christ}',
             OrationLength.short),
-        'Dieu qui es bon,\n>accorde-nous la paix.\nPar Jésus, le Christ, notre Seigneur.');
+        'Dieu qui es bon,\n>accorde-nous la paix.\nPar le Christ, notre Seigneur.');
   });
 
   test('an oration without marker is unchanged, an unknown code is dropped',

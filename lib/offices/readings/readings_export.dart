@@ -86,7 +86,7 @@ Future<Readings> readingsExport(CelebrationContext context) async {
   applyPaschalToPsalmody(readingsOffice.psalmody, lt);
 
   readingsOffice.oration =
-      resolveOrationConclusions(readingsOffice.oration, OrationLength.short);
+      resolveOrationConclusions(readingsOffice.oration, OrationLength.long);
 
   return readingsOffice;
 }

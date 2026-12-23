@@ -32,6 +32,9 @@ Rules:
  10. Before ~ (cut in a patristic text, equivalent of [...]) -> no-break
      space (U+00A0). A bare ~ value (YAML null) is left alone.
 
+Rules 1-4 and 8-10 skip data markers such as {conclusion:christ} (an
+oration's conclusion code): their ":" is no French punctuation.
+
 Before the rules above, quoted values ("..." or '...') longer than 3
 characters are rewritten as |- block scalars on the next lines, escapes
 such as \n becoming real line breaks; the loaded value is unchanged.
@@ -87,6 +90,8 @@ RE_LEADING_MARKER = re.compile(r"^(\s*)(\*(?=[ \t\u00a0\u202f])|R/|V/)" + SPACE_
 RE_TRAILING_MARK = re.compile(r"^(.*?)" + SPACE_RUN + r"([*+/])[ \t]*$")
 RE_DOUBLE_SPACE = re.compile(r"(?<=\S) {2,}(?=\S)")
 RE_BEFORE_TILDE = re.compile(r"(?<=\S)" + SPACE_RUN + r"~")
+# A data marker such as {conclusion:christ}, whose ":" is no punctuation
+RE_DATA_MARKER = re.compile(r"(\{[a-z][a-z-]*:[a-z0-9-]*\})")
 # A Latin letter (basic or accented) followed by combining diacritical marks
 RE_DECOMPOSED_LATIN = re.compile(r"[A-Za-z\u00C0-\u024F][\u0300-\u036F]+")
 
@@ -108,7 +113,7 @@ def fix_apostrophes(text: str) -> str:
     return text.replace(APOSTROPHE, TYPO_APOSTROPHE)
 
 
-def fix_inline_text(text: str, apostrophes: bool) -> str:
+def fix_inline_segment(text: str, apostrophes: bool) -> str:
     if apostrophes:
         text = fix_apostrophes(text)
     text = RE_DOUBLE_SPACE.sub(" ", text)
@@ -118,6 +123,16 @@ def fix_inline_text(text: str, apostrophes: bool) -> str:
     text = RE_AFTER_OPEN_GUILLEMET.sub(r"\1" + NBSP, text)
     text = RE_BEFORE_TILDE.sub(NBSP + "~", text)
     return text
+
+
+def fix_inline_text(text: str, apostrophes: bool) -> str:
+    # Data markers ({conclusion:christ}) are left as they are; the rules
+    # apply to the text around them.
+    parts = RE_DATA_MARKER.split(text)
+    return "".join(
+        part if i % 2 else fix_inline_segment(part, apostrophes)
+        for i, part in enumerate(parts)
+    )
 
 
 def fix_leading_marker(text: str) -> str:

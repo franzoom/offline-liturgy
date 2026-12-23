@@ -1,0 +1,116 @@
+# Source : Calendrier des fêtes propres au diocèse de Reims (voir docs/propre-reims.md)
+celebration:
+  title: Saint Nicaise
+  subtitle: évêque de Reims, et ses compagnons, martyrs
+  description: |-
+    %Mémoire dans le diocèse. Fête à Reims.%
+
+    Évêque de Reims, Nicaise fit bâtir une église dédiée à la Vierge Marie, là où s’élève aujourd’hui la cathédrale. Il fut tué devant elle lors d’une invasion, par les Vandales vers 407 ou par les Huns en 451 selon les récits. Avec lui moururent sa sœur Eutropie et deux clercs, Florent et Jocond.
+  commons:
+    - martyrs
+  color: red
+
+mass:
+  - massType: DAY_MASS
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: 1 Jn 5, 1-6
+            content: |-
+              Bien-aimés,
+              celui qui croit que Jésus est le Christ,
+              >celui-là est né de Dieu ;
+              celui qui aime le Père qui a engendré
+              >aime aussi le Fils qui est né de lui.
+              Voici comment nous reconnaissons
+              >que nous aimons les enfants de Dieu :
+              lorsque nous aimons Dieu
+              >et que nous accomplissons ses commandements.
+              Car tel est l’amour de Dieu :
+              >garder ses commandements ;
+              et ses commandements ne sont pas un fardeau,
+              puisque tout être qui est né de Dieu
+              >est vainqueur du monde.
+              Or la victoire remportée sur le monde,
+              >c’est notre foi.
+              Qui donc est vainqueur du monde ?
+              N’est-ce pas celui qui croit
+              >que Jésus est le Fils de Dieu ?
+              C’est lui, Jésus Christ,
+              >qui est venu par l’eau et par le sang :
+              non pas seulement avec l’eau,
+              >mais avec l’eau et avec le sang.
+              Et celui qui rend témoignage, c’est l’Esprit,
+              >car l’Esprit est la vérité.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 4, 2, 7, 9
+            chorus:
+              - chorusRef: 4, 7b
+                content: |-
+                  Sur nous, Seigneur,
+                  que s’illumine ton visage !
+            content: |-
+              Quand je crie, réponds-moi,
+              Dieu, ma justice !
+              Toi qui me libères dans la détresse,
+              pitié pour moi, écoute ma prière !
+
+              Beaucoup demandent : « Qui nous fera voir le bonheur ? »
+              Sur nous, Seigneur, que s’illumine ton visage !
+
+              Dans la paix moi aussi,
+              je me couche et je dors,
+              car tu me donnes d’habiter, Seigneur,
+              seul, dans la confiance.
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Mc 8, 27-35
+            headline: |-
+              « Tu es le Christ… Il fallait que le Fils de l’homme souffre beaucoup »
+            acclamationAntiphon: |-
+              Que la croix du Seigneur soit ma seule fierté !
+              Par elle, le monde est crucifié pour moi,
+              et moi pour le monde.
+            content: |-
+              En ce temps-là,
+              Jésus s’en alla, ainsi que ses disciples,
+              >vers les villages situés aux environs de Césarée-de-Philippe.
+              Chemin faisant, il interrogeait ses disciples :
+              >« Au dire des gens, qui suis-je ? »
+              Ils lui répondirent :
+              >« Jean le Baptiste ;
+              >pour d’autres, Élie ;
+              >pour d’autres, un des prophètes. »
+
+              Et lui les interrogeait :
+              >« Et vous, que dites-vous ?
+              >Pour vous, qui suis-je ? »
+              Pierre, prenant la parole, lui dit :
+              >« Tu es le Christ. »
+              Alors, il leur défendit vivement
+              >de parler de lui à personne.
+
+              Il commença à leur enseigner
+              >qu’il fallait que le Fils de l’homme souffre beaucoup,
+              >qu’il soit rejeté par les anciens,
+              >les grands prêtres et les scribes,
+              >qu’il soit tué,
+              >et que, trois jours après, il ressuscite.
+              Jésus disait cette parole ouvertement.
+              Pierre, le prenant à part,
+              >se mit à lui faire de vifs reproches.
+              Mais Jésus se retourna
+              >et, voyant ses disciples, il interpella vivement Pierre :
+              >« Passe derrière moi, Satan !
+              >Tes pensées ne sont pas celles de Dieu,
+              >mais celles des hommes. »
+              Appelant la foule avec ses disciples, il leur dit :
+              >« Si quelqu’un veut marcher à ma suite,
+              >qu’il renonce à lui-même,
+              >qu’il prenne sa croix
+              >et qu’il me suive.
+              >Car celui qui veut sauver sa vie
+              >la perdra ;
+              >mais celui qui perdra sa vie à cause de moi et de l’Évangile
+              >la sauvera. »

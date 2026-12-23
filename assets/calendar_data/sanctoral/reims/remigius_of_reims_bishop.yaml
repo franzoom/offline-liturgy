@@ -1,0 +1,230 @@
+# Office, collecte : propre de France. Lectures de la messe : calendrier de Reims
+# (voir docs/propre-reims.md)
+celebration:
+  title: Saint Remi
+  subtitle: évêque, patron du diocèse
+  description: |-
+    %Fête dans le diocèse. Solennité à Reims.%
+
+    Remi fut évêque de Reims pendant soixante-dix ans († vers 530). Son nom est attaché au baptême de Clovis et à l’entrée des Francs dans l’Église catholique. Mais l’événement ne fut pas fortuit. En effet, Remi avait exercé de longue date une influence déterminante dans le cheminement du roi franc vers la foi.
+  commons:
+    - pastors_bishop
+  color: white
+
+oration:
+  - |-
+    Tu as voulu, Seigneur, que les travaux apostoliques de saint Remi et sa générosité à te servir fassent grandir ton Église : accorde-nous, par son intercession, de garder la foi qu’il a transmise et de suivre ses exemples. {conclusion:christ}
+
+readings:
+  patristicReading:
+    - title: DE L’HISTOIRE DES FRANCS PAR GRÉGOIRE DE TOURS
+      subtitle: Saint Remi baptise Clovis, le peuple franc devient chrétien
+      content: |-
+        L’évêque de Reims, saint Remi, fut appelé par sainte Clotilde auprès du Roi Clovis qui venait de se convertir. L’évêque commença à lui faire comprendre qu’il devait croire au vrai Dieu, créateur du ciel et de la terre, et abandonner les idoles qui ne peuvent être utiles ni à elles-mêmes ni aux autres. Mais le roi lui dit : « Je t’écouterai volontiers, père très saint, mais il reste une chose : c’est que le peuple qui me suit n’accepte pas de renoncer à ses dieux. Mais j’y vais, et je leur dirai ce que tu m’as dit ». Il alla trouver les siens, mais la puissance de Dieu avait devancé son discours et tout le peuple s’écria en même temps : « Nous rejetons les dieux immortels, ô pieux roi, et nous sommes prêts à suivre le Dieu immortel que prêche Remi ».
+        On porte cette nouvelle à l’évêque qui, rempli d’une grande joie, ordonne de préparer le baptême. Les galeries de l’église sont couvertes de peintures, décorées de courtines blanches ; la piscine est aménagée, on répand des parfums, on fait brûler des cierges et de l’encens, toute la chapelle du baptistère est embaumée d’une odeur céleste, et Dieu accorda aux assistants une telle grâce qu’ils se croyaient transportés dans les parfums du paradis.
+        Ce fut le roi qui, le premier, demanda à être baptisé par le pontife. Ce nouveau Constantin s’avance vers le baptême pour guérir de la lèpre originelle et pour effacer par une eau nouvelle les souillures de son passé. Lorsqu’il fut entré dans l’eau pour recevoir le baptême, le saint de Dieu lui adresse cette interpellation éloquente : « Incline humblement la tête, Sicambre ; adore ce que tu as brûlé, brûle ce que tu as adoré ».
+        Saint Remi était un évêque d’une science remarquable qui avait étudié profondément la rhétorique ; mais il était aussi éminent en sainteté, au point qu’il égalait saint Sylvestre par ses miracles. Il existe de nos jours un livre de sa vie qui raconte qu’il a ressuscité un mort.
+        Donc, le roi ayant confessé la Trinité du Dieu tout-puissant, fut baptisé au nom du Père, du Fils et du Saint-Esprit, puis il reçut l’onction de saint-chrême avec la marque de la croix du Christ. Plus de trois mille hommes de son armée furent baptisés. On baptisa encore sa sœur Alboflède qui, peu de temps après, émigra auprès du Seigneur. Comme le roi en était attristé, saint Remi lui envoya une lettre de consolation, qui commençait ainsi : « J’ai moi-même le cœur serré, et profondément, par ce qui cause ta tristesse : le trépas de ta sœur Alboflède, de vertueuse mémoire. Mais nous pouvons nous en consoler, car elle a quitté ce monde dans de telles dispositions que l’on doit la vénérer plutôt que la pleurer ».
+      responsory: |-
+        R/ Gloire au Seigneur, c’est lui notre Dieu !
+        Il nous a délivrés de la servitude,
+        avec autorité et puissance.
+        
+        Jadis vous n’étiez pas un peuple,
+        vous êtes maintenant le peuple de Dieu.
+        
+        Vous êtes la race élue, la nation sainte,
+        le peuple que Dieu s’est acquis.
+
+mass:
+- massType: DAY_MASS
+  collect:
+  - |-
+    Seigneur Dieu, +
+    >tu as voulu que l’œuvre apostolique de saint Remi
+    >et sa générosité à te servir
+    >fassent grandir ton Église ; *
+    accorde-nous, à son intercession,
+    >de garder la foi qu’il a transmise /
+    >et de suivre ses exemples.
+    Par Jésus Christ, ton Fils, notre Seigneur, +
+    >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+    >Dieu, pour les siècles des siècles.
+  readingParts:
+    - partType: READING_1
+      partContents:
+        - biblicalRef: Is 52, 7-10
+          content: |-
+            Comme ils sont beaux sur les montagnes,
+            les pas du messager, celui qui annonce la paix,
+            >qui porte la bonne nouvelle,
+            >qui annonce le salut,
+            et vient dire à Sion :
+            >« Il règne, ton Dieu ! »
+            Écoutez la voix des guetteurs :
+            >ils élèvent la voix,
+            >tous ensemble ils crient de joie
+            car, de leurs propres yeux,
+            >ils voient le Seigneur qui revient à Sion.
+            Éclatez en cris de joie,
+            >vous, ruines de Jérusalem,
+            car le Seigneur console son peuple,
+            >il rachète Jérusalem !
+            Le Seigneur a montré la sainteté de son bras
+            >aux yeux de toutes les nations.
+            Tous les lointains de la terre
+            >ont vu le salut de notre Dieu.
+    - partType: PSALM
+      partContents:
+        - biblicalRef: Ps 95 (96), 1-2a, 2b-3, 7-8a, 10
+          chorus:
+            - chorusRef: cf. 95, 3
+              content: |-
+                Racontez à tous les peuples
+                les merveilles du Seigneur !
+          content: |-
+            Chantez au Seigneur un chant nouveau,
+            chantez au Seigneur, terre entière,
+            chantez au Seigneur et bénissez son nom !
+
+            De jour en jour, proclamez son salut,
+            racontez à tous les peuples sa gloire,
+            à toutes les nations ses merveilles !
+
+            Rendez au Seigneur, familles des peuples,
+            rendez au Seigneur la gloire et la puissance,
+            rendez au Seigneur la gloire de son nom.
+
+            Allez dire aux nations : « Le Seigneur est roi ! »
+            Le monde, inébranlable, tient bon.
+            Il gouverne les peuples avec droiture.
+    - partType: READING_2
+      outsideSolemnity: firstReadingChoice
+      partContents:
+        - biblicalRef: Rm 15, 14-19
+          headline: |-
+            « Ministre du Christ Jésus pour les nations »
+          content: |-
+            Moi-même, je suis convaincu, mes frères,
+            >que vous êtes pleins de bonnes qualités,
+            >remplis de toute connaissance de Dieu,
+            >et capables aussi de vous reprendre les uns les autres.
+            Mais je vous ai écrit avec un peu d’audace,
+            >comme pour raviver votre mémoire sur certains points,
+            >et c’est en raison de la grâce que Dieu m’a donnée.
+            Cette grâce, c’est d’être ministre du Christ Jésus pour les nations,
+            >avec la fonction sacrée d’annoncer l’Évangile de Dieu,
+            >afin que l’offrande des nations soit acceptée par Dieu,
+            >sanctifiée dans l’Esprit Saint.
+            Je mets donc ma fierté dans le Christ Jésus,
+            >pour ce qui est du service de Dieu.
+            Car je n’oserais rien dire
+            >s’il ne s’agissait de ce que le Christ a mis en œuvre par moi
+            >afin d’amener les nations à l’obéissance de la foi,
+            >par la parole et l’action,
+            >la puissance des signes et des prodiges,
+            >la puissance de l’Esprit de Dieu.
+            Ainsi, depuis Jérusalem en rayonnant jusqu’à la Dalmatie,
+            >j’ai mené à bien l’annonce de l’Évangile du Christ.
+        - biblicalRef: 1 Th 3, 12 – 4, 2
+          content: |-
+            Frères,
+            que le Seigneur vous donne,
+            >entre vous et à l’égard de tous les hommes,
+            >un amour de plus en plus intense et débordant,
+            >comme celui que nous avons pour vous.
+            Et qu’ainsi il affermisse vos cœurs,
+            >les rendant irréprochables en sainteté
+            >devant Dieu notre Père,
+            lors de la venue de notre Seigneur Jésus
+            >avec tous les saints. Amen.
+            Pour le reste, frères, vous avez appris de nous
+            >comment il faut vous conduire pour plaire à Dieu ;
+            >et c’est ainsi que vous vous conduisez déjà.
+            Faites donc de nouveaux progrès,
+            >nous vous le demandons,
+            >oui, nous vous en prions dans le Seigneur Jésus.
+            Vous savez bien quelles instructions
+            >nous vous avons données de la part du Seigneur Jésus.
+    - partType: GOSPEL
+      partContents:
+        - biblicalRef: Jn 14, 1-12
+          headline: |-
+            « Je suis le Chemin, la Vérité et la Vie »
+          acclamationAntiphon: |-
+            Le Seigneur a choisi Remi, son serviteur,
+            comme berger de son peuple,
+            pour le conduire aux eaux du salut.
+          acclamationAntiphonReference: cf. Ps 77, 70-72
+          content: |-
+            En ce temps-là,
+            Jésus disait à ses disciples :
+            >« Que votre cœur ne soit pas bouleversé :
+            >vous croyez en Dieu,
+            >croyez aussi en moi.
+            >Dans la maison de mon Père,
+            >il y a de nombreuses demeures ;
+            >sinon, vous aurais-je dit :
+            >‘Je pars vous préparer une place’ ?
+            >Quand je serai parti vous préparer une place,
+            >je reviendrai et je vous emmènerai auprès de moi,
+            >afin que là où je suis,
+            >vous soyez, vous aussi.
+            >Pour aller où je vais,
+            >vous savez le chemin. »
+            Thomas lui dit :
+            >« Seigneur, nous ne savons pas où tu vas.
+            >Comment pourrions-nous savoir le chemin ? »
+            Jésus lui répond :
+            >« Moi, je suis le Chemin, la Vérité et la Vie ;
+            >personne ne va vers le Père sans passer par moi.
+            >Puisque vous me connaissez,
+            >vous connaîtrez aussi mon Père.
+            >Dès maintenant vous le connaissez,
+            >et vous l’avez vu. »
+            Philippe lui dit :
+            >« Seigneur, montre-nous le Père ;
+            >cela nous suffit. »
+            Jésus lui répond :
+            >« Il y a si longtemps que je suis avec vous,
+            >et tu ne me connais pas, Philippe !
+            >Celui qui m’a vu
+            >a vu le Père.
+            >Comment peux-tu dire : ‘Montre-nous le Père’ ?
+            >Tu ne crois donc pas que je suis dans le Père
+            >et que le Père est en moi !
+            >Les paroles que je vous dis,
+            >je ne les dis pas de moi-même ;
+            >le Père qui demeure en moi
+            >fait ses propres œuvres.
+            >Croyez-moi :
+            >je suis dans le Père,
+            >et le Père est en moi ;
+            >si vous ne me croyez pas,
+            >croyez du moins à cause des œuvres elles-mêmes.
+            >Amen, amen, je vous le dis :
+            >celui qui croit en moi
+            >fera les œuvres que je fais.
+            >Il en fera même de plus grandes,
+            >parce que je pars vers le Père »
+        - biblicalRef: Jn 14, 12-14
+          headline: |-
+            « Celui qui croit en moi accomplira de grandes œuvres »
+          acclamationAntiphon: |-
+            Le Seigneur a choisi Remi, son serviteur,
+            comme berger de son peuple,
+            pour le conduire aux eaux du salut.
+          acclamationAntiphonReference: cf. Ps 77, 70-72
+          content: |-
+            En ce temps-là,
+            Jésus disait à ses disciples :
+            >« Amen, amen, je vous le dis :
+            celui qui croit en moi
+            >fera les œuvres que je fais.
+            Il en fera même de plus grandes,
+            >parce que je pars vers le Père,
+            et tout ce que vous demanderez en mon nom,
+            >je le ferai,
+            >afin que le Père soit glorifié dans le Fils.
+            Quand vous me demanderez quelque chose en mon nom,
+            >moi, je le ferai. »

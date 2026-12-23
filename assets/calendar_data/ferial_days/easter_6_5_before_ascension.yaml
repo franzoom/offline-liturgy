@@ -211,7 +211,17 @@ mass:
       >de toute tribu, langue, peuple et nation :
       tu as fait de nous pour notre Dieu
       >un royaume et des prêtres, alléluia.
-  collect: null
+  collect:
+  - |-
+    Seigneur, écoute nos prières : +
+    que la prédication de l’Évangile
+    réalise dans le monde ce que ton Verbe promettait
+    >en se sanctifiant lui-même ; *
+    et que l’adoption filiale, acquise en plénitude,
+    >accomplisse le salut que le Christ annonçait /
+    >en rendant témoignage à la vérité.
+    Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+    >Dieu, pour les siècles des siècles.
   readingParts:
   - partType: READING_1
     partContents:
@@ -306,7 +316,12 @@ mass:
     qu’elle ne perde aucun des bienfaits déjà reçus, /
     >et parvienne aux dons éternels.
     Par le Christ, notre Seigneur.
-  prefaceList: null
+  prefaceList:
+    - easter_1
+    - easter_2
+    - easter_3
+    - easter_4
+    - easter_5
   communionAntiphon:
   - biblicalReference: Rm 4,25
     content: |-

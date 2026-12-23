@@ -1,17 +1,11 @@
 // Where Ascension is moved to Sunday (Canada), the Wednesday to Saturday of
 // the 6th week of Easter are read from easter_6_D_before_ascension.yaml. Their
 // Masses had readings but no prayers. The Missal gives these days the same
-// prayers as easter_6_D.yaml, except for the collects of Friday and Saturday.
+// prayers as easter_6_D.yaml, except for the collects of Friday and Saturday,
+// and the paschal prefaces instead of those of the Ascension.
 
 import 'package:test/test.dart';
 import 'package:offline_liturgy/offline_liturgy.dart';
-
-/// Days whose own collect still has to be entered from the Missal: remove a
-/// code from this set once its collect is in the file.
-const _missingCollects = {
-  'easter_6_5_before_ascension',
-  'easter_6_6_before_ascension',
-};
 
 void main() {
   late LiturgyData data;
@@ -39,8 +33,11 @@ void main() {
       expect(mass.offeringPrayer, isNotEmpty);
       expect(mass.communionAntiphon, isNotEmpty);
       expect(mass.prayerAfterCommunion, isNotEmpty);
-      expect(
-          mass.collect, _missingCollects.contains(code) ? isNull : isNotEmpty);
+      expect(mass.collect, isNotEmpty);
+      expect(mass.prefaceList, isNotEmpty);
+      for (final preface in mass.prefaceList!) {
+        expect(preface.data, isNotNull, reason: preface.code);
+      }
     });
   }
 }

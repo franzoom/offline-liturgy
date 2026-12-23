@@ -158,7 +158,15 @@ mass:
       vous tous, annoncez les merveilles
       de celui qui vous a appelés des ténèbres
       >à son admirable lumière, alléluia.
-  collect: null
+  collect:
+  - |-
+    Forme toujours nos esprits, Seigneur,
+    >par la pratique des œuvres bonnes ; *
+    fais-nous rechercher inlassablement ce qui est meilleur /
+    >et vivre en permanence du mystère pascal.
+    Par Jésus Christ, ton Fils, notre Seigneur, +
+    >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+    >Dieu, pour les siècles des siècles.
   readingParts:
   - partType: READING_1
     partContents:
@@ -544,7 +552,12 @@ mass:
     et fais de nous-mêmes
     >une éternelle offrande pour toi.
     Par le Christ, notre Seigneur.
-  prefaceList: null
+  prefaceList:
+    - easter_1
+    - easter_2
+    - easter_3
+    - easter_4
+    - easter_5
   communionAntiphon:
   - biblicalReference: Jn 17,24
     content: |-

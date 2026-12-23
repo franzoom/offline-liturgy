@@ -196,7 +196,7 @@ const Map<String, Map<String, String>> orationConclusions = {
   'christ': {
     'long':
         'Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.',
-    'short': 'Par Jésus, le Christ, notre Seigneur.',
+    'short': 'Par le Christ, notre Seigneur.',
   },
   'son-mentioned': {
     'long':

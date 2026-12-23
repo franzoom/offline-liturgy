@@ -41,7 +41,7 @@ void main() {
     expect(eve.context.date, sunday);
     expect(eve.context.celebrationType, 'normal');
     expect(
-        eve.context.celebrationTitle, contains('Dimanche du Temps Ordinaire'));
+        eve.context.celebrationTitle, contains('dimanche du temps ordinaire'));
   });
 
   test(

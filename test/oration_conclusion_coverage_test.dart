@@ -8,11 +8,7 @@ import 'package:yaml/yaml.dart';
 /// already carries its own, non-standard ending. Each entry is a file path
 /// (relative to assets/calendar_data) and the end of the oration text.
 const _excluded = <(String, String)>[
-  // Compline: the oration ends with its own doxology ("avec ton Fils…").
-  (
-    'complines/default.yaml',
-    'avec ton Fils, Jésus-Christ notre Seigneur. Amen.'
-  ),
+  // Lenten Compline: its own doxology ("avec ton Fils…").
   ('complines/lent.yaml', 'avec ton Fils, Jésus-Christ notre Seigneur. Amen.'),
   // Ferial days whose own ending is kept as written.
   ('ferial_days/ot_3_2.yaml', 'Jésus, ton Fils, Dieu à jamais.'),

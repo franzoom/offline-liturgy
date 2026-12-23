@@ -6,7 +6,8 @@ invitatory:
   - Nous te louons, splendeur du Père, Jésus, Fils de Dieu.
 
 oration:
-- Avant de s’en aller près de toi, notre Père, ton Fils promit aux Apôtres l’Esprit Saint ; ils ont reçu de toi des grâces innombrables qui leur ont fait connaître les choses d’en haut, répands maintenant sur nous les mêmes dons de l’Esprit.
+- |-
+  Seigneur, écoute nos prières : que la prédication de l’Évangile apporte au monde la sainteté que promettait le Christ en se consacrant lui-même pour les hommes ; que l’adoption plénière dans le Christ accomplisse le salut qu’il annonçait en rendant témoignage à la vérité.
 
 readings:
   psalmody:
@@ -203,7 +204,13 @@ vespers:
 mass:
 - massType: DAY_MASS
   note: null
-  entranceAntiphon: null
+  entranceAntiphon:
+  - biblicalReference: Ap 5,9-10
+    content: |-
+      Tu nous as rachetés par ton sang, Seigneur,
+      >de toute tribu, langue, peuple et nation :
+      tu as fait de nous pour notre Dieu
+      >un royaume et des prêtres, alléluia.
   collect: null
   readingParts:
   - partType: READING_1
@@ -291,8 +298,26 @@ mass:
         et vous avez cru que c’est de Dieu que je suis sorti.
         Je suis sorti du Père, et je suis venu dans le monde ;
         maintenant, je quitte le monde, et je pars vers le Père. »
-  offeringPrayer: null
+  offeringPrayer:
+  - |-
+    Reçois avec bonté les offrandes de ta famille,
+    >nous t’en prions, Seigneur, +
+    >garde-la sous ta protection : *
+    qu’elle ne perde aucun des bienfaits déjà reçus, /
+    >et parvienne aux dons éternels.
+    Par le Christ, notre Seigneur.
   prefaceList: null
-  communionAntiphon: null
-  prayerAfterCommunion: null
+  communionAntiphon:
+  - biblicalReference: Rm 4,25
+    content: |-
+      Le Christ, notre Seigneur, livré pour nos fautes,
+      >est ressuscité pour nous rendre justes, alléluia.
+  prayerAfterCommunion:
+  - |-
+    Nous t’en prions, Seigneur,
+    >ne cesse pas de protéger avec tendresse
+    >ceux que tu as sauvés : *
+    >la passion de ton Fils les a rachetés, /
+    >qu’ils trouvent leur joie dans sa résurrection.
+    Lui qui vit et règne pour les siècles des siècles.
   solemnBlessingList: null

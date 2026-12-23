@@ -83,6 +83,7 @@ Calendar calendarFill(
       calendar, data.commonFeasts, liturgicalMainFeasts);
   calendar = localCalendarFill(calendar, location, liturgicalMainFeasts,
       data.locationData, data.knownCodes);
+  calendar.transferImpededSolemnities();
 
   return calendar;
 }

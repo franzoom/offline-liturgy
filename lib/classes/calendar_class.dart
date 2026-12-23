@@ -184,6 +184,67 @@ class Calendar {
     return null;
   }
 
+  /// The highest rank (lowest precedence) of [day], its root included,
+  /// leaving out the feast [excluded].
+  int _bestPrecedence(DayContent day, {String? excluded}) => [
+        day.precedence,
+        for (final MapEntry(key: precedence, value: keys)
+            in day.feastList.entries)
+          if (keys.any((k) => k != excluded)) precedence,
+      ].reduce((a, b) => a < b ? a : b);
+
+  /// The nearest day to [date] that ranks below the feasts (precedence > 8),
+  /// the following one on a tie; null if the calendar has none.
+  DateTime? _nearestFreeDay(DateTime date) {
+    for (var distance = 1;; distance++) {
+      final after = date.shift(distance);
+      final before = date.shift(-distance);
+      final afterDay = calendarData[after];
+      final beforeDay = calendarData[before];
+      if (afterDay == null && beforeDay == null) return null;
+      if (afterDay != null && _bestPrecedence(afterDay) > 8) return after;
+      if (beforeDay != null && _bestPrecedence(beforeDay) > 8) return before;
+    }
+  }
+
+  /// Transfers the solemnities (precedence 3 or 4) impeded by a day of
+  /// higher rank, instead of letting that day suppress them for the year
+  /// (UNLY 60): to the nearest day, before or after, that ranks below the
+  /// feasts (precedence > 8); the following one when both are as near, as
+  /// the Monday after a privileged Sunday (UNLY 5). Two solemnities aiming
+  /// at the same day are placed one after the other, in date order.
+  ///
+  /// The solemnities of the General Calendar already get a free date in
+  /// common_calendar_definitions.dart (the Annunciation, impeded in Holy
+  /// Week or the Easter Octave, by a rule of its own), so in practice this
+  /// moves those of the locations. A transferred solemnity keeps its key
+  /// and its origin.
+  void transferImpededSolemnities() {
+    final dates = calendarData.keys.toList()..sort();
+    for (final date in dates) {
+      final day = calendarData[date]!;
+      for (final precedence in [3, 4]) {
+        for (final key in List.of(day.feastList[precedence] ?? <String>[])) {
+          if (_bestPrecedence(day, excluded: key) >= precedence) continue;
+
+          final target = _nearestFreeDay(date);
+          final targetDay = target == null ? null : calendarData[target];
+          if (targetDay == null) {
+            log('transfer: no free day for "$key" around $date, kept',
+                name: 'Calendar', level: 900);
+            continue;
+          }
+
+          final list = day.feastList[precedence]!..remove(key);
+          if (list.isEmpty) day.feastList.remove(precedence);
+          (targetDay.feastList[precedence] ??= []).add(key);
+          final origin = day.feastOrigins.remove(key);
+          if (origin != null) targetDay.feastOrigins[key] = origin;
+        }
+      }
+    }
+  }
+
   /// Downgrades obligatory memorials (precedence 10/11) to optional (12)
   /// during privileged liturgical times where memorials are not celebrated.
   /// In Advent this only applies from December 17 to 24: before Dec 17,

@@ -34,6 +34,15 @@
   so the location's own differently-named file can take over without the two
   coexisting in `feastList`.
 
+  The one post-hoc move: `Calendar.transferImpededSolemnities()`, run by `calendarFill()`
+  after the locations, transfers a solemnity (precedence 3–4, in practice a proper one)
+  impeded by a higher-ranked day instead of letting detection drop it (UNLY 5/60):
+  nearest day, before or after, not ranked 1–8 (feasts and Sundays included), the following
+  one on a tie (Monday after a privileged Sunday); e.g. Lyon's Irenaeus (Sacred Heart 2030)
+  → June 27. Only the Annunciation has its own rule (Holy Week/Octave → Monday after the
+  2nd Sunday of Easter, in `annunciation()`). Key and feastOrigins entry move with it.
+  Feasts and memorials impeded stay dropped. See docs/preseances.md.
+
   ## Location picker (locationTree) pruning
   `LiturgyData.locationTree` (consumed by the Flutter location-picker UI) is `buildLocationTree()`
   pruned by `pruneUnavailableLocations()` to drop nodes with nothing usable, using the ids listed in

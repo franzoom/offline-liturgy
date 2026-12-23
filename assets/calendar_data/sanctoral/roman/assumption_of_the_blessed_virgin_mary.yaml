@@ -208,9 +208,11 @@ mass:
 - massType: VIGIL_MASS
   name: Messe de vigile
   entranceAntiphon:
-  - biblicalReference: null
+  - biblicalReference: cf. Ps 86
     content: |-
-      Pour ta gloire, on parle de toi, Marie : (cf. Ps 86) aujourd’hui tu es élevée bien au-dessus des anges, et tu partages le triomphe du Christ à jamais.
+      Pour ta gloire, on parle de toi, Marie :
+      aujourd’hui tu es élevée bien au-dessus des anges,
+      >et tu partages le triomphe du Christ à jamais.
   collect:
   - |-
     Seigneur Dieu, +

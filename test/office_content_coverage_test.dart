@@ -236,7 +236,6 @@ const _ignoredMassLabels = [
   'PROCESSION_WITH_PALMS',
   'Célébration de la Passion du Seigneur',
   'EASTER_VIGIL',
-  'Commémoraison de tous les fidèles défunts',
 ];
 
 bool _isIgnoredMass(String label) => _ignoredMassLabels.any(label.contains);

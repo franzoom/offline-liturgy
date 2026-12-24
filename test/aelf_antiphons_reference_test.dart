@@ -430,25 +430,6 @@ CelebrationContext? _pickWinner(Map<String, CelebrationContext> candidates) {
 
 String _label(CelebrationContext c) => c.celebrationTitle ?? c.celebrationCode;
 
-/// Psalm/canticle codes known to have no antiphon of their own by design
-/// (same list as test/office_content_coverage_test.dart) — comparing them
-/// against AELF's silence would be a false positive, not a real gap.
-final Set<String> _ignoredMissingAntiphonCodes = {
-  'PSALM_135_1',
-  'PSALM_135_2',
-  'PSALM_135_3',
-  'PSALM_45',
-  'PSALM_8',
-  'OT_40',
-  'OT_41',
-};
-
-bool _isIgnoredMissingAntiphonCode(String? psalm) {
-  if (psalm == null) return false;
-  return psalm.startsWith('NT_') ||
-      _ignoredMissingAntiphonCodes.contains(psalm);
-}
-
 void _comparePsalmody(
   List<PsalmEntry>? ours,
   Map<String, dynamic>? aelfOffice,
@@ -468,25 +449,18 @@ void _comparePsalmody(
   // non-blank antienne seen so far, cascading, rather than always falling
   // back to antienne_1. Laudes/Vêpres don't follow that convention: each of
   // the 3 psalms/canticles has its own antiphon, or legitimately none at all
-  // (see _ignoredMissingAntiphonCodes).
+  // (a blank AELF antiphon is never a mismatch, see _sameWords).
   String lastNonEmptyAelf = '';
   for (int i = 0; i < 3; i++) {
     final aelfKey = 'antienne_${i + 1}';
     final aelfRaw = aelfOffice[aelfKey] as String?;
     var aelfText = _normalize(aelfRaw);
-    final oursPsalmCode =
-        (ours != null && i < ours.length) ? ours[i].psalm : null;
     if (sharedAntiphonAcrossHour &&
         aelfText.isEmpty &&
         lastNonEmptyAelf.isNotEmpty) {
       aelfText = lastNonEmptyAelf;
     } else if (aelfText.isNotEmpty) {
       lastNonEmptyAelf = aelfText;
-    }
-    if (!sharedAntiphonAcrossHour &&
-        aelfText.isEmpty &&
-        _isIgnoredMissingAntiphonCode(oursPsalmCode)) {
-      continue; // ce psaume/cantique n'a légitimement pas d'antienne
     }
     final oursRaw = (ours != null && i < ours.length) ? ours[i].antiphon : null;
     final oursText = _normalize(oursRaw?.join(' '));

@@ -48,6 +48,138 @@
     "dir": "ferial_days",
     "title": "Quatrième Dimanche de l’Avent"
   },
+  "albi/alain_of_lavaur": {
+    "color": "white",
+    "commons": [
+      "saints-male"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Alain"
+  },
+  "albi/amarand_of_albi_martyr": {
+    "color": "red",
+    "commons": [
+      "martyr"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Amarand"
+  },
+  "albi/anniversary_of_the_dedication_of_the_cathedral": {
+    "color": "white",
+    "commons": [
+      "dedicace_outside",
+      "dedicace_inside"
+    ],
+    "dir": "sanctoral",
+    "title": "Dédicace de la cathédrale Sainte-Cécile d’Albi"
+  },
+  "albi/carissima_of_albi_virgin": {
+    "color": "white",
+    "commons": [
+      "virgins"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Carissime"
+  },
+  "albi/emilie_de_vialar_virgin": {
+    "color": "white",
+    "commons": [
+      "virgins",
+      "saints-female_religious"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Émilie de Vialar"
+  },
+  "albi/eugenius_of_carthage_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Eugène"
+  },
+  "albi/florent_dumontet_de_cardaillac_priest": {
+    "color": "red",
+    "commons": [
+      "martyr"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Florent Dumontet de Cardaillac"
+  },
+  "albi/jeanne_emilie_de_villeneuve_virgin": {
+    "color": "white",
+    "commons": [
+      "virgins",
+      "saints-female_religious"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Jeanne-Émilie de Villeneuve"
+  },
+  "albi/joseph_louis_marcou_and_joseph_henri_chamayou_religious_martyrs": {
+    "color": "red",
+    "commons": [
+      "martyrs"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Joseph Louis Marcou et Henri Chamayou"
+  },
+  "albi/martiana_of_albi_virgin": {
+    "color": "white",
+    "commons": [
+      "virgins"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Martiane"
+  },
+  "albi/pierre_francois_jamet_priest": {
+    "color": "white",
+    "commons": [
+      "pastors"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Pierre-François Jamet"
+  },
+  "albi/raymond_cayre_priest_and_companions_martyrs": {
+    "color": "red",
+    "commons": [
+      "martyrs"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Raymond Cayré et ses compagnons"
+  },
+  "albi/salvius_of_albi_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Salvi"
+  },
+  "albi/saturnin_of_toulouse_bishop_and_martyr": {
+    "color": "red",
+    "commons": [
+      "martyr",
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Saturnin"
+  },
+  "albi/sigolena_of_albi_abbess": {
+    "color": "white",
+    "commons": [
+      "saints-female_religious_nun"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Sigolène"
+  },
+  "albi/theodoric_balat_priest": {
+    "color": "red",
+    "commons": [
+      "martyr"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Théodoric Balat"
+  },
   "amiens/anniversary_of_the_dedication_of_the_cathedral": {
     "color": "white",
     "commons": [
@@ -861,6 +993,130 @@
     "dir": "sanctoral",
     "title": "Saint Taurin"
   },
+  "beauvais/all_holy_bishops_of_the_diocese": {
+    "color": "white",
+    "commons": [
+      "pastors_multiple"
+    ],
+    "dir": "sanctoral",
+    "title": "Tous les saints évêques de Beauvais, Noyon et Senlis"
+  },
+  "beauvais/all_saints_of_the_diocese": {
+    "color": "white",
+    "commons": [
+      "saints"
+    ],
+    "dir": "sanctoral",
+    "title": "Tous les saints de l’Église diocésaine"
+  },
+  "beauvais/angadrisma_of_beauvais_abbess": {
+    "color": "white",
+    "commons": [
+      "virgins",
+      "saints-female_religious_nun"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Angadrême"
+  },
+  "beauvais/carmelites_of_compiegne_virgins_and_martyrs": {
+    "color": "red",
+    "commons": [
+      "martyrs_female_virgin"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Thérèse de Saint-Augustin et ses compagnes"
+  },
+  "beauvais/eligius_of_noyon_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Éloi"
+  },
+  "beauvais/evroult_of_saint_lucien_abbot": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious_abbot"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Évroult"
+  },
+  "beauvais/firmin_of_amiens_bishop_martyr": {
+    "color": "red",
+    "commons": [
+      "martyr",
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Firmin"
+  },
+  "beauvais/francois_joseph_de_la_rochefoucauld_bishop_and_companions_martyrs": {
+    "color": "red",
+    "commons": [
+      "martyrs"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux François-Joseph de La Rochefoucauld et ses compagnons"
+  },
+  "beauvais/germer_of_fly_abbot_and_holy_abbots_of_fly": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious_abbot"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Germer et les saints abbés de Fly"
+  },
+  "beauvais/godeberta_of_noyon_virgin": {
+    "color": "white",
+    "commons": [
+      "virgins"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Godeberthe"
+  },
+  "beauvais/ivo_of_auteuil_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Yves d’Auteuil"
+  },
+  "beauvais/julie_billiart_virgin": {
+    "color": "white",
+    "commons": [
+      "virgins",
+      "saints-female_religious"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Julie Billiart"
+  },
+  "beauvais/lucian_of_beauvais_bishop_and_companions_martyrs": {
+    "color": "red",
+    "commons": [
+      "martyrs",
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Lucien et ses compagnons"
+  },
+  "beauvais/medard_of_noyon_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Médard"
+  },
+  "beauvais/regulus_of_senlis_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Rieul"
+  },
   "belgium/amand_bishop": {
     "color": "white",
     "commons": [
@@ -1126,6 +1382,129 @@
     ],
     "dir": "sanctoral",
     "title": "Saint Simon Stock"
+  },
+  "cahors/alain_de_solminihac_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Alain de Solminihac"
+  },
+  "cahors/annette_pelras_virgin_and_companions_martyrs": {
+    "color": "red",
+    "commons": [
+      "martyrs_female_virgin"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Annette Pelras et ses compagnes"
+  },
+  "cahors/anniversary_of_the_dedication_of_the_cathedral": {
+    "color": "white",
+    "commons": [
+      "dedicace_outside",
+      "dedicace_inside"
+    ],
+    "dir": "sanctoral",
+    "title": "Dédicace de la cathédrale Saint-Étienne de Cahors"
+  },
+  "cahors/antoine_auriel_constant_priest_and_companions_martyrs": {
+    "color": "red",
+    "commons": [
+      "martyrs"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Antoine Auriel-Constant et ses compagnons"
+  },
+  "cahors/bertrand_of_aquileia_bishop": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Bertrand d’Aquilée"
+  },
+  "cahors/christopher_of_romandiola_priest": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Christophe de Romandiola"
+  },
+  "cahors/claude_caix_charles_carnus_jean_lacan_jean_antoine_segonds_pierre_jean_garrigues_priests_and_companions_martyrs": {
+    "color": "red",
+    "commons": [
+      "martyrs"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Claude Caïx, Charles Carnus, Jean Lacan, Jean-Antoine Segonds, Pierre-Jean Garrigues et leurs compagnons"
+  },
+  "cahors/didier_of_cahors_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Didier"
+  },
+  "cahors/flora_of_beaulieu_virgin": {
+    "color": "white",
+    "commons": [
+      "virgins"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Fleur"
+  },
+  "cahors/florent_of_cahors_alithe_of_cahors_urcisse_of_cahors_bishops_and_all_holy_bishops_of_the_diocese_of_cahors": {
+    "color": "white",
+    "commons": [
+      "pastors_multiple"
+    ],
+    "dir": "sanctoral",
+    "title": "Saints Florent, Alithe, Urcisse et tous les saints évêques de Cahors"
+  },
+  "cahors/gerald_of_braga_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Géraud de Braga"
+  },
+  "cahors/jean_gabriel_perboyre_priest_and_martyr": {
+    "color": "red",
+    "commons": [
+      "martyr",
+      "pastors_missionary"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Jean-Gabriel Perboyre"
+  },
+  "cahors/namphaise_of_cahors_hermit": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Namphaise"
+  },
+  "cahors/ours_of_cahors_abbot": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious_abbot"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Ours"
+  },
+  "cahors/saturnin_of_toulouse_bishop_and_martyr": {
+    "color": "red",
+    "commons": [
+      "martyr",
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Saturnin"
   },
   "canada/andre_bessette_religious": {
     "color": "white",
@@ -3387,6 +3766,106 @@
     "dir": "sanctoral",
     "title": "Saint Roman"
   },
+  "montauban/alpinien": {
+    "color": "white",
+    "commons": [
+      "saints-male"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Alpinien"
+  },
+  "montauban/anniversary_of_the_dedication_of_the_cathedral": {
+    "color": "white",
+    "commons": [
+      "dedicace_outside",
+      "dedicace_inside"
+    ],
+    "dir": "sanctoral",
+    "title": "Dédicace de la cathédrale Notre-Dame-de-l’Assomption de Montauban"
+  },
+  "montauban/antonin_of_pamiers_martyr": {
+    "color": "red",
+    "commons": [
+      "martyr"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Antonin"
+  },
+  "montauban/didier_of_cahors_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Didier"
+  },
+  "montauban/emilie_de_rodat_virgin": {
+    "color": "white",
+    "commons": [
+      "virgins",
+      "saints-female_religious"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Émilie de Rodat"
+  },
+  "montauban/gerald_of_braga_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Géraud de Braga"
+  },
+  "montauban/germaine_cousin_virgin": {
+    "color": "white",
+    "commons": [
+      "virgins"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Germaine Cousin"
+  },
+  "montauban/jean_gabriel_perboyre_priest_and_martyr": {
+    "color": "red",
+    "commons": [
+      "martyr",
+      "pastors_missionary"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Jean-Gabriel Perboyre"
+  },
+  "montauban/phoebadius_of_agen_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Phébade"
+  },
+  "montauban/roch_of_montpellier": {
+    "color": "white",
+    "commons": [
+      "saints-male"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Roch"
+  },
+  "montauban/saturnin_of_toulouse_bishop_and_martyr": {
+    "color": "red",
+    "commons": [
+      "martyr",
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Saturnin"
+  },
+  "montauban/theodard_of_narbonne_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Théodard"
+  },
   "nanterre/clodoald_priest": {
     "color": "white",
     "commons": [
@@ -3987,6 +4466,152 @@
     "dir": "ferial_days",
     "title": "Neuvième Dimanche du Temps Ordinaire"
   },
+  "pamiers/anastasius_the_venetian_monk": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious_monk"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Anastase"
+  },
+  "pamiers/anniversary_of_the_dedication_of_the_cathedral": {
+    "color": "white",
+    "commons": [
+      "dedicace_outside",
+      "dedicace_inside"
+    ],
+    "dir": "sanctoral",
+    "title": "Dédicace de la cathédrale Saint-Antonin de Pamiers"
+  },
+  "pamiers/antonin_of_pamiers_martyr": {
+    "color": "red",
+    "commons": [
+      "martyr"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Antonin"
+  },
+  "pamiers/arnere_of_lezat_abbot": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious_abbot"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Arnère"
+  },
+  "pamiers/cibar_of_saint_ybars_monk": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious_monk"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Cibar"
+  },
+  "pamiers/gaudericus_of_vilavella": {
+    "color": "white",
+    "commons": [
+      "saints-male"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Gaudéric"
+  },
+  "pamiers/germaine_cousin_virgin": {
+    "color": "white",
+    "commons": [
+      "virgins"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Germaine Cousin"
+  },
+  "pamiers/girons_martyr": {
+    "color": "red",
+    "commons": [
+      "saints-male"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Girons"
+  },
+  "pamiers/jean_marie_du_lau_bishop_jean_francois_bonnel_de_pradal_francois_urbain_salins_de_niart_priests_and_companions_martyrs": {
+    "color": "red",
+    "commons": [
+      "martyrs"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Jean-Marie du Lau, Jean-François Bonnel de Pradal, François-Urbain de Niart et leurs compagnons"
+  },
+  "pamiers/john_francis_regis_priest": {
+    "color": "white",
+    "commons": [
+      "pastors_missionary"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Jean-François Régis"
+  },
+  "pamiers/louis_of_toulouse_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Louis d’Anjou"
+  },
+  "pamiers/maurice_of_agaunum_and_companions_martyrs": {
+    "color": "red",
+    "commons": [
+      "martyrs"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Maurice et ses compagnons"
+  },
+  "pamiers/raymond_of_barbastro_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Raymond de Barbastro"
+  },
+  "pamiers/saturnin_of_toulouse_bishop_and_martyr": {
+    "color": "red",
+    "commons": [
+      "martyr",
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Saturnin"
+  },
+  "pamiers/udault_of_ax_priest": {
+    "color": "red",
+    "commons": [
+      "martyr"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Udault"
+  },
+  "pamiers/valier_of_couserans_and_lizier_of_couserans_bishops": {
+    "color": "white",
+    "commons": [
+      "pastors_multiple"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Valier et saint Lizier"
+  },
+  "pamiers/volusian_of_tours_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Volusien"
+  },
+  "pamiers/ysarn_of_saint_victor_abbot": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious_abbot"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Ysarn"
+  },
   "paris/all_saints_of_the_diocese": {
     "color": "white",
     "commons": [
@@ -4189,6 +4814,104 @@
     ],
     "dir": "sanctoral",
     "title": "Bienheureuse Rosalie Rendu"
+  },
+  "rodez/africain_of_comminges_bishop": {
+    "color": "white",
+    "commons": [
+      "saints-male"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Africain"
+  },
+  "rodez/amans_of_rodez_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Amans"
+  },
+  "rodez/anniversary_of_the_dedication_of_the_cathedral": {
+    "color": "white",
+    "commons": [
+      "dedicace_outside",
+      "dedicace_inside"
+    ],
+    "dir": "sanctoral",
+    "title": "Dédicace de la cathédrale Notre-Dame de Rodez"
+  },
+  "rodez/claude_caix_charles_carnus_jean_lacan_jean_antoine_segonds_pierre_jean_garrigues_priests_and_companions_martyrs": {
+    "color": "red",
+    "commons": [
+      "martyrs"
+    ],
+    "dir": "sanctoral",
+    "title": "Bienheureux Claude Caïx, Charles Carnus, Jean Lacan, Jean-Antoine Segonds, Pierre-Jean Garrigues et leurs compagnons"
+  },
+  "rodez/dalmas_of_rodez_and_quintien_of_rodez_bishops": {
+    "color": "white",
+    "commons": [
+      "pastors_multiple"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Dalmas et saint Quintien"
+  },
+  "rodez/emilie_de_rodat_virgin": {
+    "color": "white",
+    "commons": [
+      "virgins",
+      "saints-female_religious"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Émilie de Rodat"
+  },
+  "rodez/faith_of_agen_virgin_and_martyr": {
+    "color": "red",
+    "commons": [
+      "martyr_female_virgin"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Foy"
+  },
+  "rodez/gausbertus_and_saint_bernard_abbots": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious_abbot"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Gausbert et saint Bernard"
+  },
+  "rodez/george_of_vabres_monk": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious_monk"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Georges"
+  },
+  "rodez/our_lady_of_ceignac": {
+    "color": "white",
+    "commons": [
+      "virgin-mary"
+    ],
+    "dir": "sanctoral",
+    "title": "Notre-Dame de Ceignac"
+  },
+  "rodez/roch_of_montpellier": {
+    "color": "white",
+    "commons": [
+      "saints-male"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Roch"
+  },
+  "rodez/tarcisse_of_rodez_virgin": {
+    "color": "white",
+    "commons": [
+      "virgins"
+    ],
+    "dir": "sanctoral",
+    "title": "Sainte Tarcisse"
   },
   "roman/adalbert_of_prague_bishop": {
     "color": "red",
@@ -6617,6 +7340,87 @@
     ],
     "dir": "sanctoral",
     "title": "Saint Nicolas de Flüe"
+  },
+  "tarbes/anniversary_of_the_dedication_of_the_cathedral": {
+    "color": "white",
+    "commons": [
+      "dedicace_outside",
+      "dedicace_inside"
+    ],
+    "dir": "sanctoral",
+    "title": "Dédicace de la cathédrale Notre-Dame de la Sède de Tarbes"
+  },
+  "tarbes/bertrand_of_comminges_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Bertrand de Comminges"
+  },
+  "tarbes/exuperius_of_toulouse_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Exupère"
+  },
+  "tarbes/justin_of_bigorre_priest": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Justin de Bigorre"
+  },
+  "tarbes/michel_garicoits_priest": {
+    "color": "white",
+    "commons": [
+      "pastors"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Michel Garicoïts"
+  },
+  "tarbes/misselin_of_tarbes_priest": {
+    "color": "white",
+    "commons": [
+      "saints-male"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Misselin"
+  },
+  "tarbes/orens_of_auch_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Orens"
+  },
+  "tarbes/roch_of_montpellier": {
+    "color": "white",
+    "commons": [
+      "saints-male"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Roch"
+  },
+  "tarbes/savin_of_lavedan_hermit": {
+    "color": "white",
+    "commons": [
+      "saints-male_religious_monk"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Savin"
+  },
+  "tarbes/sever_of_rustan_priest": {
+    "color": "white",
+    "commons": [
+      "pastors"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Sever de Rustan"
   },
   "toulouse/anniversary_of_the_dedication_of_the_cathedral": {
     "color": "white",

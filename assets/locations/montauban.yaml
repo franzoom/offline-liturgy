@@ -1,0 +1,65 @@
+language: french
+geography: diocese
+parent: france
+frenchName: diocèse de Montauban
+frenchLocative: dans le diocèse de Montauban
+incomplete: true # calendrier seul (source : romcal), textes propres à compléter
+
+feasts:
+  # mémoire obligatoire (facultative en France)
+  bernadette_soubirous_virgin:
+    month: 2
+    day: 18
+    precedence: 11
+  # propre de 1974, non confirmé par l’ordo 2025
+  phoebadius_of_agen_bishop:
+    month: 4
+    day: 24
+    precedence: 12
+  # propre de 1974, non confirmé par l’ordo 2025
+  alpinien:
+    month: 4
+    day: 27
+    precedence: 12
+  # solennité dans la ville de Montauban
+  theodard_of_narbonne_bishop:
+    month: 5
+    day: 1
+    precedence: 11
+  germaine_cousin_virgin:
+    month: 6
+    day: 15
+    precedence: 11
+  roch_of_montpellier:
+    month: 8
+    day: 16
+    precedence: 12
+  antonin_of_pamiers_martyr:
+    month: 9
+    day: 2
+    precedence: 12
+  jean_gabriel_perboyre_priest_and_martyr:
+    month: 9
+    day: 11
+    precedence: 12
+  emilie_de_rodat_virgin:
+    month: 9
+    day: 19
+    precedence: 12
+  anniversary_of_the_dedication_of_the_cathedral:
+    month: 10
+    day: 30
+    precedence: 8
+  didier_of_cahors_bishop:
+    month: 11
+    day: 15
+    precedence: 12
+  saturnin_of_toulouse_bishop_and_martyr:
+    month: 11
+    day: 29
+    precedence: 11
+  gerald_of_braga_bishop:
+    month: 12
+    day: 5
+    precedence: 12
+  # assumption_of_the_blessed_virgin_mary : patronne principale, déjà solennité

@@ -136,7 +136,7 @@ class MassGospel extends MassReadingContent {
 }
 
 /// How a proper second reading is used outside a solemnity.
-enum OutsideSolemnity { omit, firstReadingChoice }
+enum OutsideSolemnity { omit, firstReadingChoice, replaceFirstReading }
 
 /// One section of the Liturgy of the Word.
 /// The partType determines the concrete subtype of each [MassReadingContent].
@@ -190,10 +190,14 @@ List<MassReadingPart> properPartsAtRank(
   if ((precedence ?? 13) <= 4) return parts;
   if (readingsOnlyAtSolemnity) return [];
   if (!parts.any((p) => p.outsideSolemnity != null)) return parts;
+  List<MassReadingContent> contentsOf(OutsideSolemnity use) => [
+        for (final part in parts)
+          if (part.outsideSolemnity == use) ...part.partContents,
+      ];
+  final replacements = contentsOf(OutsideSolemnity.replaceFirstReading);
   final choices = [
-    for (final part in parts)
-      if (part.outsideSolemnity == OutsideSolemnity.firstReadingChoice)
-        ...part.partContents,
+    ...replacements,
+    ...contentsOf(OutsideSolemnity.firstReadingChoice),
   ];
   final first = parts.indexWhere((p) => p.partType == 'READING_1');
   return [
@@ -204,7 +208,10 @@ List<MassReadingPart> properPartsAtRank(
         if (index == first && choices.isNotEmpty)
           MassReadingPart(
             partType: part.partType,
-            partContents: [...part.partContents, ...choices],
+            partContents: [
+              if (replacements.isEmpty) ...part.partContents,
+              ...choices,
+            ],
           )
         else
           part,

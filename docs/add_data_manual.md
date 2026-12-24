@@ -621,6 +621,8 @@ Une **liste** d'entrées `partType` + `partContents`, une entrée par lecture/ps
 | `ALLELUIA` | verset(s) d'Alléluia séparés de l'évangile — voir ci-dessous |
 | `GOSPEL` | évangile |
 
+Une fête célébrée comme solennité dans un seul lieu (une ville, une basilique) n'y a deux lectures qu'à ce rang. `outsideSolemnity`, à côté du `partType: READING_2`, dit ce que devient la deuxième lecture ailleurs (précédence supérieure à 4) : `omit` (supprimée), `firstReadingChoice` (au choix avec la première) ou `replaceFirstReading` (elle remplace la première). Ne pas la recopier dans `READING_1`. Seul le rang compte, pas le dimanche : une fête du Seigneur a pour cela un fichier `_sunday`.
+
 `partContents` est elle-même une liste. Pour `READING_1`/`READING_2`/`PSALM`/`GOSPEL`, elle est presque toujours à **une seule entrée** : elle n'en contient plusieurs que pour un véritable choix « ou bien » entre deux lectures alternatives (jamais pour une forme brève, voir plus bas). Pour `ALLELUIA`, elle contient très souvent **plusieurs** entrées — plusieurs versets au choix (ex. `commons/pastors.yaml`), chacun avec son propre `biblicalRef`/`content` ; l'application en choisit un (pas de mécanisme de cycle dédié ici). Selon `partType`, chaque entrée attend :
 
 | Champ | `READING_1`/`READING_2`/`EPISTLE` | `PSALM` | `ALLELUIA` | `GOSPEL` |

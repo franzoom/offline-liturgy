@@ -217,33 +217,8 @@ mass:
   readingParts:
   - partType: READING_1
     partContents:
-    - biblicalRef: Ap 7, 13-17
-      headline: |-
-        (hors de la ville de Lyon)
-        « Ceux-là viennent de la grande épreuve »
-      content: |-
-        L’un des Anciens prit alors la parole et me dit :
-        >« Ces gens vêtus de robes blanches,
-        >qui sont-ils, et d’où viennent-ils ? »
-        Je lui répondis :
-        >« Mon seigneur, toi, tu le sais. »
-        Il me dit :
-        >« Ceux-là viennent de la grande épreuve ;
-        >ils ont lavé leurs robes,
-        >ils les ont blanchies par le sang de l’Agneau.
-        >C’est pourquoi ils sont devant le trône de Dieu,
-        >et le servent, jour et nuit, dans son sanctuaire.
-        >Celui qui siège sur le Trône
-        >établira sa demeure chez eux.
-        >Ils n’auront plus faim, ils n’auront plus soif,
-        >ni le soleil ni la chaleur ne les accablera,
-        >puisque l’Agneau qui se tient au milieu du Trône
-        >sera leur pasteur
-        >pour les conduire aux sources des eaux de la vie.
-        >Et Dieu essuiera toute larme de leurs yeux. »
     - biblicalRef: Sg 3, 1-9
       headline: |-
-        (dans la ville de Lyon)
         « Comme une offrande parfaite, il les accueille »
       content: |-
         Les âmes des justes sont dans la main de Dieu ;
@@ -298,6 +273,7 @@ mass:
         Goûtez et voyez : le Seigneur est bon !
         Heureux qui trouve en lui son refuge !
   - partType: READING_2
+    outsideSolemnity: replaceFirstReading
     partContents:
     - biblicalRef: Ap 7, 13-17
       headline: « Ceux-là viennent de la grande épreuve »

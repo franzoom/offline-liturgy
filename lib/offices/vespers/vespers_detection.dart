@@ -29,6 +29,9 @@ List<CelebrationContext> _vespersEligible(List<CelebrationContext> today) =>
         .where((c) => c.celebrationCode != 'roman/virgin_mary_memory')
         .toList();
 
+bool _isInEasterOctave(List<CelebrationContext> today) =>
+    today.any((c) => c.liturgicalTime == 'paschaloctave');
+
 /// The highest rank (lowest value) among [celebrations].
 int _highestPrecedence(List<CelebrationContext> celebrations) =>
     celebrations.isEmpty
@@ -91,9 +94,10 @@ List<CelebrationContext> _firstVespersCandidates(
   // Christmas Sunday (prec. 6), not a privileged Sunday of Advent, Lent or
   // Easter (prec. 2).
   //
-  // Exception: during the Easter Octave (Easter Sunday through Easter Saturday),
-  // no First Vespers of the next day are celebrated — all octave days are equal.
-  if (today.any((c) => c.liturgicalTime == 'paschaloctave')) return [];
+  // Exception: during the Easter Octave no First Vespers of the next day are
+  // celebrated — all octave days are equal — until its Saturday, whose
+  // evening belongs to the 2nd Sunday of Easter.
+  if (_isInEasterOctave(today) && date.weekday != DateTime.saturday) return [];
   final tomorrowDate = date.shift(1);
   final highestTodayPrecedence = _highestPrecedence(_vespersEligible(today));
 
@@ -203,11 +207,15 @@ Future<Map<String, CelebrationContext>> vespersDetection(
 
   // Does tomorrow's winning First Vespers candidate belong to the
   // tie-breaking set above? If so, a Sunday's Second Vespers today must
-  // give way even at equal precedence (see comment above the set).
-  final bool tomorrowWinsTies = date.isSunday &&
-      firstVespersCandidates.any((c) =>
-          sundayTieBreakingFirstVespersCodes.contains(c.celebrationCode) &&
-          _precedenceOf(c) == highestTomorrowPrecedence);
+  // give way even at equal precedence (see comment above the set). So must
+  // the Saturday of the Easter Octave, which has no Second Vespers, before
+  // the 2nd Sunday of Easter (both precedence 2).
+  final bool tomorrowWinsTies = (date.weekday == DateTime.saturday &&
+          _isInEasterOctave(todayCelebrations)) ||
+      (date.isSunday &&
+          firstVespersCandidates.any((c) =>
+              sundayTieBreakingFirstVespersCodes.contains(c.celebrationCode) &&
+              _precedenceOf(c) == highestTomorrowPrecedence));
 
   // Two solemnity-level celebrations (precedence <= 4) competing for the
   // same evening are a doubtful case: practice isn't uniform (AELF kept

@@ -264,37 +264,27 @@ vespers:
       – sois la résurrection des morts.
 
 mass:
-- massType: DAY_MASS
+- massType: EVENING_MASS
+  note: On dit cette messe la veille au soir, soit avant, soit après les premières Vêpres de l’Ascension.
   entranceAntiphon:
-  - biblicalReference: Ac 1,11
+  - biblicalReference: cf. Ps 67,33-35
     content: |-
-      Hommes de Galilée, pourquoi restez-vous là à regarder vers le ciel ?
-      >Il viendra de la même manière,
-      >celui que vous avez vu s’en aller vers le ciel, alléluia.
-
+      Royaumes de la terre, chantez pour Dieu,
+      >jouez pour le Seigneur ;
+      il monte au plus haut des cieux ;
+      >dans la nuée, sa splendeur et sa puissance, alléluia.
   collect:
   - |-
-    Dieu tout-puissant, +
-    >fais-nous exulter d’une joie sainte
-    et nous réjouir dans une fervente action de grâce,
-    >car l’ascension de ton Fils, le Christ, 
-    >nous rapproche déjà de toi ; *
-    nous, les membres du corps dont il est la tête,
-    >appelés à vivre en espérance /
-    >dans la gloire où il nous a précédés.
-    Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, /
-    >Dieu, pour les siècles des siècles.
-  - |-
-    Nous t’en prions, Dieu tout-puissant : *
-    puisque nous croyons que ton Fils unique, notre Rédempteur,
-    >est aujourd’hui monté au ciel, /
-    accorde-nous de vivre en esprit
-    >dans la demeure des cieux.
-    Par Jésus Christ, ton Fils, notre Seigneur, +
-    >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+    Aujourd’hui, Seigneur Dieu, +
+    >ton Fils monte au ciel en présence des Apôtres ; *
+    nous t’en prions : puisque, selon sa promesse,
+    >il est toujours avec nous sur la terre, /
+    >accorde-nous de vivre avec lui dans le ciel.
+    Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, /
     >Dieu, pour les siècles des siècles.
 
-  readingParts:
+  # Same readings as the Mass of the day, which refers to this block
+  readingParts: &ascension_readings
   - partType: READING_1
     partContents:
     - biblicalRef: Ac 1, 1-11
@@ -621,6 +611,66 @@ mass:
         >puis ils retournèrent à Jérusalem, en grande joie.
         Et ils étaient sans cesse dans le Temple
         >à bénir Dieu.
+  offeringPrayer:
+  - |-
+    Seigneur Dieu, +
+    >ton Fils unique, notre souverain Prêtre,
+    >est vivant à jamais et siège à ta droite,
+    >pour intercéder en notre faveur : *
+    accorde-nous d’avancer avec assurance vers le trône de la grâce /
+    >pour obtenir ta miséricorde.
+    Par le Christ, notre Seigneur.
+
+  prefaceList:
+  - ascension_of_the_lord_1
+  - ascension_of_the_lord_2
+  eucharisticPrayerCommunicantes: ascension_of_the_lord
+  communionAntiphon:
+  - biblicalReference: cf. He 10,12
+    content: |-
+      Jésus Christ, après avoir offert pour les péchés
+      >un unique sacrifice,
+      siège pour toujours à la droite de Dieu, alléluia.
+  prayerAfterCommunion:
+  - |-
+    Que les dons reçus à ton autel, Seigneur,
+    >embrasent nos cœurs du désir du ciel, notre patrie, *
+    afin qu’en marchant sur les traces du Sauveur, /
+    >nous cherchions à parvenir
+    >là où il est entré pour nous en précurseur.
+    Lui qui vit et règne pour les siècles des siècles.
+
+- massType: DAY_MASS
+  entranceAntiphon:
+  - biblicalReference: Ac 1,11
+    content: |-
+      Hommes de Galilée, pourquoi restez-vous là à regarder vers le ciel ?
+      >Il viendra de la même manière,
+      >celui que vous avez vu s’en aller vers le ciel, alléluia.
+
+  collect:
+  - |-
+    Dieu tout-puissant, +
+    >fais-nous exulter d’une joie sainte
+    et nous réjouir dans une fervente action de grâce,
+    >car l’ascension de ton Fils, le Christ, 
+    >nous rapproche déjà de toi ; *
+    nous, les membres du corps dont il est la tête,
+    >appelés à vivre en espérance /
+    >dans la gloire où il nous a précédés.
+    Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+    >Dieu, pour les siècles des siècles.
+  - |-
+    Nous t’en prions, Dieu tout-puissant : *
+    puisque nous croyons que ton Fils unique, notre Rédempteur,
+    >est aujourd’hui monté au ciel, /
+    accorde-nous de vivre en esprit
+    >dans la demeure des cieux.
+    Par Jésus Christ, ton Fils, notre Seigneur, +
+    >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
+    >Dieu, pour les siècles des siècles.
+
+  readingParts: *ascension_readings
   offeringPrayer:
   - |-
     Seigneur, en ce jour où nous fêtons

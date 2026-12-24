@@ -251,7 +251,10 @@ Future<Map<String, CelebrationContext>> vespersDetection(
               celebrationType: 'vespers2', // II Vespers
               isCelebrable: isCelebrable,
               officeDescription: showSecondVespersLabel
-                  ? '${c.celebrationGlobalName}  (${celebrationTypeLabels['secondVespers']})'
+                  ? numberedVespersTitle(
+                      c.celebrationGlobalName ?? c.celebrationTitle ?? '',
+                      first: false,
+                      celebrationTitle: c.celebrationTitle)
                   : c.celebrationGlobalName,
             ));
   }
@@ -283,8 +286,10 @@ Future<Map<String, CelebrationContext>> vespersDetection(
       celebrationType: 'vespers1', // I Vespers
       date: tomorrow, // First Vespers belong to tomorrow's celebration
       isCelebrable: isCelebrable,
-      officeDescription:
-          '${c.celebrationGlobalName} (${celebrationTypeLabels['firstVespers']})',
+      officeDescription: numberedVespersTitle(
+          c.celebrationGlobalName ?? c.celebrationTitle ?? '',
+          first: true,
+          celebrationTitle: c.celebrationTitle),
     );
   }
 
@@ -373,8 +378,10 @@ Future<Map<String, CelebrationContext>> vespersEveCandidates(
               celebrationType: 'vespers1',
               date: date.shift(1),
               isCelebrable: false,
-              officeDescription:
-                  '${c.celebrationGlobalName} (${celebrationTypeLabels['firstVespers']})',
+              officeDescription: numberedVespersTitle(
+                  c.celebrationGlobalName ?? c.celebrationTitle ?? '',
+                  first: true,
+                  celebrationTitle: c.celebrationTitle),
             ));
   }
   return candidates;

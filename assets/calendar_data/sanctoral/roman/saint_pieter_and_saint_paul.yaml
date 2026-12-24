@@ -294,6 +294,25 @@ mass:
         Et les gens étaient frappés de stupeur et désorientés
         devant ce qui lui était arrivé.
         
+  - partType: PSALM
+    partContents:
+    - biblicalRef: Ps 18A (19), 2-3, 4-5ab
+      refAbbr: cf. 18, 5a
+      chorus:
+      - chorusRef: cf. 18, 5a
+        content: Par toute la terre s’en va leur message.
+      content: |-
+        Les cieux proclament la gloire de Dieu,
+        le firmament raconte l’ouvrage de ses mains.
+        Le jour au jour en livre le récit
+        et la nuit à la nuit en donne connaissance.
+
+        Pas de paroles dans ce récit,
+        pas de voix qui s’entende ;
+        mais sur toute la terre en paraît le message
+        et la nouvelle, aux limites du monde.
+  - partType: READING_2
+    partContents:
     - biblicalRef: Ga 1, 11-20
       headline: « Dieu m’avait mis à part dès le sein de ma mère »
       content: |-
@@ -331,23 +350,6 @@ mass:
         - je le déclare devant Dieu -
         Je ne mens pas.
         
-  - partType: PSALM
-    partContents:
-    - biblicalRef: Ps 18A (19), 2-3, 4-5ab
-      refAbbr: cf. 18, 5a
-      chorus:
-      - chorusRef: cf. 18, 5a
-        content: Par toute la terre s’en va leur message.
-      content: |-
-        Les cieux proclament la gloire de Dieu,
-        le firmament raconte l’ouvrage de ses mains.
-        Le jour au jour en livre le récit
-        et la nuit à la nuit en donne connaissance.
-
-        Pas de paroles dans ce récit,
-        pas de voix qui s’entende ;
-        mais sur toute la terre en paraît le message
-        et la nouvelle, aux limites du monde.
   - partType: GOSPEL
     partContents:
     - biblicalRef: Jn 21, 15-19
@@ -437,7 +439,7 @@ mass:
     >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
     >Dieu, pour les siècles des siècles.
   readingParts:
-  - partType: READING_2
+  - partType: READING_1
     partContents:
     - biblicalRef: Ac 12, 1-11
       headline: « Vraiment, je me rends compte maintenant que le Seigneur m’a arraché aux mains d’Hérode »
@@ -487,32 +489,6 @@ mass:
         >et qu’il m’a arraché aux mains d’Hérode
         >et à tout ce qu’attendait le peuple juif. »
         
-    - biblicalRef: 2Tm 4, 6-8.17-18
-      headline: « Je n’ai plus qu’à recevoir la couronne de la justice »
-      content: |-
-        Bien-aimé,
-        je suis déjà offert en sacrifice,
-        le moment de mon départ est venu.
-        J’ai mené le bon combat,
-        j’ai achevé ma course,
-        j’ai gardé la foi.
-        Je n’ai plus qu’à recevoir la couronne de la justice :
-        le Seigneur, le juste juge, me la remettra en ce jour-là,
-        et non seulement à moi,
-        mais aussi à tous ceux qui auront désiré avec amour
-        sa Manifestation glorieuse.
-        Tous m’ont abandonné.
-        Le Seigneur, lui, m’a assisté.
-        Il m’a rempli de force
-        pour que, par moi,
-        la proclamation de l’Évangile s’accomplisse jusqu’au bout
-        et que toutes les nations l’entendent.
-        J’ai été arraché à la gueule du lion ;
-        le Seigneur m’arrachera encore
-        à tout ce qu’on fait pour me nuire.
-        Il me sauvera et me fera entrer dans son Royaume céleste.
-        À lui la gloire pour les siècles des siècles. Amen.
-        
   - partType: PSALM
     partContents:
     - biblicalRef: Ps 33 (34), 2-3, 4-5, 6-7, 8-9
@@ -542,6 +518,34 @@ mass:
         pour libérer ceux qui le craignent.
         Goûtez et voyez : le Seigneur est bon !
         Heureux qui trouve en lui son refuge !
+  - partType: READING_2
+    partContents:
+    - biblicalRef: 2Tm 4, 6-8.17-18
+      headline: « Je n’ai plus qu’à recevoir la couronne de la justice »
+      content: |-
+        Bien-aimé,
+        je suis déjà offert en sacrifice,
+        le moment de mon départ est venu.
+        J’ai mené le bon combat,
+        j’ai achevé ma course,
+        j’ai gardé la foi.
+        Je n’ai plus qu’à recevoir la couronne de la justice :
+        le Seigneur, le juste juge, me la remettra en ce jour-là,
+        et non seulement à moi,
+        mais aussi à tous ceux qui auront désiré avec amour
+        sa Manifestation glorieuse.
+        Tous m’ont abandonné.
+        Le Seigneur, lui, m’a assisté.
+        Il m’a rempli de force
+        pour que, par moi,
+        la proclamation de l’Évangile s’accomplisse jusqu’au bout
+        et que toutes les nations l’entendent.
+        J’ai été arraché à la gueule du lion ;
+        le Seigneur m’arrachera encore
+        à tout ce qu’on fait pour me nuire.
+        Il me sauvera et me fera entrer dans son Royaume céleste.
+        À lui la gloire pour les siècles des siècles. Amen.
+        
   - partType: GOSPEL
     partContents:
     - biblicalRef: Mt 16, 13-19

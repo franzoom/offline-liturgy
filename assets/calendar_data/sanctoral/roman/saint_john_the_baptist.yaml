@@ -287,33 +287,6 @@ mass:
         >pour détruire et démolir,
         >pour bâtir et planter. »
         
-    - biblicalRef: 1P 1, 8-12
-      headline: « Sur le salut, les prophètes ont fait porter leurs interrogations et leurs recherches »
-      content: |-
-        Bien-aimés,
-        vous aimez Jésus Christ sans l’avoir vu ;
-        en lui, sans le voir encore, vous mettez votre foi,
-        vous exultez d’une joie inexprimable et remplie de gloire,
-        car vous allez obtenir le salut des âmes
-        qui est l’aboutissement de votre foi.
-        Sur le salut,
-        les prophètes ont fait porter
-        leurs interrogations et leurs recherches,
-        eux qui ont prophétisé
-        pour annoncer la grâce qui vous est destinée.
-        Ils cherchaient quel temps et quelles circonstances
-        voulait indiquer l’Esprit du Christ, présent en eux,
-        quand il attestait par avance les souffrances du Christ
-        et la gloire qui s’ensuivrait.
-        Il leur fut révélé
-        que ce n’était pas pour eux-mêmes,
-        mais pour vous,
-        qu’ils étaient au service de ce message,
-        annoncé maintenant par ceux qui vous ont évangélisés
-        dans l’Esprit Saint envoyé du ciel ;
-        même des anges désirent se pencher
-        pour scruter ce message.
-        
   - partType: PSALM
     partContents:
     - biblicalRef: Ps 70 (71), 1-2, 3-4a, 5-6ab, 15ab.17
@@ -343,6 +316,35 @@ mass:
         tes actes de justice et de salut.
         Mon Dieu, tu m’as instruit dès ma jeunesse,
         jusqu’à présent, j’ai proclamé tes merveilles.
+  - partType: READING_2
+    partContents:
+    - biblicalRef: 1P 1, 8-12
+      headline: « Sur le salut, les prophètes ont fait porter leurs interrogations et leurs recherches »
+      content: |-
+        Bien-aimés,
+        vous aimez Jésus Christ sans l’avoir vu ;
+        en lui, sans le voir encore, vous mettez votre foi,
+        vous exultez d’une joie inexprimable et remplie de gloire,
+        car vous allez obtenir le salut des âmes
+        qui est l’aboutissement de votre foi.
+        Sur le salut,
+        les prophètes ont fait porter
+        leurs interrogations et leurs recherches,
+        eux qui ont prophétisé
+        pour annoncer la grâce qui vous est destinée.
+        Ils cherchaient quel temps et quelles circonstances
+        voulait indiquer l’Esprit du Christ, présent en eux,
+        quand il attestait par avance les souffrances du Christ
+        et la gloire qui s’ensuivrait.
+        Il leur fut révélé
+        que ce n’était pas pour eux-mêmes,
+        mais pour vous,
+        qu’ils étaient au service de ce message,
+        annoncé maintenant par ceux qui vous ont évangélisés
+        dans l’Esprit Saint envoyé du ciel ;
+        même des anges désirent se pencher
+        pour scruter ce message.
+        
   - partType: GOSPEL
     partContents:
     - biblicalRef: Lc 1, 5-17
@@ -438,7 +440,7 @@ mass:
     >qui vit et règne avec toi dans l’unité du Saint-Esprit, /
     >Dieu, pour les siècles des siècles.
   readingParts:
-  - partType: READING_2
+  - partType: READING_1
     partContents:
     - biblicalRef: Is 49, 1-6
       headline: « Je fais de toi la lumière des nations »
@@ -477,6 +479,32 @@ mass:
         >pour que mon salut parvienne
         >jusqu’aux extrémités de la terre. »
         
+  - partType: PSALM
+    partContents:
+    - biblicalRef: Ps 138 (139), 1-2.3b, 13-14ab, 14cd-15ab
+      refAbbr: cf. 138, 14
+      chorus:
+      - chorusRef: cf. 138, 14
+        content: |-
+          Je te rends grâce, ô mon Dieu,
+          pour tant de merveilles.
+      content: |-
+        Tu me scrutes, Seigneur, et tu sais !
+        Tu sais quand je m’assois, quand je me lève ;
+        de très loin, tu pénètres mes pensées,
+        tous mes chemins te sont familiers.
+
+        C’est toi qui as créé mes reins,
+        qui m’as tissé dans le sein de ma mère.
+        Je reconnais devant toi le prodige,
+        l’être étonnant que je suis.
+
+        Étonnantes sont tes œuvres,
+        toute mon âme le sait.
+        Mes os n’étaient pas cachés pour toi
+        quand j’étais façonné dans le secret.
+  - partType: READING_2
+    partContents:
     - biblicalRef: Ac 13, 22-26
       headline: « Jean le Baptiste a préparé l’avènement de Jésus »
       content: |-
@@ -505,30 +533,6 @@ mass:
         >et ceux parmi vous qui craignent Dieu,
         >c’est à nous que la parole du salut a été envoyée. »
         
-  - partType: PSALM
-    partContents:
-    - biblicalRef: Ps 138 (139), 1-2.3b, 13-14ab, 14cd-15ab
-      refAbbr: cf. 138, 14
-      chorus:
-      - chorusRef: cf. 138, 14
-        content: |-
-          Je te rends grâce, ô mon Dieu,
-          pour tant de merveilles.
-      content: |-
-        Tu me scrutes, Seigneur, et tu sais !
-        Tu sais quand je m’assois, quand je me lève ;
-        de très loin, tu pénètres mes pensées,
-        tous mes chemins te sont familiers.
-
-        C’est toi qui as créé mes reins,
-        qui m’as tissé dans le sein de ma mère.
-        Je reconnais devant toi le prodige,
-        l’être étonnant que je suis.
-
-        Étonnantes sont tes œuvres,
-        toute mon âme le sait.
-        Mes os n’étaient pas cachés pour toi
-        quand j’étais façonné dans le secret.
   - partType: GOSPEL
     partContents:
     - biblicalRef: Lc 1, 57-66.80

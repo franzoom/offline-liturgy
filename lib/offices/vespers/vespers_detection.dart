@@ -252,7 +252,7 @@ Future<Map<String, CelebrationContext>> vespersDetection(
               isCelebrable: isCelebrable,
               officeDescription: showSecondVespersLabel
                   ? numberedVespersTitle(
-                      c.celebrationGlobalName ?? c.celebrationCode,
+                      c.celebrationGlobalName ?? c.celebrationTitle ?? '',
                       first: false,
                       celebrationTitle: c.celebrationTitle)
                   : c.celebrationGlobalName,
@@ -287,7 +287,7 @@ Future<Map<String, CelebrationContext>> vespersDetection(
       date: tomorrow, // First Vespers belong to tomorrow's celebration
       isCelebrable: isCelebrable,
       officeDescription: numberedVespersTitle(
-          c.celebrationGlobalName ?? c.celebrationCode,
+          c.celebrationGlobalName ?? c.celebrationTitle ?? '',
           first: true,
           celebrationTitle: c.celebrationTitle),
     );
@@ -379,7 +379,7 @@ Future<Map<String, CelebrationContext>> vespersEveCandidates(
               date: date.shift(1),
               isCelebrable: false,
               officeDescription: numberedVespersTitle(
-                  c.celebrationGlobalName ?? c.celebrationCode,
+                  c.celebrationGlobalName ?? c.celebrationTitle ?? '',
                   first: true,
                   celebrationTitle: c.celebrationTitle),
             ));

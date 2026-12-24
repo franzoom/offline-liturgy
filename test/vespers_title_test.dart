@@ -46,7 +46,17 @@ void main() {
     expect(
         numberedVespersTitle('Bienheureux Pierre Claverie et ses compagnons',
             first: true),
-        'Premières vêpres — Bienheureux Pierre Claverie et ses compagnons');
+        'Premières vêpres des bienheureux Pierre Claverie et ses compagnons');
+    expect(
+        numberedVespersTitle(
+            'Bienheureux Claude, Eustache, Louis-Joseph et Pierre-Nicolas, martyrs',
+            first: false,
+            celebrationTitle:
+                'Bienheureux Claude, Eustache, Louis-Joseph et Pierre-Nicolas'),
+        'Secondes vêpres des bienheureux Claude, Eustache, Louis-Joseph et Pierre-Nicolas, martyrs');
+    expect(numberedVespersTitle('Bienheureux Nom, titre inconnu', first: true),
+        'Premières vêpres — Bienheureux Nom, titre inconnu');
+    expect(numberedVespersTitle('', first: true), 'Premières vêpres');
     expect(numberedVespersTitle('Titre inconnu (propre local)', first: false),
         'Secondes vêpres — Titre inconnu (propre local)');
   });

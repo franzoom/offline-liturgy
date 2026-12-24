@@ -12,6 +12,7 @@ String numberedVespersTitle(String name,
     {required bool first, String? celebrationTitle}) {
   final office =
       celebrationTypeLabels[first ? 'firstVespers' : 'secondVespers']!;
+  if (name.trim().isEmpty) return office;
   String lowerInitial(String text) =>
       text.isEmpty ? text : text[0].toLowerCase() + text.substring(1);
 
@@ -54,10 +55,17 @@ String numberedVespersTitle(String name,
     }
   }
   if (name.startsWith('Bienheureux ')) {
-    // Masculine singular and plural are spelled alike. A compound title
-    // is not safe to infer from its spelling alone; use the neutral form.
+    // Masculine singular and plural are spelled alike. Only explicit
+    // group names or a plural subtitle justify the plural contraction.
     final title = celebrationTitle ?? name;
-    if (title.startsWith('Bienheureux martyrs ')) {
+    final subtitle = celebrationTitle != null && name.startsWith(title)
+        ? name.substring(title.length)
+        : '';
+    if (title.startsWith('Bienheureux martyrs ') ||
+        RegExp(r' et (?:ses|leurs) compagnons(?:[ ,]|$)').hasMatch(title) ||
+        ((title.contains(' et ') || title.contains(',')) &&
+            RegExp(r'\b(?:martyrs|prêtres|évêques|compagnons)\b')
+                .hasMatch(subtitle))) {
       return '$office des ${lowerInitial(name)}';
     }
     if (title.contains(' et ') || title.contains(',')) return '$office — $name';

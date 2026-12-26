@@ -25,6 +25,17 @@ Calendar localCalendarFill(
   return calendar;
 }
 
+/// Whether this location follows the national French calendar as its base.
+bool usesFrenchCalendar(String locationId, Map<String, Location> locations) {
+  final seen = <String>{};
+  String? id = locationId;
+  while (id != null && seen.add(id)) {
+    if (id == 'france') return true;
+    id = locations[id]?.parent;
+  }
+  return false;
+}
+
 /// Returns the ancestor chain for [locationId], root first.
 List<Location> _ancestorChain(
     String locationId, Map<String, Location> locationData) {

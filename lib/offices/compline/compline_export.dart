@@ -1,4 +1,5 @@
 import '../../classes/compline_class.dart';
+import '../../tools/french_aelf_hymns.dart';
 import '../../tools/data_loader.dart';
 import '../../tools/resolve_office_content.dart';
 import '../../tools/paschal_antiphon.dart';
@@ -40,6 +41,10 @@ Future<Compline> complineExport(ComplineDefinition choice) async {
   applyPaschalToPsalmody(compline.psalmody, choice.liturgicalTime);
   compline.evangelicAntiphon = applyPaschalToAntiphonMap(
       compline.evangelicAntiphon, choice.liturgicalTime);
+
+  compline.hymns = await preferFrenchAelfHymn(
+      compline.hymns, choice.context, 'complies',
+      onEve: choice.isEveCompline, qualifier: choice.dayOfCompline);
 
   return compline;
 }

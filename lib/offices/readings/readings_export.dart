@@ -5,6 +5,7 @@ import '../../classes/office_elements_class.dart';
 import '../../assets/libraries/hymns_library.dart';
 import './ferial_readings_resolution.dart';
 import './readings_extract.dart';
+import '../../tools/french_aelf_hymns.dart';
 import '../../tools/hierarchical_common_loader.dart';
 import '../compose_office.dart';
 import '../../tools/resolve_office_content.dart';
@@ -83,6 +84,9 @@ Future<Readings> readingsExport(CelebrationContext context) async {
 
   // Apply paschal alléluia to psalm antiphons
   applyPaschalToPsalmody(readingsOffice.psalmody, lt);
+
+  readingsOffice.hymn =
+      await preferFrenchAelfHymn(readingsOffice.hymn, context, 'lectures');
 
   return readingsOffice;
 }

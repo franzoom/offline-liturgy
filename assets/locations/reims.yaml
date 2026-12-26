@@ -1,6 +1,7 @@
 language: french
 geography: diocese
 parent: france
+incomplete: true # oraisons propres non publiées, voir docs/propre-reims.md
 frenchName: archidiocèse de Reims
 frenchLocative: dans l’archidiocèse de Reims
 
@@ -25,6 +26,14 @@ feasts:
     month: 10
     day: 19
     precedence: 8
+  all_saints_of_the_diocese:
+    month: 11
+    day: 8
+    precedence: 8
+  nicasius_of_reims_bishop_and_companions_martyrs:
+    month: 12
+    day: 14
+    precedence: 11
 
 move:
   # Moved from 01/10 to 03/10 to avoid conflict with a proper feast

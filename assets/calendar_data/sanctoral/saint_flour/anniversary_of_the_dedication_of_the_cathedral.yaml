@@ -1,0 +1,131 @@
+celebration:
+  title: Dédicace de la cathédrale de Saint-Flour
+  subtitle: fête dans le diocèse (solennité à la cathédrale)
+  description: L’église du prieuré bénédictin, construite sur le mont Indiciac en l’honneur de saint Pierre et de saint Flour, fut consacrée le 7 décembre 1095 par le pape Urbain II. Elle devint la cathédrale du nouveau diocèse de Saint-Flour érigé en 1317. L’édifice profondément dégradé fut reconstruit au XVe siècle et consacré le 7 décembre 1466, à la date anniversaire de la consécration de l’église primitive. Dans le diocèse, la cathédrale est l’église-mère. Elle est le siège de l’évêque, source du sacerdoce.
+  commons:
+  - dedicace_outside
+  - dedicace_inside
+  color: white
+mass:
+- massType: DAY_MASS
+  prefaceList:
+  - dedicace_1
+  - dedicace_2
+  readingParts:
+  - partType: READING_1
+    partContents:
+    - biblicalRef: Is 56, 1.6-7
+      headline: Ma maison s’appellera maison de prière pour tous les peuples
+      content: |-
+        Ainsi parle le Seigneur :
+        Observez le droit,
+        >pratiquez la justice,
+        car mon salut approche, il vient,
+        >et ma justice va se révéler.
+        Les étrangers qui se sont attachés au Seigneur
+        >pour l’honorer, pour aimer son nom,
+        >pour devenir ses serviteurs,
+        tous ceux qui observent le sabbat sans le profaner
+        >et tiennent ferme à mon alliance,
+        je les conduirai à ma montagne sainte,
+        >je les comblerai de joie dans ma maison de prière,
+        leurs holocaustes et leurs sacrifices
+        >seront agréés sur mon autel,
+        car ma maison s’appellera
+        >« Maison de prière pour tous les peuples ».
+  - partType: PSALM
+    partContents:
+    - biblicalRef: Ps 121 (122), 1-2.3-4ab.4cd-5.6-7.8-9
+      chorus:
+      - content: |-
+          Nous irons dans la joie
+          vers la maison du Seigneur.
+        chorusRef: cf. Ps 121, 1
+      content: |-
+        Quelle joie quand on m’a dit :
+        « Nous irons à la maison du Seigneur ! »
+        Maintenant notre marche prend fin
+        devant tes portes, Jérusalem !
+
+        Jérusalem, te voici dans tes murs :
+        ville où tout ensemble ne fait qu’un !
+        C’est là que montent les tribus,
+        les tribus du Seigneur,
+
+        là qu’Israël doit rendre grâce
+        au nom du Seigneur.
+        C’est là le siège du droit,
+        le siège de la maison de David.
+
+        Appelez le bonheur sur Jérusalem :
+        « Paix à ceux qui t’aiment !
+        Que la paix règne dans tes murs,
+        le bonheur dans tes palais ! »
+
+        À cause de mes frères et de mes proches,
+        je dirai : « Paix sur toi ! »
+        À cause de la maison du Seigneur notre Dieu,
+        je désire ton bien.
+  - partType: READING_2
+    partContents:
+    - biblicalRef: Ap 21, 1-5a
+      headline: L’Église, Jérusalem nouvelle
+      content: |-
+        Moi, Jean,
+        j’ai vu un ciel nouveau et une terre nouvelle,
+        >car le premier ciel et la première terre s’en étaient allés
+        >et, de mer, il n’y en a plus.
+        Et la Ville sainte, la Jérusalem nouvelle,
+        je l’ai vue qui descendait du ciel, d’auprès de Dieu,
+        >prête pour les noces, comme une épouse parée pour son mari.
+        Et j’entendis une voix forte qui venait du Trône.
+        Elle disait :
+        >« Voici la demeure de Dieu avec les hommes ;
+        >il demeurera avec eux,
+        >et ils seront ses peuples,
+        >et lui-même, Dieu avec eux, sera leur Dieu.
+        Il essuiera toute larme de leurs yeux,
+        >et la mort ne sera plus,
+        >et il n’y aura plus ni deuil, ni cri, ni douleur :
+        >ce qui était en premier s’en est allé. »
+        Alors celui qui siégeait sur le Trône déclara :
+        >« Voici que je fais toutes choses nouvelles. »
+    outsideSolemnity: firstReadingChoice
+  - partType: GOSPEL
+    partContents:
+    - biblicalRef: Mt 16, 13-19
+      headline: Sur cette pierre, je bâtirai mon Église
+      acclamationAntiphon: |-
+        Cf. Mt 16, 18
+        Sur la foi de Pierre,
+        le Seigneur a bâti son Église,
+        et les puissances du mal
+        n’auront sur elle aucun pouvoir..
+      content: |-
+        En ce temps-là,
+        Jésus, arrivé dans la région de Césarée-de-Philippe,
+        demandait à ses disciples :
+        >« Au dire des gens,
+        >qui est le Fils de l’homme ? »
+        Ils répondirent :
+        >« Pour les uns, Jean le Baptiste ;
+        >pour d’autres, Élie ;
+        >pour d’autres encore, Jérémie ou l’un des prophètes. »
+        Jésus leur demanda :
+        >« Et vous, que dites-vous ? Pour vous, qui suis-je ? »
+        Alors Simon-Pierre prit la parole et dit :
+        >« Tu es le Christ,
+        >le Fils du Dieu vivant ! »
+        Prenant la parole à son tour, Jésus lui dit :
+        >« Heureux es-tu, Simon fils de Yonas :
+        >ce n’est pas la chair et le sang qui t’ont révélé cela,
+        >mais mon Père qui est aux cieux.
+        >Et moi, je te le déclare :
+        >Tu es Pierre,
+        >et sur cette pierre je bâtirai mon Église ;
+        >et la puissance de la Mort ne l’emportera pas sur elle.
+        >Je te donnerai les clés du royaume des Cieux :
+        >tout ce que tu auras lié sur la terre
+        >sera lié dans les cieux,
+        >et tout ce que tu auras délié sur la terre
+        >sera délié dans les cieux. »

@@ -1,0 +1,139 @@
+celebration:
+  title: Sainte Fleur
+  subtitle: vierge
+  description: Née à Maurs, Fleur (ou Flore) entra dans l’ordre des moniales de Saint-Jean de Jérusalem. Elle mena, au monastère de Beaulieu, une vie très mortifiée, et le Seigneur la favorisa de grâces mystiques insignes. Elle mourut en 1347. Ses reliques sont vénérées dans l’église d’Issendolus.
+  commons:
+  - virgins
+  - saints-female_caritative
+  color: white
+oration:
+- 'Dieu tout-puissant, tu as répandu ta grâce comme une rosée dans le cœur de sainte Fleur, pour que s’y épanouissent la chasteté et la charité : tandis que nous célébrons ses mérites, fais-nous imiter les exemples de sa vie. {conclusion:christ}'
+readings:
+  patristicReading:
+  - title: Extrait des Homélies de saint Jean Chrysostome, evêque
+    subtitle: L’indigence du pauvre est la seule recommandation
+    content: |-
+      Le pauvre n’a qu’une seule recommandation : son indigence, sa détresse. Ne lui demande rien de plus.
+
+      Même s’il était le plus pervers de tous les hommes, s’il manque de ce qui est nécessaire à la vie, nous devons apaiser sa faim. Voilà ce que le Christ nous ordonne de faire quand il dit : Soyez vraiment les fils de votre Père qui est dans les cieux; car il fait lever son soleil sur les méchants et sur les bons, et tomber la pluie sur les justes et sur les injustes (Mt 5, 45). Celui qui exerce la miséricorde est le port du salut pour tous ceux qui sont dans le besoin; le port s’ouvre à toutes les victimes du naufrage et les sauve toutes. Il reçoit tous ceux que le danger menace, les méchants comme les bons. Toi aussi, quand tu vois sur terre un naufragé de la misère, ne lui fais pas subir un jugement, ni une enquête sur les actes de sa vie, mais trouve un remède à ses malheurs.
+
+      Pourquoi te susciter des embarras ? Dieu t’a déchargé de toute inquiétude et de toute curiosité à cet égard. Que de paroles il faudrait dire, que de difficultés surgiraient, si Dieu nous prescrivait d’examiner avec soin la vie et la conduite de chaque pauvre avant de partager avec lui ? Oui, nous sommes libérés de ce souci : Pourquoi donc te donner des inquiétudes superflues ? Autre est le juge, autre celui qui exerce la charité; celle-ci ne mérite son nom que parce qu’elle s’adresse aussi à ceux qui n’en sont pas dignes. C’est ce à quoi nous exhorte saint Paul, quand il dit : Ne vous lassez jamais de faire le bien à tous, mais principalement aux serviteurs de la foi (Gal 6, 9.10). Si nous recherchons avec curiosité les indignes pour les écarter, même ceux qui sont dignes seront pour nous difficiles à rencontrer; si, au contraire, nous partageons même avec les indignes, nous ne risquons pas de laisser échapper ceux qui sont dignes, ceux dont la bonté compense la méchanceté de tous les autres.
+    responsory: |-
+      R/ J’avais faim et vous m’avez donné à manger ;
+      j’avais soif et vous m’avez donné à boire;
+      j’étais un étranger, et vous m’avez accueilli ;
+      j’étais nu, et vous m’avez habillé;
+      j’étais malade, et vous m’avez visité.
+      * Amen, je vous le dis,
+      chaque fois que vous l’avez fait
+      à l’un de ces petits qui sont mes frères,
+      c’est à moi que vous l’avez fait.
+      V/ Quand ils étaient malades, je m’épuisais à jeûner,
+      vêtu d’un habit de pénitence,
+      et sans fin je reprenais ma prière. * Amen.
+mass:
+- massType: DAY_MASS
+  collect:
+  - |-
+    Dieu tout-puissant, tu as répandu ta grâce
+    comme une rosée dans le cœur de sainte Fleur,
+    pour que s’y épanouissent la chasteté et la charité :
+    tandis que nous célébrons ses mérites,
+    fais-nous imiter les exemples de sa vie.
+    Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+  readingParts:
+  - partType: READING_1
+    partContents:
+    - biblicalRef: 1 Jn 4, 7-16
+      headline: Nous devons nous aimer les uns les autres
+      content: |-
+        Bien-aimés,
+        aimons-nous les uns les autres,
+        >puisque l’amour vient de Dieu.
+        Celui qui aime est né de Dieu
+        >et connaît Dieu.
+        Celui qui n’aime pas n’a pas connu Dieu,
+        >car Dieu est amour.
+        Voici comment l’amour de Dieu
+        >s’est manifesté parmi nous :
+        Dieu a envoyé son Fils unique dans le monde
+        >pour que nous vivions par lui.
+        Voici en quoi consiste l’amour :
+        ce n’est pas nous qui avons aimé Dieu,
+        >mais c’est lui qui nous a aimés,
+        et il a envoyé son Fils
+        >en sacrifice de pardon pour nos péchés.
+        Bien-aimés,
+        puisque Dieu nous a tellement aimés,
+        >nous devons, nous aussi, nous aimer les uns les autres.
+        Dieu, personne ne l’a jamais vu.
+        Mais si nous nous aimons les uns les autres,
+        Dieu demeure en nous,
+        >et, en nous, son amour atteint la perfection.
+        Voici comment nous reconnaissons
+        >que nous demeurons en lui
+        >et lui en nous :
+        il nous a donné part à son Esprit.
+        Quant à nous, nous avons vu et nous attestons
+        >que le Père a envoyé son Fils
+        >comme Sauveur du monde.
+        Celui qui proclame que Jésus est le Fils de Dieu,
+        >Dieu demeure en lui,
+        >et lui en Dieu.
+        Et nous, nous avons reconnu l’amour que Dieu a pour nous,
+        >et nous y avons cru.
+        Dieu est amour :
+        qui demeure dans l’amour demeure en Dieu,
+        >et Dieu demeure en lui.
+  - partType: PSALM
+    partContents:
+    - biblicalRef: Ps 44 (45), 11-12.14-15a.15b-16.17
+      chorus:
+      - content: |-
+          Voici l’Époux qui vient,
+          allez à la rencontre du Christ.
+        chorusRef: cf. Mt 25, 6
+      content: |-
+        Écoute, ma fille, regarde et tends l’oreille :
+        oublie ton peuple et la maison de ton père :
+        le roi sera séduit par ta beauté.
+        Il est ton Seigneur : prosterne-toi devant lui.
+
+        Fille de roi, elle est là, dans sa gloire,
+        vêtue d’étoffes d’or ;
+        on la conduit, toute parée, vers le roi.
+        Des jeunes filles, ses compagnes, lui font cortège.
+
+        On les conduit parmi les chants de fête :
+        elles entrent au palais du roi.
+        À la place de tes pères se lèveront tes fils ;
+        sur toute la terre tu feras d’eux des princes.
+  - partType: GOSPEL
+    partContents:
+    - biblicalRef: Mc 8, 31-34
+      headline: Si quelqu’un veut marcher à ma suite, qu’il prenne sa croix
+      acclamationAntiphon: |-
+        Séduits par le fruit de l’arbre,
+        devenus esclaves par le bois,
+        nous sommes rachetés par le Fils de Dieu,
+        délivrés par sa sainte Croix.
+      content: |-
+        Jésus se mit à enseigner à ses disciples
+        >qu’il fallait que le Fils de l’homme souffre beaucoup,
+        >qu’il soit rejeté par les anciens,
+        >les grands prêtres et les scribes,
+        >qu’il soit tué,
+        >et que, trois jours après, il ressuscite.
+        Jésus disait cette parole ouvertement.
+        Pierre, le prenant à part,
+        >se mit à lui faire de vifs reproches.
+        Mais Jésus se retourna
+        >et, voyant ses disciples, il interpella vivement Pierre :
+        >« Passe derrière moi, Satan !
+        >Tes pensées ne sont pas celles de Dieu,
+        >mais celles des hommes. »
+        Appelant la foule avec ses disciples, il leur dit :
+        >« Si quelqu’un veut marcher à ma suite,
+        >qu’il renonce à lui-même,
+        >qu’il prenne sa croix
+        >et qu’il me suive. »

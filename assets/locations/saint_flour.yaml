@@ -3,13 +3,26 @@ geography: diocese
 parent: france
 frenchName: diocèse de Saint-Flour
 frenchLocative: dans le diocèse de Saint-Flour
-
+move:
+  justin_martyr:
+    month: 6
+    day: 2
+    precedence: 10
+  ambrose_of_milan_bishop:
+    month: 12
+    day: 9
+    precedence: 10
+incomplete: true
 feasts:
   odilo_of_cluny_abbot:
     month: 1
     day: 4
     precedence: 11
-  robert_of_molesmes_abbot:
+  till_of_brageac_abbot:
+    month: 1
+    day: 7
+    precedence: 12
+  robert_of_turlande_abbot:
     month: 4
     day: 24
     precedence: 12
@@ -29,6 +42,10 @@ feasts:
     month: 6
     day: 8
     precedence: 12
+  mary_of_haute_auvergne_hermit:
+    month: 6
+    day: 9
+    precedence: 12
   catherine_jarrige_virgin:
     month: 7
     day: 4
@@ -41,9 +58,13 @@ feasts:
     month: 8
     day: 22
     precedence: 11
-  sidonius_apollinaris_and_saint_bonnet_bishops:
+  cesaire_of_arles_bishop:
     month: 8
-    day: 23
+    day: 26
+    precedence: 12
+  francois_louis_meallet_de_fargues_and_companions_martyrs:
+    month: 9
+    day: 2
     precedence: 12
   jean_gabriel_perboyre_priest_and_martyr:
     month: 9
@@ -77,18 +98,11 @@ feasts:
     month: 11
     day: 14
     precedence: 12
+  odo_of_cluny_abbot:
+    month: 11
+    day: 18
+    precedence: 12
   anniversary_of_the_dedication_of_the_cathedral:
     month: 12
     day: 7
     precedence: 8
-move:
-  # Moved from 01/06 to 02/06 to avoid conflict with a proper feast
-  justin_martyr:
-    month: 6
-    day: 2
-    precedence: 10
-  # Moved from 07/12 to 09/12 to avoid conflict with a proper feast
-  ambrose_of_milan_bishop:
-    month: 12
-    day: 9
-    precedence: 10

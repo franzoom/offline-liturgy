@@ -1,0 +1,128 @@
+# Source : Calendrier des fêtes propres au diocèse de Reims (voir docs/propre-reims.md)
+celebration:
+  title: Saint Sixte et saint Sinice
+  subtitle: premiers évêques de Reims
+  description: Sixte et Sinice sont honorés comme les premiers évêques de Reims, au III^e siècle, et les fondateurs de cette Église. Sinice, établi d’abord à Soissons, succéda à Sixte. Les dates et les circonstances de leur mission sont mal connues.
+  commons:
+    - pastors_multiple
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: 1 Th 2, 1-14
+            content: |-
+              Frères,
+              vous le savez bien vous-mêmes,
+              notre venue chez vous n’a pas été inutile.
+              Nous venions de souffrir et d’être outragés à Philippes,
+              comme vous le savez ;
+              nous avons cependant trouvé en notre Dieu
+              pleine assurance
+              pour vous annoncer, au prix de grandes luttes,
+              l’Évangile de Dieu.
+              Et quand nous vous exhortions,
+              ce n’était pas avec des doctrines fausses,
+              ni des motifs impurs, ni par ruse.
+              En effet, pour nous confier l’Évangile,
+              Dieu a éprouvé notre valeur,
+              de sorte que nous parlons,
+              non pas pour plaire aux hommes,
+              mais à Dieu, lui qui met nos cœurs à l’épreuve.
+              Jamais, nous n’avons eu un mot de flatterie, vous le savez,
+              jamais de motifs intéressés, Dieu en est témoin ;
+              jamais nous n’avons recherché la gloire qui vient des hommes,
+              ni auprès de vous ni auprès d’autres personnes.
+              Alors que nous aurions pu nous imposer
+              en qualité d’apôtres du Christ,
+              au contraire, nous avons été pleins de douceur avec vous,
+              comme une mère qui entoure de soins ses nourrissons.
+              Ayant pour vous une telle affection,
+              nous aurions voulu vous donner non seulement l’Évangile de Dieu,
+              mais jusqu’à nos propres vies,
+              car vous nous étiez devenus très chers.
+              Vous vous rappelez, frères, nos peines et nos fatigues :
+              c’est en travaillant nuit et jour,
+              pour n’être à la charge d’aucun d’entre vous,
+              que nous vous avons annoncé l’Évangile de Dieu.
+              Vous êtes témoins,
+              et Dieu aussi,
+              de notre attitude si sainte, si juste et irréprochable
+              envers vous, les croyants.
+              Et vous savez bien que nous avons été pour chacun de vous
+              comme un père avec ses enfants :
+              nous vous avons exhortés et encouragés,
+              nous vous avons suppliés d’avoir une conduite digne de Dieu,
+              lui qui vous appelle à son Royaume et à sa gloire.
+              Et voici pourquoi nous ne cessons de rendre grâce à Dieu :
+              quand vous avez reçu la parole de Dieu
+              que nous vous faisions entendre, vous l’avez accueillie pour ce qu’elle est réellement,
+              non pas une parole d’hommes, mais la parole de Dieu
+              qui est à l’œuvre en vous, les croyants.
+              En effet, frères, vous avez imité les Églises de Dieu
+              qui vivent en Judée dans le Christ Jésus,
+              parce que vous avez souffert de la part de vos compatriotes
+              de la même manière qu’elles ont souffert
+              de la part des Juifs.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 88 (89), 2-3, 4-5, 27-29
+            chorus:
+              - chorusRef: 88, 2a
+                content: |-
+                  Ton amour, Seigneur,
+                  sans fin je le chante !
+            content: |-
+              L’amour du Seigneur, sans fin je le chante ;
+              ta fidélité, je l’annonce d’âge en âge.
+              Je le dis : C’est un amour bâti pour toujours ;
+              ta fidélité est plus stable que les cieux.
+
+              « Avec mon élu, j’ai fait une alliance,
+              j’ai juré à David, mon serviteur :
+              J’établirai ta dynastie pour toujours,
+              je te bâtis un trône pour la suite des âges. »
+
+              « Il me dira : ‘Tu es mon Père,
+              mon Dieu, mon roc et mon salut !’
+              Et moi, j’en ferai mon fils aîné,
+              le plus grand des rois de la terre !
+              Sans fin je lui garderai mon amour,
+              mon alliance avec lui sera fidèle. »
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Mt 10, 26-33
+            headline: |-
+              « Ne craignez pas ceux qui tuent le corps »
+            acclamationAntiphon: |-
+              L’Esprit de vérité
+              rendra témoignage en ma faveur, dit le Seigneur.
+              Et vous aussi, vous allez rendre témoignage.
+            content: |-
+              En ce temps-là,
+              Jésus disait à ses Apôtres :
+              >« Ne craignez pas les hommes ;
+              >rien n’est voilé qui ne sera dévoilé,
+              >rien n’est caché qui ne sera connu.
+              >Ce que je vous dis dans les ténèbres,
+              >dites-le en pleine lumière ;
+              >ce que vous entendez au creux de l’oreille,
+              >proclamez-le sur les toits.
+              >Ne craignez pas ceux qui tuent le corps
+              >sans pouvoir tuer l’âme ;
+              >craignez plutôt celui qui peut faire périr dans la géhenne
+              >l’âme aussi bien que le corps.
+              >Deux moineaux ne sont-ils pas vendus pour un sou ?
+              >Or, pas un seul ne tombe à terre
+              >sans que votre Père le veuille.
+              >Quant à vous, même les cheveux de votre tête sont tous comptés.
+              >Soyez donc sans crainte :
+              >vous valez bien plus qu’une multitude de moineaux.
+              >Quiconque se déclarera pour moi devant les hommes,
+              >moi aussi je me déclarerai pour lui
+              >devant mon Père qui est aux cieux.
+              >Mais celui qui me reniera devant les hommes,
+              >moi aussi je le renierai
+              >devant mon Père qui est aux cieux. »

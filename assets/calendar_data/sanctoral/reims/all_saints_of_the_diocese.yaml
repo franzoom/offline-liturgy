@@ -1,0 +1,119 @@
+# Source : Calendrier des fêtes propres au diocèse de Reims (voir docs/propre-reims.md)
+celebration:
+  title: Tous les saints de l’archidiocèse de Reims
+  description: L’Église de Reims fête en un même jour tous les saints qui ont marqué son histoire.
+  commons:
+    - saints
+  color: white
+
+mass:
+  - massType: DAY_MASS
+    readingParts:
+      - partType: READING_1
+        partContents:
+          - biblicalRef: Is 58, 6-11
+            headline: |-
+              « Partage ton pain avec celui qui a faim »
+            content: |-
+              Ainsi parle le Seigneur :
+              Le jeûne qui me plaît, n’est-ce pas ceci :
+              faire tomber les chaînes injustes,
+              >délier les attaches du joug,
+              rendre la liberté aux opprimés,
+              >briser tous les jougs ?
+              N’est-ce pas partager ton pain avec celui qui a faim,
+              >accueillir chez toi les pauvres sans abri,
+              couvrir celui que tu verras sans vêtement,
+              >ne pas te dérober à ton semblable ?
+              Alors ta lumière jaillira comme l’aurore,
+              >et tes forces reviendront vite.
+              Devant toi marchera ta justice,
+              et la gloire du Seigneur fermera la marche.
+              >Alors, si tu appelles, le Seigneur répondra ;
+              >si tu cries, il dira : « Me voici. »
+              Si tu fais disparaître de chez toi
+              >le joug, le geste accusateur, la parole malfaisante,
+              si tu donnes à celui qui a faim ce que toi, tu désires,
+              >et si tu combles les désirs du malheureux,
+              ta lumière se lèvera dans les ténèbres
+              >et ton obscurité sera lumière de midi.
+              Le Seigneur sera toujours ton guide.
+              >En plein désert, il comblera tes désirs
+              >et te rendra vigueur.
+              Tu seras comme un jardin bien irrigué,
+              >comme une source où les eaux ne manquent jamais.
+      - partType: PSALM
+        partContents:
+          - biblicalRef: Ps 111 (112), 1-2, 3-4, 5-6, 7-8, 9
+            chorus:
+              - content: |-
+                  Heureux l’homme qui adore le Seigneur.
+            content: |-
+              Alléluia ! Heureux qui craint le Seigneur,
+              qui aime entièrement sa volonté !
+              Sa lignée sera puissante sur la terre ;
+              la race des justes est bénie.
+
+              Les richesses affluent dans sa maison :
+              à jamais se maintiendra sa justice.
+              Lumière des cœurs droits, il s’est levé dans les ténèbres,
+              homme de justice, de tendresse et de pitié.
+
+              L’homme de bien a pitié, il partage ;
+              il mène ses affaires avec droiture.
+              Cet homme jamais ne tombera ;
+              toujours on fera mémoire du juste.
+
+              Il ne craint pas l’annonce d’un malheur :
+              le cœur ferme, il s’appuie sur le Seigneur.
+              Son cœur est confiant, il ne craint pas :
+              il verra ce que valaient ses oppresseurs.
+
+              À pleines mains, il donne au pauvre ;
+              à jamais se maintiendra sa justice,
+              sa puissance grandira, et sa gloire !
+      - partType: GOSPEL
+        partContents:
+          - biblicalRef: Jn 15, 1-8
+            headline: |-
+              « Celui qui demeure en moi et en qui je demeure, celui-là porte beaucoup de fruit »
+            acclamationAntiphon: |-
+              Demeurez en moi, comme moi en vous.
+              Celui qui demeure en moi et en qui je demeure,
+              celui-là porte beaucoup de fruit.
+            content: |-
+              En ce temps-là, Jésus disait à ses disciples :
+              >« Moi, je suis la vraie vigne,
+              >et mon Père est le vigneron.
+              Tout sarment qui est en moi,
+              >mais qui ne porte pas de fruit,
+              >mon Père l’enlève ;
+              >tout sarment qui porte du fruit,
+              >il le purifie en le taillant,
+              >pour qu’il en porte davantage.
+              Mais vous, déjà vous voici purifiés
+              >grâce à la parole que je vous ai dite.
+              Demeurez en moi, comme moi en vous.
+              De même que le sarment
+              >ne peut pas porter de fruit par lui-même
+              >s’il ne demeure pas sur la vigne,
+              >de même vous non plus,
+              >si vous ne demeurez pas en moi.
+              Moi, je suis la vigne,
+              >et vous, les sarments.
+              Celui qui demeure en moi
+              >et en qui je demeure,
+              >celui-là porte beaucoup de fruit,
+              >car, en dehors de moi, vous ne pouvez rien faire.
+              Si quelqu’un ne demeure pas en moi,
+              >il est, comme le sarment, jeté dehors,
+              >et il se dessèche.
+              Les sarments secs, on les ramasse,
+              >on les jette au feu, et ils brûlent.
+              Si vous demeurez en moi,
+              >et que mes paroles demeurent en vous,
+              >demandez tout ce que vous voulez,
+              >et cela se réalisera pour vous.
+              Ce qui fait la gloire de mon Père,
+              >c’est que vous portiez beaucoup de fruit
+              >et que vous soyez pour moi des disciples. »

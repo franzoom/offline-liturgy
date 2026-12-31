@@ -1,0 +1,110 @@
+celebration:
+  title: Saint Odon
+  subtitle: abbé
+  description: Saint Odon naquit vers 880 dans le Maine. Tonsuré à l’âge de dix-neuf ans, à la basilique de Saint-Martin de Tours, il étudia à Paris, puis il reçut une prébende de chanoine. Il rencontra alors Bernon qui, devenu premier abbé de Cluny, le fit ordonner prêtre par l’évêque de Limoges, et auquel il succéda. Odon visita les monastères où l’observance de Cluny avait été instaurée ; à ce titre, il gouverna pendant trois ans avec beaucoup de sagesse l’abbaye d’Aurillac. Il écrivit une vie de St Géraud (928). Il apporta l’esprit de la réforme monastique à l’abbaye de Saint-Paul-hors-les-Murs, à Rome, où il tomba malade pendant l’été 942, mais il revint à Tours, où il mourut le 18 novembre.
+  commons:
+  - saints-male_religious_abbot
+  color: white
+oration:
+- Tu as voulu, Seigneur, que saint Odon soit embrasé du feu de ton amour pour être un foyer de lumière et de chaleur dans ton Église ; accorde-nous, par son intercession, de brûler du même Esprit d’amour pour marcher en ta présence comme des enfants de lumière. {conclusion:christ}
+readings:
+  patristicReading:
+  - title: Extrait des Conférences de saint ODON, Abbé
+    subtitle: La méditation des Ecritures
+    content: |-
+      Dieu, le créateur et le juge des hommes, bien qu’il ait en toute justice chassé notre race du bonheur du paradis, s’est cependant souvenu de sa bonté et, pour que l’homme n’encourre pas la condamnation qu’il méritait, il adoucit, par une foule de bienfaits, les difficultés de son pèlerinage ici-bas... Par une grâce plus grande encore, il envoya au monde la sainte Ecriture, qui ne peut être détruite; combien, dans l’obscurité de cette vie, elle éclaire nos pas et notre conduite, comme le dit Pierre ! Combien, selon le mot de Paul, elle procure patience et consolation au milieu des adversités de toutes sortes ! S’il existe une chose qui puisse garder le sage dans la tranquillité de l’esprit, au sein des tourbillons du monde, c’est bien, j’en suis persuadé, la méditation des Ecritures ; car la seule méthode pour connaître Dieu et nous connaître nous-mêmes, c’est celle que contiennent les livres saints. En cela, nous dépassons de loin non seulement tous les autres êtres vivants, mais aussi les sots de toute espèce. Comme le dit Salomon, nous marchons vers le lieu où est la vie, ce qui veut dire vers la connaissance des Ecritures, car c’est en elles qu’est la vie, selon le témoignage du Seigneur lui-même : Les paroles que je vous ai dites, proclame-t-il, sont esprit et vie (Jn 6, 64). Elles sont aussi un miroir dans lequel nous voyons l’image encore obscure des mystères divins et qui nous permet de savoir ce que nous sommes, au point de faire apparaître nos progrès dans le bien et nos égarements. Là est révélé ce qui démolit, là est raconté tout ce qui se construit. Et malgré cela, la plupart des hommes préfèrent écouter des bouffonneries, plutôt que cet enseignement de Dieu. Négliger la lecture de la parole sacrée, c’est pourtant se conduire comme celui qui rejetterait la lumière, alors qu’il est plongé dans les ténèbres, ou l’ombre alors qu’il suffoque en plein soleil, ou les remèdes, alors qu’il est malade. Là, je l’affirme, est la voix de Dieu rappelant ceux qui l’ont délaissé en disant, par la bouche du prophète : Revenez, mes fils infidèles (Jer 3, 14), ou encore contrairement à l’habitude des hommes, rappelant l’épouse déshonorée : Ecoute, toi qui t’es prostituée, la parole du Seigneur, etc... (Ez 16, 33). Mais pour signifier que les mortels, en s’écartant du Seigneur, sont allés bien loin, non certes dans l’espace, mais par leur conduite, il ne s’adresse plus à eux de vive voix, comme il l’a fait jadis pour leurs pères, mais par la Sainte Ecriture ; elle est comme une lettre adressée à des gens qui sont loin, pour les faire revenir, à ceux qui se sont écartés, pour les persuader de se souvenir d’une vieille amitié.
+
+      Si j’écris cela, c’est pour vous faire retrouver le goût de cette lecture, car - je voudrais le dire pour votre paix - nous n’avons pas assez faim de cette nourriture qu’est la parole de Dieu.
+    responsory: |-
+      R/ Le Seigneur est mon partage,
+      c’est pourquoi j’espère en lui.
+      Le Seigneur est bon pour qui se tourne vers lui,
+      pour celui qui le recherche.
+      V/ C’est une bonne chose d’attendre en silence
+      le secours du Seigneur.
+      R/ Le Seigneur.
+mass:
+- massType: DAY_MASS
+  collect:
+  - |-
+    Tu as voulu, Seigneur,
+    que saint Odon soit embrasé du feu de ton amour
+    pour être un foyer de lumière et de chaleur dans ton Église ;
+    accorde-nous, par son intercession,
+    de brûler du même Esprit d’amour
+    pour marcher en ta présence comme des enfants de lumière.
+    Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+  readingParts:
+  - partType: READING_1
+    partContents:
+    - biblicalRef: Dt 10, 8-9
+      headline: Les lévites mis à part pour assurer le service divin
+      content: |-
+        Moïse dit au peuple :
+        « Parmi les tribus d’Israël,
+        le Seigneur mit à part les descendants de Lévi,
+        pour porter l’arche de son Alliance,
+        >se tenir en sa présence,
+        >assurer le service divin,
+        >et bénir le peuple au nom du Seigneur,
+        >comme ils l’ont fait jusqu’à ce jour.
+        C’est pourquoi Lévi n’a pas reçu sa part d’héritage
+        >comme ses frères.
+        C’est le Seigneur qui est son héritage,
+        >comme l’a dit le Seigneur notre Dieu. »
+  - partType: PSALM
+    partContents:
+    - biblicalRef: Ps 14 (15), 2.3.4bcd.5
+      chorus:
+      - content: Le juste habitera sur ta montagne, Seigneur.
+        chorusRef: cf. Ps 14, 1
+      content: |-
+        Celui qui se conduit parfaitement,
+        qui agit avec justice
+        et dit la vérité selon son cœur.
+
+        Il met un frein à sa langue,
+        ne fait pas de tort à son frère
+        et n’outrage pas son prochain.
+
+        Il honore les fidèles du Seigneur.
+        S’il a juré à ses dépens,
+        il ne reprend pas sa parole.
+
+        Il prête son argent sans intérêt,
+        n’accepte rien qui nuise à l’innocent.
+        Qui fait ainsi demeure inébranlable.
+  - partType: GOSPEL
+    partContents:
+    - biblicalRef: Lc 22, 24-30
+      headline: Celui qui commande doit prendre la place de celui qui sert
+      acclamationAntiphonReference: Mt 20, 28
+      acclamationAntiphon: |-
+        Le Fils de l’homme n’est pas venu pour être servi,
+        mais pour servir.
+        Heureux le disciple qui suit les traces de son Maître.
+      content: |-
+        En ce temps-là,
+        les Apôtres en arrivèrent à se quereller :
+        >lequel d’entre eux, à leur avis, était le plus grand ?
+        Mais Jésus leur dit :
+        >« Les rois des nations
+        >les commandent en maîtres,
+        >et ceux qui exercent le pouvoir sur elles
+        >se font appeler bienfaiteurs.
+        Pour vous, rien de tel !
+        Au contraire, que le plus grand d’entre vous
+        >devienne comme le plus jeune,
+        >et le chef, comme celui qui sert.
+        Quel est en effet le plus grand :
+        >celui qui est à table, ou celui qui sert ?
+        N’est-ce pas celui qui est à table ?
+        Eh bien moi, je suis au milieu de vous
+        >comme celui qui sert.
+        Vous, vous avez tenu bon avec moi dans mes épreuves.
+        Et moi, je dispose pour vous du Royaume,
+        >comme mon Père en a disposé pour moi.
+        Ainsi vous mangerez et boirez à ma table
+        >dans mon Royaume,
+        >et vous siégerez sur des trônes
+        >pour juger les douze tribus d’Israël. »

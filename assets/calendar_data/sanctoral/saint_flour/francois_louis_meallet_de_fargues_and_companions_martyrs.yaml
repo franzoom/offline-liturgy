@@ -1,0 +1,114 @@
+celebration:
+  title: Bienheureux François-Louis Méallet de Fargues et ses compagnons
+  subtitle: martyrs
+  description: Né à Vitrac en 1764, François-Louis Méallet de Fargues fut ordonné prêtre à 22 ans et devient vicaire général de l’évêque de Clermont, son cousin, qu’il accompagne à Paris quand le prélat fut élu député à la Constituante. Il fut martyrisé, le 2 septembre 1792, à la prison des Carmes, pour avoir refusé de prêter le serment constitutionnel.
+  commons:
+  - martyrs
+  color: red
+oration:
+- 'En appelant, Seigneur, le bienheureux François-Louis et ses compagnons au témoignage suprême du martyre, tu as manifesté que tu n’aimes rien tant que la liberté de ton Église: par leur intercession, accorde à tous les baptisés de témoigner de toi sans entraves devant les hommes. {conclusion:christ}'
+mass:
+- massType: DAY_MASS
+  entranceAntiphon:
+  - content: |-
+      Soyons dans l’action de grâce
+      pour la splendeur du témoignage
+      rendu aujourd’hui par tant de martyrs.
+      Ils sont allés à la mort comme à une fête,
+      entrant ainsi dans la joie de leur Maître.
+  collect:
+  - |-
+    En appelant, Seigneur, le bienheureux François-Louis
+    et ses compagnons
+    au témoignage suprême du martyre,
+    tu as manifesté que tu n’aimes rien tant
+    que la liberté de ton Église;
+    par leur intercession, accorde à tous les baptisés
+    de témoigner de toi sans entraves devant les hommes.
+    Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+  offeringPrayer:
+  - |-
+    Seigneur, nous t’offrons ce sacrifice
+    pour fêter la mémoire du bienheureux François-Louis
+    et de ses compagnons martyrs,
+    eux que les épreuves ne purent arracher à l’unité de ton Église.
+    Par le Christ, notre Seigneur.
+  readingParts:
+  - partType: READING_1
+    partContents:
+    - biblicalRef: 1 P 3, 14-17
+      headline: S’il vous arrive de souffrir pour la justice, heureux êtes-vous
+      content: |-
+        Bien-aimés,
+        s’il vous arrivait de souffrir pour la justice,
+        >heureux seriez-vous !
+        Comme dit l’Écriture :
+        >N’ayez aucune crainte de ces gens-là,
+        >ne vous laissez pas troubler.
+        Honorez dans vos cœurs
+        >la sainteté du Seigneur, le Christ.
+        Soyez prêts à tout moment à présenter une défense
+        >devant quiconque vous demande de rendre raison
+        >de l’espérance qui est en vous ;
+        >mais faites-le avec douceur et respect.
+        Ayez une conscience droite,
+        afin que vos adversaires soient pris de honte
+        >sur le point même où ils disent du mal de vous
+        >pour la bonne conduite que vous avez dans le Christ.
+        Car mieux vaudrait souffrir en faisant le bien,
+        >si c’était la volonté de Dieu,
+        >plutôt qu’en faisant le mal.
+  - partType: PSALM
+    partContents:
+    - biblicalRef: Ps 125 (126), 1-2ab.2cd-3.4-5.6
+      chorus:
+      - content: |-
+          Ceux qui sèment dans les larmes
+          moissonnent en chantant.
+        chorusRef: Ps 125, 5
+      content: |-
+        Quand le Seigneur ramena les captifs à Sion,
+        nous étions comme en rêve !
+        Alors notre bouche était pleine de rires,
+        nous poussions des cris de joie.
+
+        Alors on disait parmi les nations :
+        « Quelles merveilles fait pour eux le Seigneur ! »
+        Quelles merveilles le Seigneur fit pour nous :
+        nous étions en grande fête !
+
+        Ramène, Seigneur, nos captifs,
+        comme les torrents au désert.
+        Qui sème dans les larmes
+        moissonne dans la joie.
+
+        Il s’en va, il s’en va en pleurant,
+        il jette la semence ;
+        il s’en vient, il s’en vient dans la joie,
+        il rapporte les gerbes.
+  - partType: GOSPEL
+    partContents:
+    - biblicalRef: Jn 15, 18-21
+      headline: Si l’on m’a persécuté, on vous persécutera vous aussi
+      acclamationAntiphon: |-
+        Gloire à toi, Jésus Christ, témoin fidèle,
+        premier-né d’entre les morts :
+        tu as remporté la victoire.
+      content: |-
+        En ce temps-là,
+        Jésus disait à ses disciples :
+        >« Si le monde a de la haine contre vous,
+        >sachez qu’il en a eu d’abord contre moi.
+        Si vous apparteniez au monde,
+        >le monde aimerait ce qui est à lui.
+        Mais vous n’appartenez pas au monde,
+        >puisque je vous ai choisis en vous prenant dans le monde ;
+        >voilà pourquoi le monde a de la haine contre vous.
+        Rappelez-vous la parole que je vous ai dite :
+        >un serviteur n’est pas plus grand que son maître.
+        Si l’on m’a persécuté,
+        >on vous persécutera, vous aussi.
+        Si l’on a gardé ma parole,
+        >on gardera aussi la vôtre.
+        Les gens vous traiteront ainsi à cause de mon nom,
+        >parce qu’ils ne connaissent pas Celui qui m’a envoyé. »

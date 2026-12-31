@@ -1,0 +1,192 @@
+celebration:
+  title: Notre-Dame des Miracles
+  subtitle: solennité à Mauriac
+  description: L’antique sanctuaire de Mauriac dédié à la Mère de Dieu, dont la tradition attribue l’origine à sainte Théodechilde elle-même, au début du VIe siècle fut remplacé au XIIe siècle, par une basilique, où des foules de pèlerins ne cessèrent d’affluer. La Vierge Marie y est honorée sous le vocable de Notre-Dame-des-Miracles, en raison des grâces obtenues. Chaque année, au mois de mai, des fêtes populaires font monter vers Dieu par Marie supplications et actions de grâces.
+  commons:
+  - virgin-mary_paschal
+  - virgin-mary
+  color: white
+oration:
+- 'Dieu qui fais des merveilles pour les hommes, tu as voulu que la Vierge Marie, la Mère de Ton Fils, te chante par son cantique et par sa vie toute donnée : accorde à ton peuple qui chemine sous sa protection de reconnaître tes merveilles en ce monde et d’en vivre. {conclusion:christ}'
+morning:
+  evangelicAntiphon:
+    common:
+    - Tu es la gloire de Jérusalem. Tu es la joie d’Israël, tu es l’honneur de notre peuple, Alleluia.
+  hymn:
+  - saint-flour-miracles-matin-soir
+vespers:
+  evangelicAntiphon:
+    common:
+    - 'La Mère de Jésus dit : « Faites tout ce qu’il vous dira ». Alleluia.'
+  hymn:
+  - saint-flour-miracles-matin-soir
+mass:
+- massType: DAY_MASS
+  entranceAntiphon:
+  - content: |-
+      Nous te saluons, sainte Mère de Dieu:
+      par toi nous est rendue la vie que nous avions perdue,
+      toi qui as accueilli l’enfant divin
+      et qui as donné au monde le Sauveur.
+  collect:
+  - |-
+    Dieu qui fais des merveilles pour les hommes,
+    tu as voulu que la Vierge Marie, la mère de Ton Fils,
+    te chante par son cantique et par sa vie toute donnée :
+    accorde à ton peuple qui chemine sous sa protection
+    de reconnaître tes merveilles en ce monde
+    et d’en vivre.
+    Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+  offeringPrayer:
+  - |-
+    Reçois, Seigneur, les dons que nous te présentons avec joie,
+    et transforme-les au Corps et au Sang de ton Fils,
+    lui qui, à la prière de sa mère, a changé l’eau en vin,
+    préfigurant ainsi, par un miracle singulier,
+    l’heure de sa Pâque.
+    Lui qui vit et règne pour les siècles des siècles.
+  communionAntiphon:
+  - content: |-
+      Heureuse es-tu, Vierge Marie !
+      Grâce à toi, ton Fils a accompli le premier de ses miracles ;
+      grâce à toi, le Christ Époux a préparé le vin nouveau
+      pour l’Église, son Épouse ;
+      grâce à toi, les disciples ont cru en leur Maître.
+  prayerAfterCommunion:
+  - |-
+    Dans ce sacrement, Seigneur,
+    nous avons reçu la merveille de notre rédemption :
+    qu’elle remplisse le monde entier
+    de l’effusion de l’Esprit, du miracle de l’Amour :
+    pour que ton Église trouve le courage et la force
+    de proclamer à tous les peuples
+    la merveille de l’Évangile.
+    Par le Christ, notre Seigneur.
+  prefaceList:
+  - saint_flour_our_lady_of_the_miracles_paschal
+  - saint_flour_our_lady_of_the_miracles
+  readingParts:
+  - partType: READING_1
+    partContents:
+    - biblicalRef: Est 8, 3-8.16-17
+      headline: L’intervention d’Esther en faveur de son peuple
+      content: |-
+        En ces jours-là, Esther vint parler au roi Assuérus. Elle tomba à ses pieds, en pleurant, et elle le supplia d’écarter le malheur préparé par Amane, et tous les affreux projets qu’il avait formés contre les Juifs.
+        Selon la coutume, le roi tendit à Esther son sceptre d’or ; alors Esther se releva et se tint debout devant lui.
+        Puis elle dit : « S’il plaît au roi et si j’ai trouvé grâce devant lui, si ma prière ne lui paraît pas déplacée, si je suis bien vue à ses yeux, je le supplie de révoquer par de nouvelles lettres celles qu’a envoyées Amane, fils de Hamdata, du pays d’Agag, ces lettres qui ordonnaient de faire périr les Juifs dans toutes les provinces du royaume.
+        Comment pourrais-je donc supporter le mal qu’on veut faire à mon peuple, comment pourrais-je supporter la mort de toute ma parenté ? »
+        Le roi Assuérus répondit à la reine Esther et au Juif Mardochée : « J’ai fait cadeau à Esther de la maison d’Amane, et lui, on l’a pendu à la potence parce qu’il avait voulu porter la main sur les Juifs.
+        Écrivez donc aux Juifs ce que vous jugerez bon au nom du roi en cachetant les lettres avec mon anneau. Car une lettre écrite au nom du roi et cachetée avec son anneau ne peut pas être révoquée. »
+
+        Pour les Juifs ce n’était que lumière et joie, allégresse et gloire.
+        Dans chaque province et chaque ville, là où parvenait l’ordre du roi, son édit, pour les Juifs ce n’était que joie, allégresse, banquets et fêtes. Parmi les peuples de la terre, beaucoup se firent juifs, car la peur des Juifs les avait saisis.
+  - partType: PSALM
+    partContents:
+    - biblicalRef: Lc 1, 46-47.48-49.50-51.52-53.54-55
+      chorus:
+      - content: |-
+          Le Seigneur fit pour moi des merveilles:
+          Saint est son nom !
+        chorusRef: cf. Lc 1, 49
+      content: |-
+        Mon âme exalte le Seigneur,
+        exulte mon esprit en Dieu, mon Sauveur !
+
+        Il s’est penché sur son humble servante ;
+        désormais, tous les âges me diront bienheureuse.
+        Le Puissant fit pour moi des merveilles ;
+        Saint est son nom !
+
+        Sa miséricorde s’étend d’âge en âge
+        sur ceux qui le craignent ;
+        Déployant la force de son bras,
+        il disperse les superbes.
+
+        Il renverse les puissants de leurs trônes,
+        il élève les humbles.
+        Il comble de biens les affamés,
+        renvoie les riches les mains vides.
+
+        Il relève Israël, son serviteur,
+        il se souvient de son amour,
+        de la promesse faite à nos pères,
+        en faveur d’Abraham et sa descendance à jamais.
+  - partType: READING_2
+    partContents:
+    - biblicalRef: Ep 1, 3-6.11-12
+      headline: Il nous a comblés de sa bénédiction en Jésus Christ
+      content: |-
+        Béni soit Dieu, le Père
+        de notre Seigneur Jésus Christ !
+        Il nous a bénis et comblés
+        >des bénédictions de l’Esprit,
+        au ciel, dans le Christ.
+        Il nous a choisis, dans le Christ,
+        >avant la fondation du monde,
+        pour que nous soyons saints, immaculés
+        >devant lui, dans l’amour.
+        Il nous a prédestinés
+        >à être, pour lui, des fils adoptifs
+        par Jésus, le Christ.
+        Ainsi l’a voulu sa bonté,
+        à la louange de gloire de sa grâce,
+        la grâce qu’il nous donne
+        >dans le Fils bien-aimé.
+        En lui, nous sommes devenus
+        >le domaine particulier de Dieu,
+        nous y avons été prédestinés
+        >selon le projet de celui qui réalise tout ce qu’il a décidé :
+        il a voulu que nous vivions
+        >à la louange de sa gloire,
+        nous qui avons d’avance espéré dans le Christ.
+    outsideSolemnity: firstReadingChoice
+  - partType: GOSPEL
+    partContents:
+    - biblicalRef: Jn 2, 1-11
+      headline: Faites tout ce qu’il vous dira
+      acclamationAntiphon: |-
+        Heureuse es-tu sainte Vierge Marie,
+        mère de la grâce, reine de la miséricorde,
+        car de toi s’est levé le Soleil de justice,
+        le Christ notre Dieu.
+      content: |-
+        En ce temps-là,
+        il y eut un mariage à Cana de Galilée.
+        La mère de Jésus était là.
+        Jésus aussi avait été invité au mariage
+        avec ses disciples.
+        Or, on manqua de vin.
+        La mère de Jésus lui dit :
+        >« Ils n’ont pas de vin. »
+        Jésus lui répond :
+        >« Femme, que me veux-tu ?
+        >Mon heure n’est pas encore venue. »
+        Sa mère dit à ceux qui servaient :
+        >« Tout ce qu’il vous dira, faites-le. »
+        Or, il y avait là six jarres de pierre
+        pour les purifications rituelles des Juifs ;
+        chacune contenait deux à trois mesures
+        (c’est-à-dire environ cent litres).
+        Jésus dit à ceux qui servaient :
+        >« Remplissez d’eau les jarres. »
+        Et ils les remplirent jusqu’au bord.
+        Il leur dit :
+        >« Maintenant, puisez,
+        >et portez-en au maître du repas. »
+        Ils lui en portèrent.
+        Et celui-ci goûta l’eau changée en vin.
+        Il ne savait pas d’où venait ce vin,
+        mais ceux qui servaient le savaient bien,
+        eux qui avaient puisé l’eau.
+        Alors le maître du repas appelle le marié
+        et lui dit :
+        >« Tout le monde sert le bon vin en premier
+        >et, lorsque les gens ont bien bu, on apporte le moins bon.
+        >Mais toi, tu as gardé le bon vin jusqu’à maintenant. »
+        Tel fut le commencement des signes que Jésus accomplit.
+        C’était à Cana de Galilée.
+        Il manifesta sa gloire,
+        et ses disciples crurent en lui.
+readings:
+  hymn:
+  - saint-flour-miracles-lectures

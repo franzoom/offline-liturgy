@@ -1,3 +1,4 @@
+import '../../tools/french_aelf_hymns.dart';
 import '../../tools/oration_conclusion.dart';
 import '../../classes/compline_class.dart';
 import '../../tools/data_loader.dart';
@@ -45,6 +46,10 @@ Future<Compline> complineExport(ComplineDefinition choice) async {
   compline.oration =
       resolveOrationConclusions(compline.oration, OrationLength.short);
 
+  // The octave allows Saturday or Sunday psalmody. The special hymn is
+  // only needed for the recorded Saturday option, never a Marian hymn.
+  compline.hymns = await completeFrenchAelfHymn(
+      compline.hymns, choice.context, 'complies:${choice.dayOfCompline}');
   return compline;
 }
 

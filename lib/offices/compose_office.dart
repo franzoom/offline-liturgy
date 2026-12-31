@@ -1,3 +1,4 @@
+import '../tools/french_aelf_hymns.dart';
 import '../assets/libraries/psalms_library.dart';
 import '../classes/hour_prayer_class.dart';
 import '../classes/office_elements_class.dart';
@@ -108,6 +109,14 @@ Future<void> completeHourPrayer(
     greekCanticlesLibrary.get(canticleSvgCode, context.dataLoader),
   ).wait;
 
+  final hymnOffice = switch (canticleSvgCode) {
+    'NT_2' => 'laudes',
+    'NT_1' => 'vepres',
+    _ => null,
+  };
+  if (hymnOffice != null) {
+    office.hymn = await completeFrenchAelfHymn(office.hymn, context, hymnOffice);
+  }
   office.evangelicAntiphon = filterEvangelicAntiphon(
       office.evangelicAntiphon, context.effectiveLiturgicalYear);
   applyPaschalToList(invitatory?.antiphon, liturgicalTime);

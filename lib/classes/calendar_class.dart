@@ -19,6 +19,8 @@ class DayContent {
   final Map<int, List<String>> feastList;
   // feast key → location that added it (null = Roman calendar)
   final Map<String, LocationOrigin> feastOrigins;
+  // The national French AELF reference applies only to matching contexts.
+  bool usesFrenchAelf = false;
 
   DayContent({
     required this.liturgicalYear,

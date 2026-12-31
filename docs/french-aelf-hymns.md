@@ -56,7 +56,7 @@ dart run tool/observe_french_aelf_hymns.dart --mode=engine $(cat dates.txt) > co
 dart run tool/observe_french_aelf_hymns.dart --mode=simplified $(cat dates.txt) > simplified.jsonl
 dart run tool/observe_french_aelf_hymns.dart --mode=advanced $(cat dates.txt) > advanced.jsonl
 python tool/collect_french_aelf_hymns.py contexts.jsonl observations.jsonl \
-  --date-range 2027-01-01 2027-06-30 --offices laudes lectures vepres
+  --date-range 2026-12-31 2027-06-30 --offices laudes lectures vepres tierce sexte none
 python tool/generate_french_aelf_hymns.py .
 dart format lib/tools/french_aelf_hymn_preferences.dart
 dart test test/french_aelf_hymns_test.dart
@@ -65,5 +65,10 @@ Les observations de date/office enregistrent seulement les identifiants
 reconnus, les contextes et titres introuvables ; jamais les textes.
 PyYAML est nécessaire pour le collecteur seul. Les requêtes sont espacées
 d'au moins 0,85 s, les refus 403/429 arrêtent le relevé. Pour une nouvelle
-période, adapter le commentaire de validité du générateur, vérifier
-l'ensemble des références sur le moteur courant et le périmètre choisi.
+période, adapter dans `tool/generate_french_aelf_hymns.py` le commentaire,
+les constantes Dart émises `frenchAelfHymnCoverageStart` et
+`frenchAelfHymnCoverageEnd`, ainsi que les deux bornes de l’assertion sur
+`key.split('|')[0]`. Adapter aussi `dates.txt` et `--date-range` ; vérifier
+les tests de fin de couverture, les six offices (dont les trois heures
+médianes), l'ensemble des références sur le moteur courant et le périmètre choisi.
+Ne pas réutiliser un `observations_extra.jsonl` d’une période antérieure.

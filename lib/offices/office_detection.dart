@@ -55,8 +55,9 @@ double effectivePrecedence(int precedence, String code) {
 /// no longer used (the app rebuilds one on each region change, or for the
 /// calendar view of another year), its entries are released with it,
 /// instead of being kept alive forever by a global map.
-final Expando<Map<DateTime, Future<List<CelebrationContext>>>>
-    _detectCelebrationsCache = Expando('detectCelebrationsCache');
+typedef _CachedCelebration = (DayContent?, Future<List<CelebrationContext>>);
+final Expando<Map<DateTime, _CachedCelebration>> _detectCelebrationsCache =
+    Expando('detectCelebrationsCache');
 
 /// Detects all possible celebrations for a given date
 /// Returns a list of CelebrationContext sorted by precedence (lowest first)
@@ -79,13 +80,16 @@ Future<List<CelebrationContext>> detectCelebrations(
   DataLoader dataLoader,
 ) {
   final perDate = _detectCelebrationsCache[calendar] ??= {};
+  final day = calendar.getDayContent(date);
   final cached = perDate[date];
-  if (cached != null) return cached;
+  // Refilling the same Calendar for another location replaces DayContent.
+  // Keep the cached context only for the exact same day instance.
+  if (cached != null && identical(cached.$1, day)) return cached.$2;
 
   final future = _detectCelebrationsImpl(calendar, date, dataLoader);
-  perDate[date] = future;
+  perDate[date] = (day, future);
   void forget() {
-    if (identical(perDate[date], future)) perDate.remove(date);
+    if (identical(perDate[date]?.$2, future)) perDate.remove(date);
   }
 
   // The caller gets the error itself; this listener only drops the entry
@@ -316,6 +320,7 @@ Future<List<CelebrationContext>> _detectCelebrationsImpl(
       commonTitles: celebrationCommonTitles,
       celebrationOrigin: dayContent.feastOrigins[celebrationCode],
       liturgicalYear: dayContent.liturgicalYear,
+      usesFrenchAelf: dayContent.usesFrenchAelf,
     ));
   }
 

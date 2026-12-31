@@ -1,3 +1,4 @@
+import '../../tools/french_aelf_hymns.dart';
 import '../../tools/oration_conclusion.dart';
 import '../../assets/libraries/middle_of_day_antiphons.dart';
 import '../../assets/libraries/gradual_psalms.dart';
@@ -189,6 +190,13 @@ Future<MiddleOfDay> middleOfDayExport(
     dataLoader: celebrationContext.dataLoader,
     showImprecatoryVerses: celebrationContext.showImprecatoryVerses,
   );
+
+  middleOfDayOffice.hymnTierce = preferFrenchAelfHymn(
+      middleOfDayOffice.hymnTierce, celebrationContext, 'tierce');
+  middleOfDayOffice.hymnSexte = preferFrenchAelfHymn(
+      middleOfDayOffice.hymnSexte, celebrationContext, 'sexte');
+  middleOfDayOffice.hymnNone = preferFrenchAelfHymn(
+      middleOfDayOffice.hymnNone, celebrationContext, 'none');
 
   // 8. PASCHAL ALLÉLUIA
   applyPaschalToPsalmody(middleOfDayOffice.psalmody, liturgicalTime);

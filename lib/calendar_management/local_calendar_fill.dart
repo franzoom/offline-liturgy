@@ -18,6 +18,10 @@ Calendar localCalendarFill(
   if (locationData.isEmpty) return calendar;
 
   final chain = _ancestorChain(locationId, locationData);
+  final french = chain.any((loc) => loc.id == 'france');
+  for (final day in calendar.calendarData.values) {
+    day.usesFrenchAelf = french;
+  }
   for (final location in chain) {
     location.applyToCalendar(calendar, liturgicalMainFeasts,
         knownCodes: knownCodes);

@@ -407,6 +407,7 @@ class CelebrationContext {
   // Set for an office of the Dedication or of the Dead replacing the day's
   // celebrations: it has no file of its own, only its Common.
   final VotiveOffice? votiveOffice;
+  final bool usesFrenchAelf;
 
   const CelebrationContext({
     this.celebrationType,
@@ -439,6 +440,7 @@ class CelebrationContext {
     this.twoYearReadingCycle = false,
     this.bibleTextProvider,
     this.votiveOffice,
+    this.usesFrenchAelf = false,
   });
 
   /// Returns the first common from commonList.
@@ -541,6 +543,7 @@ class CelebrationContext {
     bool? twoYearReadingCycle,
     BibleTextProvider? bibleTextProvider,
     VotiveOffice? votiveOffice,
+    bool? usesFrenchAelf,
   }) {
     return CelebrationContext(
       celebrationType: celebrationType ?? this.celebrationType,
@@ -579,6 +582,7 @@ class CelebrationContext {
       twoYearReadingCycle: twoYearReadingCycle ?? this.twoYearReadingCycle,
       bibleTextProvider: bibleTextProvider ?? this.bibleTextProvider,
       votiveOffice: votiveOffice ?? this.votiveOffice,
+      usesFrenchAelf: usesFrenchAelf ?? this.usesFrenchAelf,
     );
   }
 }

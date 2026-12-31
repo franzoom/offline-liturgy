@@ -1,3 +1,4 @@
+import '../../tools/french_aelf_hymns.dart';
 import '../../tools/oration_conclusion.dart';
 import 'dart:developer';
 
@@ -81,6 +82,9 @@ Future<Readings> readingsExport(CelebrationContext context) async {
     dataLoader: context.dataLoader,
     showImprecatoryVerses: context.showImprecatoryVerses,
   );
+
+  readingsOffice.hymn =
+      preferFrenchAelfHymn(readingsOffice.hymn, context, 'lectures');
 
   // Apply paschal alléluia to psalm antiphons
   applyPaschalToPsalmody(readingsOffice.psalmody, lt);

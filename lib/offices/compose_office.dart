@@ -115,7 +115,7 @@ Future<void> completeHourPrayer(
     _ => null,
   };
   if (hymnOffice != null) {
-    office.hymn = preferFrenchAelfHymn(office.hymn, context, hymnOffice);
+    office.hymn = await completeFrenchAelfHymn(office.hymn, context, hymnOffice);
   }
   office.evangelicAntiphon = filterEvangelicAntiphon(
       office.evangelicAntiphon, context.effectiveLiturgicalYear);

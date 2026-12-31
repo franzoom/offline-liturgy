@@ -84,7 +84,7 @@ Future<Readings> readingsExport(CelebrationContext context) async {
   );
 
   readingsOffice.hymn =
-      preferFrenchAelfHymn(readingsOffice.hymn, context, 'lectures');
+      await completeFrenchAelfHymn(readingsOffice.hymn, context, 'lectures');
 
   // Apply paschal alléluia to psalm antiphons
   applyPaschalToPsalmody(readingsOffice.psalmody, lt);

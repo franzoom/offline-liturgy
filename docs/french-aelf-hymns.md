@@ -6,11 +6,10 @@ ce cache n'est pas rempli en mode liturgie hors ligne. Ne pas lancer de
 requête réseau à l'ouverture d'un office ni ressusciter l'ancien mode.
 
 La présélection est donc une **table d'identifiants d'écarts attestés**,
-du 31 décembre 2026 au 30 juin 2027 en France. Elle est générée en Dart
-(aucun asset supplémentaire ni chargement/copie de texte). Une seule
-fonction intervient après hydratation : elle remonte l'option déjà au
+du 31 décembre 2026 au 30 juin 2027 en France. La table de réordonnancement est générée en Dart, sans asset ni copie
+de texte. Après hydratation, elle remonte l'option déjà au
 menu, laisse les autres dans leur ordre, et conserve toutes les
-alternatives. Un contexte différent, une option absente/mal hydratée,
+alternatives. Un contexte différent, une option mal hydratée,
 une date hors relevé, un office votif ou un autre pays ne changent rien.
 Les premières vêpres acceptent la date résolue ou la veille civile
 uniquement si le contexte exact des deux dates n'est pas ambigu.
@@ -41,12 +40,25 @@ uniquement si le contexte exact des deux dates n'est pas ambigu.
   de date/office dans les widgets Flutter doit être contrôlé à part
   avant intégration. Aucune modification du grégorien.
 
-Absences distinctes du défaut d'ordre : notamment « Dieu s’est fait
-homme » après Noël, l'hymne de Complies de l'octave pascale, les
-hymnes du 5e dimanche de Carême et certaines options après l'Ascension
-ne figurent pas au menu concerné. Cette PR ne les injecte pas et
-n'invente pas de correspondance. Voir les dates dans le dossier de
-recette. Au-delà de juin, l'ordre habituel reprend sans erreur.
+## Hymnes absentes des menus natifs
+
+Les 18 observations absentes sont traitées en deux catégories. Quinze
+sont des choix datés, strictement limités au contexte France et à
+l’office observé (y compris l’option de complies du samedi pendant
+l’octave pascale). La table manuelle `frenchAelfHymnAdditions` ne modifie
+aucune liste saisonnière ni commune. L’hymne du jour est hydratée depuis
+le catalogue local, puis placée en premier ; les autres choix restent
+accessibles, et l’hymne n’est pas ajoutée aux menus des autres jours.
+Les complies du dimanche et les antiennes mariales sont inchangées.
+
+« Viens en nous, Esprit Créateur » est la traduction française déjà
+stockée dans `veni-creator-spiritus.yaml`, extraite seule pour les deux
+dates de mai. Ses six strophes concordent intégralement, après
+normalisation typographique, avec le texte de l’API aux deux dates.
+Aucune partition ni son ajouté, aucune modification du texte latin.
+Les trois hymnes relevant réellement d'un propre sont traitées
+séparément des préférences datées. Au-delà de juin, les ajouts datés
+cessent et l'ordre habituel reprend sans erreur.
 
 ## Renouvellement (mainteneur, hors app et CI)
 
@@ -72,3 +84,5 @@ les constantes Dart émises `frenchAelfHymnCoverageStart` et
 les tests de fin de couverture, les six offices (dont les trois heures
 médianes), l'ensemble des références sur le moteur courant et le périmètre choisi.
 Ne pas réutiliser un `observations_extra.jsonl` d’une période antérieure.
+Les ajouts datés sont à revoir séparément sur preuves, jamais prolongés
+automatiquement. Ajouter `test/french_aelf_dated_hymns_test.dart` à la recette.

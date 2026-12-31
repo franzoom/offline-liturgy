@@ -86,6 +86,7 @@ Future<Map<String, ComplineDefinition>> complineDetection(
             celebrationType: celebrationType,
             officeDescription: description,
             dataLoader: dataLoader,
+            usesFrenchAelf: dayContent.usesFrenchAelf,
           ),
           dayOfCompline: dayOfCompline,
         );

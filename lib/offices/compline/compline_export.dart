@@ -117,7 +117,23 @@ Future<Compline> _complineText(
     for (final (path, dayKey) in layers)
       complineExtract(path, dayKey, dataLoader),
   ]);
-  return complines
+  final merged = complines
       .reduce((base, layer) => base.mergeWith(layer))
       .copyWith(celebrationType: def.celebrationType);
+
+  // The Christmas-only layer preserves the proper antiphons but otherwise
+  // hides the solemnity oration. Restore just that prayer for the Nativity
+  // (both Vespers) and for the eve of Mary Mother of God (31 December), where
+  // the octave's two Compline forms are offered. Other Christmas octave days
+  // are not solemnities and keep their usual prayers.
+  final isChristmasSolemnity = def.celebrationCode == 'roman/nativity' ||
+      (time == 'christmasoctave' &&
+          def.context.date.month == 12 &&
+          def.context.date.day == 31);
+  if (isChristmasSolemnity) {
+    final proper = await complineExtract(
+        '$_base/solemnity_advent_christmas.yaml', day, dataLoader);
+    merged.oration = proper.oration ?? merged.oration;
+  }
+  return merged;
 }

@@ -97,11 +97,11 @@ Future<Map<String, CelebrationContext>> votiveVespersDetection(
   return {
     title: c.copyWith(
       celebrationType: 'vespers2',
-      officeDescription: '$title (${celebrationTypeLabels['secondVespers']})',
+      officeDescription: numberedVespersTitle(title, first: false),
     ),
     'I Vespers: $title': c.copyWith(
       celebrationType: 'vespers1',
-      officeDescription: '$title (${celebrationTypeLabels['firstVespers']})',
+      officeDescription: numberedVespersTitle(title, first: true),
     ),
   };
 }

@@ -4,6 +4,113 @@ const Map<String, String> celebrationTypeLabels = {
   'secondVespers': 'Secondes vêpres',
 };
 
+/// Display title for an explicitly numbered Vespers office. Celebration names
+/// (including their subtitles) are kept intact except for the initial article
+/// or a generic initial capital. Do not guess the gender of an unknown name.
+/// The neutral dash fallback also keeps any meaningful parentheses in the name.
+String numberedVespersTitle(String name,
+    {required bool first, String? celebrationTitle}) {
+  final office =
+      celebrationTypeLabels[first ? 'firstVespers' : 'secondVespers']!;
+  if (name.trim().isEmpty) return office;
+  String lowerInitial(String text) =>
+      text.isEmpty ? text : text[0].toLowerCase() + text.substring(1);
+
+  // Explicit articles already present in the title.
+  for (final (article, contraction) in [
+    ('Le ', 'du '),
+    ('La ', 'de la '),
+    ('Les ', 'des '),
+    ('L’', 'de l’'),
+    ("L'", 'de l’'),
+  ]) {
+    if (name.startsWith(article)) {
+      return '$office $contraction${name.substring(article.length)}';
+    }
+  }
+
+  // Titles of Sundays: an ordinal, if present, is not a proper name.
+  if (RegExp(r'^(?:[\wÀ-ÿ-]+ )?dimanche(?: |$)', caseSensitive: false)
+      .hasMatch(name)) {
+    return '$office du ${lowerInitial(name)}';
+  }
+  if (name == 'Tous les Saints') return '$office de tous les saints';
+  if (name.startsWith('Tous les ')) return '$office de ${lowerInitial(name)}';
+
+  // Saint Louis (Louis IX) is a proper name; other titles of saints are
+  // lowercase in a phrase. Keep the rest of the name and its subtitle.
+  if (name == 'Saint Louis' || name.startsWith('Saint Louis,')) {
+    return '$office de $name';
+  }
+  for (final (prefix, connector) in [
+    ('Saint ', 'de '),
+    ('Sainte ', 'de '),
+    ('Saints ', 'des '),
+    ('Saintes ', 'des '),
+    ('Bienheureuse ', 'de la '),
+    ('Bienheureuses ', 'des '),
+  ]) {
+    if (name.startsWith(prefix)) {
+      return '$office $connector${lowerInitial(name)}';
+    }
+  }
+  if (name.startsWith('Bienheureux ')) {
+    // Masculine singular and plural are spelled alike. Only explicit
+    // group names or a plural subtitle justify the plural contraction.
+    final title = celebrationTitle ?? name;
+    final subtitle = celebrationTitle != null && name.startsWith(title)
+        ? name.substring(title.length)
+        : '';
+    if (title.startsWith('Bienheureux martyrs ') ||
+        RegExp(r' et (?:ses|leurs) compagnons(?:[ ,]|$)').hasMatch(title) ||
+        ((title.contains(' et ') || title.contains(',')) &&
+            RegExp(r'\b(?:martyrs|prêtres|évêques|compagnons)\b')
+                .hasMatch(subtitle))) {
+      return '$office des ${lowerInitial(name)}';
+    }
+    if (title.contains(' et ') || title.contains(',')) return '$office — $name';
+    return '$office du ${lowerInitial(name)}';
+  }
+  if (name.startsWith('Notre-Dame') ||
+      name.startsWith('N.-S. ') ||
+      name == 'Noël' ||
+      name == 'Pâques') {
+    return '$office de $name';
+  }
+
+  // Celebration names occurring without an explicit initial article.
+  for (final (prefix, connector, lowercase) in [
+    ('Nativité', 'de la ', false),
+    ('Présentation', 'de la ', false),
+    ('Pentecôte', 'de la ', false),
+    ('Visitation', 'de la ', false),
+    ('Translation', 'de la ', true),
+    ('Dédicace', 'de la ', true),
+    ('Fête', 'de la ', true),
+    ('Mémoire', 'de la ', true),
+    ('Commémoraison', 'de la ', true),
+    ('Conversion', 'de la ', false),
+    ('Chaire', 'de la ', false),
+    ('Assomption', 'de l’', false),
+    ('Annonciation', 'de l’', false),
+    ('Ascension', 'de l’', false),
+    ('Épiphanie', 'de l’', false),
+    ('Immaculée Conception', 'de l’', false),
+    ('Anniversaire', 'de l’', true),
+    ('Baptême', 'du ', false),
+    ('Cœur', 'du ', false),
+    ('Martyre', 'du ', true),
+    ('Jour', 'du ', true),
+  ]) {
+    if (name == prefix ||
+        name.startsWith('$prefix ') ||
+        name.startsWith('$prefix,')) {
+      return '$office $connector${lowercase ? lowerInitial(name) : name}';
+    }
+  }
+  return '$office — $name';
+}
+
 /// Liturgical Times
 ///
 /// Keyed by the exact values `DayContent.liturgicalTime` / `CelebrationContext.

@@ -56,9 +56,20 @@ stockée dans `veni-creator-spiritus.yaml`, extraite seule pour les deux
 dates de mai. Ses six strophes concordent intégralement, après
 normalisation typographique, avec le texte de l’API aux deux dates.
 Aucune partition ni son ajouté, aucune modification du texte latin.
-Les trois hymnes relevant réellement d'un propre sont traitées
-séparément des préférences datées. Au-delà de juin, les ajouts datés
-cessent et l'ordre habituel reprend sans erreur.
+Les trois hymnes relevant réellement d'un propre sont ajoutées aux
+sections liturgiques correspondantes, indépendamment de toute date :
+IIes vêpres de Marie, Mère de Dieu ; Ires vêpres de saint Joseph ;
+IIes vêpres des Rameaux. Les deux solennités reprennent le comportement
+normal du propre (il prime sur le commun ou la férie) et les Rameaux
+conservent les alternatives du temps. Au-delà de juin, les ajouts datés
+cessent et l'ordre habituel reprend, mais les trois propres restent corrigés.
+
+Recette complémentaire : 18/18 identifications vérifiées par comparaison
+du texte, 16 égalités normalisées et deux variantes d'une lettre (non
+modifiées). Trois modes sur 398 dates : 45 ajouts datés exactement ciblés,
+8 277 autres témoins identiques ; puis 33 effets sur les vraies vêpres
+propres (11 occurrences par mode) et 8 289 autres témoins identiques.
+57 tests ciblés verts, analyse Dart sans problème.
 
 ## Renouvellement (mainteneur, hors app et CI)
 
